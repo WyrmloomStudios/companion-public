@@ -1,0 +1,12 @@
+node_modules
+dist
+coverage
+dev/uploads/*
+!dev/uploads/.gitkeep
+.env
+.env.*
+*.log
+.git
+.githooks
+test
+sim

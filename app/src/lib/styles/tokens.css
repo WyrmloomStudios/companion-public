@@ -1,0 +1,132 @@
+:root {
+
+  --font-display: var(--font-ui);
+  --font-ui: "Instrument Sans", ui-sans-serif, system-ui, -apple-system,
+    "Segoe UI", Roboto, sans-serif;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.8125rem;
+  --text-base: 0.9375rem;
+  --text-md: 1.0625rem;
+  --text-lg: 1.375rem;
+  --text-xl: 2rem;
+  --text-2xl: 3rem;
+
+  --leading-tight: 1.2;
+  --leading-snug: 1.4;
+  --leading-normal: 1.55;
+
+  --tracking-wide: 0.08em;
+  --tracking-wider: 0.15em;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --space-9: 96px;
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+  --radius-pill: 999px;
+
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --duration-fast: 140ms;
+  --duration-base: 240ms;
+  --duration-slow: 420ms;
+
+  --brand-sea: #172b4d;
+  --brand-sea-soft: #355fae;
+  --brand-gold: #f3cf70;
+  --brand-gold-deep: #d5882d;
+
+  --surface-base: #f3f6fc;
+  --surface-raised: #ffffff;
+  --surface-sunken: #e8eef9;
+  --surface-inverse: #172b4d;
+
+  --ink: #172b4d;
+  --ink-muted: #4c6081;
+  --ink-subtle: #637493;
+  --ink-inverse: #ffffff;
+
+  --line: #dce4f1;
+  --line-strong: #bacbe5;
+
+  --action: #355fae;
+  --action-hover: #284d94;
+  --action-ink: #ffffff;
+  --action-soft: #bfd3f6;
+
+  --focus-ring: #3568bf;
+
+  --positive: #28734f;
+  --critical: #b42336;
+
+  --shadow-sm: 0 1px 3px #172b4d08;
+  --shadow-md: 0 8px 24px #172b4d0d;
+  --shadow-lg: 0 24px 60px #172b4d1c;
+
+  --companion-accent: var(--action);
+  --companion-accent-soft: var(--action-soft);
+
+  color-scheme: light;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-ui);
+  font-size: var(--text-base);
+  line-height: var(--leading-normal);
+  background: var(--surface-base);
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+:where(a) {
+  color: inherit;
+}
+
+:where(button, input, textarea, select) {
+  font: inherit;
+}
+
+:where(:focus-visible) {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+@media (forced-colors: active) {
+  :focus-visible {
+    outline: 2px solid Highlight !important;
+    outline-offset: 2px !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

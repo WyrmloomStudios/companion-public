@@ -1,0 +1,1290 @@
+.adventure {
+  --sea: #172b4d;
+  --accent: #243d68;
+  --paper: #f6f8fb;
+  --focus-ring: #176cdf;
+  background: var(--paper);
+  color: var(--sea);
+  overflow: clip;
+  font-family: "Instrument Sans", ui-sans-serif, system-ui, sans-serif;
+}
+.adventure :is(h1, h2, h3, p) {
+  margin: 0;
+}
+.adventure a {
+  text-decoration: none;
+}
+.adventure button {
+  cursor: pointer;
+}
+.adventure .skip-link {
+  position: fixed;
+  top: -80px;
+  left: 16px;
+  padding: 14px;
+  background: white;
+  z-index: 100;
+}
+.adventure .skip-link:focus {
+  top: 12px;
+}
+.adventure :is(.adventure-nav) {
+  max-width: 1440px;
+  margin: auto;
+  padding: 27px 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+.adventure :is(.adventure-logo) {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 31px;
+  font-weight: 700;
+  letter-spacing: -1.6px;
+}
+.adventure :is(.adventure-logo > span:first-child) {
+  font-size: 40px;
+  line-height: 1;
+}
+.adventure :is(.adventure-logo .logo-period) {
+  color: #d5882d;
+  margin-left: -8px;
+}
+.adventure :is(.adventure-nav nav, .nav-actions) {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  font-size: 13px;
+  font-weight: 600;
+}
+.adventure
+  :is(.adventure-nav nav a:hover, .login-link:hover, .text-link:hover) {
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+.adventure :is(.adventure-button) {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  padding: 17px 25px;
+  background: var(--sea);
+  color: #fff;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 14px;
+  transition:
+    transform 0.2s,
+    background 0.2s;
+}
+.adventure :is(.adventure-button:hover) {
+  background: #27416d;
+  transform: translateY(-3px);
+}
+.adventure :is(.adventure-button span) {
+  font-size: 20px;
+  line-height: 1;
+}
+.adventure :is(.adventure-button.small) {
+  padding: 11px 19px;
+  font-size: 13px;
+}
+.adventure :is(.adventure-hero) {
+  max-width: 1440px;
+  margin: auto;
+  padding: 48px 6% 64px;
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  align-items: center;
+  gap: 35px;
+  min-height: 750px;
+}
+.adventure :is(.hero-copy) {
+  position: relative;
+  z-index: 2;
+  padding-bottom: 25px;
+}
+.adventure :is(.adventure-eyebrow) {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.7px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.adventure :is(.adventure-eyebrow > span) {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #506385;
+}
+.adventure h1 {
+  font-size: clamp(48px, 5.55vw, 80px);
+  letter-spacing: -4px;
+  line-height: 1.06;
+  font-weight: 600;
+  margin-top: 27px;
+}
+.adventure :is(.heading-spark) {
+  position: relative;
+  white-space: nowrap;
+  color: #345182;
+}
+.adventure :is(.heading-spark svg) {
+  position: absolute;
+  bottom: -13px;
+  left: 0;
+  width: 100%;
+  stroke: #e8b84c;
+  stroke-width: 5;
+  fill: none;
+}
+.adventure :is(.hero-description) {
+  font-size: 17px;
+  line-height: 1.8;
+  max-width: 440px;
+  color: #596170;
+  margin-top: 34px !important;
+}
+.adventure :is(.hero-actions) {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 23px;
+  margin-top: 31px;
+}
+.adventure :is(.text-link) {
+  font-size: 13px;
+  font-weight: 600;
+  display: inline-flex;
+  gap: 15px;
+  align-items: center;
+}
+.adventure :is(.hero-footnote) {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  margin-top: 37px;
+}
+.adventure :is(.hero-footnote p) {
+  font-size: 11px;
+  line-height: 1.7;
+  color: #646b76;
+}
+.adventure :is(.hero-footnote strong) {
+  font-weight: 500;
+}
+.adventure :is(.little-faces) {
+  display: flex;
+  padding-left: 7px;
+}
+.adventure :is(.little-faces span) {
+  width: 34px;
+  height: 34px;
+  background: #e6bf64;
+  border: 2px solid var(--paper);
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 22px;
+  margin-left: -7px;
+}
+.adventure :is(.little-faces span:nth-child(2)) {
+  background: #b9c5d9;
+  transform: rotate(-15deg);
+}
+.adventure :is(.little-faces span:nth-child(3)) {
+  background: #c5dfee;
+}
+.adventure :is(.hero-world) {
+  position: relative;
+  min-width: 0;
+  padding: 14px 0 0;
+}
+.adventure :is(.world-orbit) {
+  position: absolute;
+  inset: 13px -12px 83px;
+  border-radius: 48% 48% 38% 38%;
+  background: #e2e8f1;
+  border: 1px solid #d8dee7;
+}
+.adventure :is(.world-sun) {
+  width: 115px;
+  height: 115px;
+  border-radius: 50%;
+  background: #f5d573;
+  position: absolute;
+  right: 4%;
+  top: 43px;
+}
+.adventure :is(.world-star) {
+  position: absolute;
+  left: 1%;
+  top: 138px;
+  font-size: 64px;
+  color: #4b648e;
+  transform: rotate(15deg);
+}
+.adventure :is(.world-landscape) {
+  position: absolute;
+  width: calc(100% + 24px);
+  height: 480px;
+  bottom: 82px;
+  left: -12px;
+  border-radius: 0 0 80px 80px;
+}
+.adventure :is(.phone-experience) {
+  position: relative;
+  z-index: 1;
+  padding-top: 8px;
+}
+.adventure :is(.phone) {
+  position: relative;
+  width: 284px;
+  height: 522px;
+  background: #f8f9fb;
+  border: 7px solid #24334d;
+  border-radius: 43px;
+  margin: 0 auto;
+  box-shadow:
+    0 24px 45px #172b4d2c,
+    inset 0 0 0 1px #ffffff;
+  overflow: hidden;
+  transform: rotate(5deg);
+}
+.adventure :is(.phone-status) {
+  height: 39px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+  font-size: 10px;
+  font-weight: 700;
+}
+.adventure :is(.phone-island) {
+  height: 17px;
+  width: 73px;
+  border-radius: 20px;
+  background: #24334d;
+}
+.adventure :is(.phone-heading) {
+  padding: 13px 12px;
+  display: flex;
+  gap: 9px;
+  align-items: center;
+  border-bottom: 1px solid #dfe2e8;
+}
+.adventure :is(.phone-back) {
+  font-size: 29px;
+}
+.adventure :is(.demo-avatar) {
+  flex-shrink: 0;
+  width: 34px;
+  height: 34px;
+  border-radius: 13px;
+  display: grid;
+  place-items: center;
+  background: #bccae1;
+  font-weight: 700;
+}
+.adventure :is(.demo-avatar.blue) {
+  background: #c3deed;
+}
+.adventure :is(.demo-avatar.yellow) {
+  background: #f5df9e;
+}
+.adventure :is(.phone-heading strong) {
+  font-size: 13px;
+  display: block;
+}
+.adventure :is(.phone-heading small) {
+  font-size: 8px;
+  color: #646c7a;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.adventure :is(.phone-heading i) {
+  width: 4px;
+  height: 4px;
+  background: #506384;
+  border-radius: 50%;
+}
+.adventure :is(.phone-menu) {
+  margin-left: auto;
+}
+.adventure :is(.phone-messages) {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 17px 14px;
+  height: 325px;
+}
+.adventure :is(.demo-date) {
+  text-align: center;
+  font-size: 6px;
+  letter-spacing: 1px;
+  color: #777e8b;
+  margin-bottom: 6px;
+}
+.adventure :is(.demo-message) {
+  background: #e4e8ee;
+  padding: 10px 12px;
+  border-radius: 13px 13px 13px 3px;
+  font-size: 10px;
+  line-height: 1.5;
+  max-width: 88%;
+  align-self: flex-start;
+}
+.adventure :is(.demo-message.sent) {
+  align-self: flex-end;
+  color: #fff;
+  background: #2e456d;
+  border-radius: 13px 13px 3px 13px;
+}
+.adventure :is(.demo-message.new-message) {
+  animation: message-arrive 0.35s ease-out;
+}
+@keyframes message-arrive {
+  from {
+    opacity: 0;
+    transform: translateY(9px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.adventure :is(.typing-indicator) {
+  display: flex;
+  gap: 3px;
+  padding: 10px;
+}
+.adventure :is(.typing-indicator span) {
+  width: 4px;
+  height: 4px;
+  background: #7d8695;
+  border-radius: 50%;
+  animation: typing-bounce 1s ease-in-out infinite alternate;
+}
+.adventure :is(.typing-indicator span:nth-child(2)) {
+  animation-delay: 0.2s;
+}
+.adventure :is(.typing-indicator span:nth-child(3)) {
+  animation-delay: 0.4s;
+}
+@keyframes typing-bounce {
+  to {
+    transform: translateY(-3px);
+    opacity: 0.3;
+  }
+}
+.adventure :is(.phone-compose) {
+  margin: 0 12px;
+  padding: 7px 7px 7px 12px;
+  border: 1px solid #dbdfe5;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 9px;
+  color: #6b717c;
+}
+.adventure :is(.phone-compose b) {
+  background: #e5bb56;
+  color: #24334d;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 17px;
+}
+.adventure :is(.phone-home) {
+  width: 80px;
+  height: 3px;
+  border-radius: 5px;
+  background: #24334d;
+  margin: 13px auto;
+}
+.adventure :is(.floating-note) {
+  position: absolute;
+  z-index: 2;
+  box-shadow: 0 9px 25px #172b4d12;
+}
+.adventure :is(.note-map) {
+  top: 64px;
+  left: -12px;
+  padding: 12px 18px;
+  background: #f9e8ad;
+  border-radius: 9px;
+  font-size: 12px;
+  font-weight: 600;
+  transform: rotate(-9deg);
+}
+.adventure :is(.note-map > span) {
+  font-size: 22px;
+  padding-right: 7px;
+}
+.adventure :is(.note-message) {
+  bottom: 132px;
+  right: -23px;
+  background: #fff;
+  border: 1px solid #dee2e9;
+  border-radius: 13px;
+  padding: 14px 17px;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  transform: rotate(-5deg);
+}
+.adventure :is(.note-icon) {
+  width: 35px;
+  height: 35px;
+  border-radius: 11px;
+  background: #f7dc81;
+  display: grid;
+  place-items: center;
+  font-size: 24px;
+}
+.adventure :is(.note-message strong) {
+  font-size: 10px;
+  display: block;
+}
+.adventure :is(.note-message small) {
+  font-size: 9px;
+  color: #787e87;
+}
+.adventure :is(.demo-controls) {
+  display: flex;
+  gap: 7px;
+  align-items: center;
+  justify-content: center;
+  margin-top: 31px;
+}
+.adventure :is(.mood-options) {
+  display: flex;
+  padding: 4px;
+  border: 1px solid #d7dbe2;
+  background: #fff;
+  border-radius: 30px;
+  gap: 2px;
+}
+.adventure :is(.mood-options button, .pause-demo) {
+  border: 0;
+  background: transparent;
+  color: #515a69;
+  padding: 8px 11px;
+  font-size: 10px;
+  border-radius: 20px;
+}
+.adventure :is(.mood-options button.active) {
+  background: #21375c;
+  color: white;
+}
+.adventure :is(.pause-demo) {
+  border: 1px solid #d7dbe2;
+  background: #fff;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+}
+.adventure :is(.demo-caption) {
+  text-align: center;
+  color: #707782;
+  font-size: 9px;
+  margin-top: 9px !important;
+}
+.adventure :is(.motion-paused *) {
+  animation-play-state: paused !important;
+}
+.adventure :is(.adventure-ribbon) {
+  background: #d9e1ef;
+  border-block: 1px solid #ccd5e5;
+  padding: 20px 5%;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  gap: 25px;
+  font-size: 12px;
+  font-weight: 600;
+}
+.adventure :is(.adventure-ribbon i) {
+  color: #63789b;
+  font-size: 23px;
+  font-style: normal;
+}
+.adventure :is(.section-wrap) {
+  max-width: 1240px;
+  margin: auto;
+  padding: 94px 5%;
+  scroll-margin-top: 28px;
+}
+.adventure :is(.section-intro) {
+  text-align: center;
+}
+.adventure :is(.section-intro .adventure-eyebrow) {
+  justify-content: center;
+}
+.adventure h2 {
+  font-size: clamp(30px, 3.2vw, 44px);
+  letter-spacing: -1.7px;
+  line-height: 1.15;
+  font-weight: 600;
+  margin-top: 16px;
+}
+.adventure :is(.section-intro > p:last-child) {
+  font-size: 14px;
+  color: #666e7b;
+  margin-top: 19px;
+  line-height: 1.8;
+}
+.adventure :is(.possibility-grid) {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 23px;
+  margin-top: 42px;
+}
+.adventure :is(.possibility-card) {
+  border: 1px solid #d9dde5;
+  border-radius: 17px;
+  overflow: hidden;
+}
+.adventure :is(.card-art) {
+  height: 190px;
+  position: relative;
+  overflow: hidden;
+  background: #dce1e9;
+}
+.adventure :is(.unwind .card-art) {
+  background: #dfecf1;
+}
+.adventure :is(.banter .card-art) {
+  background: #f7eabf;
+}
+.adventure :is(.art-label) {
+  position: absolute;
+  bottom: 15px;
+  left: 18px;
+  font-size: 8px;
+  letter-spacing: 1.2px;
+  font-weight: 600;
+  z-index: 1;
+}
+.adventure :is(.art-sun) {
+  position: absolute;
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  background: #f5cf6b;
+  top: 23px;
+  right: 56px;
+}
+.adventure :is(.art-mountain) {
+  position: absolute;
+  width: 240px;
+  height: 170px;
+  clip-path: polygon(50% 0, 100% 100%, 0 100%);
+  bottom: 0;
+  background: #697c9d;
+  left: -25px;
+}
+.adventure :is(.art-mountain.two) {
+  left: 90px;
+  width: 200px;
+  height: 130px;
+  background: #394f75;
+}
+.adventure :is(.art-flag) {
+  position: absolute;
+  top: 6px;
+  left: 80px;
+  font-size: 35px;
+  color: #1d3255;
+}
+.adventure :is(.art-orbit) {
+  position: absolute;
+  border: 1px solid #acc9cf;
+  border-radius: 50%;
+  width: 190px;
+  height: 190px;
+  left: calc(50% - 95px);
+  top: -19px;
+}
+.adventure :is(.art-cup) {
+  position: absolute;
+  font-size: 79px;
+  left: calc(50% - 49px);
+  top: 22px;
+  transform: rotate(-12deg);
+}
+.adventure :is(.art-spark) {
+  position: absolute;
+  top: 23px;
+  right: 42px;
+  font-size: 39px;
+}
+.adventure :is(.art-bubble) {
+  position: absolute;
+  background: #fffdf3;
+  padding: 13px 20px;
+  border-radius: 15px 15px 15px 2px;
+  top: 29px;
+  left: 28px;
+  font-size: 18px;
+  transform: rotate(-7deg);
+}
+.adventure :is(.art-bubble.second) {
+  background: #374a6b;
+  color: #fff;
+  top: 89px;
+  right: 20px;
+  left: auto;
+  font-size: 13px;
+  transform: rotate(5deg);
+  border-radius: 15px 15px 2px 15px;
+}
+.adventure :is(.possibility-body) {
+  padding: 25px;
+}
+.adventure :is(.card-number) {
+  font-size: 8px;
+  letter-spacing: 1.5px;
+  color: #6b7382;
+}
+.adventure h3 {
+  font-size: 21px;
+  font-weight: 600;
+  letter-spacing: -0.6px;
+}
+.adventure :is(.possibility-body h3) {
+  margin-top: 10px;
+}
+.adventure :is(.possibility-body p) {
+  font-size: 13px;
+  color: #646b77;
+  line-height: 1.8;
+  margin-top: 12px;
+}
+.adventure :is(.crew-section) {
+  padding-top: 10px;
+}
+.adventure :is(.crew-heading) {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 22px;
+  margin-bottom: 35px;
+}
+.adventure :is(.adventure-crew) {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+}
+.adventure :is(.crew-card) {
+  background: #fff;
+  border: 1px solid #dadee6;
+  border-radius: 15px;
+  overflow: hidden;
+  transition: transform 0.2s;
+}
+.adventure :is(.crew-card:hover) {
+  transform: translateY(-5px);
+}
+.adventure :is(.crew-image) {
+  aspect-ratio: 4/4.5;
+  background: #dee3eb;
+}
+.adventure :is(.crew-image img) {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.adventure :is(.crew-info) {
+  padding: 18px;
+}
+.adventure :is(.crew-info h3) {
+  display: flex;
+  justify-content: space-between;
+}
+.adventure :is(.crew-info p) {
+  font-size: 12px;
+  color: #646b77;
+  margin-top: 9px;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.adventure :is(.crew-tag) {
+  display: block;
+  font-size: 9px;
+  color: #525c6e;
+  margin-top: 16px;
+}
+.adventure :is(.crew-fallback) {
+  padding: 33px;
+  background: #e5eaf2;
+  border-radius: 16px;
+  display: flex;
+  gap: 25px;
+  align-items: center;
+}
+.adventure :is(.crew-fallback > span) {
+  font-size: 45px;
+}
+.adventure :is(.crew-fallback p) {
+  font-size: 13px;
+  margin-top: 7px;
+  color: #646b77;
+}
+.adventure :is(.crew-fallback .adventure-button) {
+  flex-shrink: 0;
+  margin-left: auto;
+}
+.adventure :is(.adventure-closing) {
+  position: relative;
+  overflow: hidden;
+  background: #dfe4ec;
+  padding: 72px 24px;
+  text-align: center;
+}
+.adventure :is(.adventure-closing .adventure-eyebrow) {
+  justify-content: center;
+}
+.adventure :is(.adventure-closing h2) {
+  font-size: clamp(40px, 5vw, 64px);
+  margin-bottom: 27px;
+}
+.adventure :is(.adventure-closing h2 span) {
+  color: #395381;
+}
+.adventure :is(.adventure-closing > p:last-of-type) {
+  margin-top: 16px;
+  font-size: 11px;
+  color: #5c6473;
+}
+.adventure :is(.closing-flower) {
+  position: absolute;
+  font-size: 210px;
+  color: #b9c3d4;
+  left: 6%;
+  top: 42px;
+  transform: rotate(10deg);
+  pointer-events: none;
+}
+.adventure :is(.adventure-footer) {
+  max-width: 1320px;
+  padding: 38px 5%;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+.adventure :is(.adventure-footer .adventure-logo) {
+  font-size: 24px;
+}
+.adventure :is(.adventure-footer p, .adventure-footer small) {
+  font-size: 11px;
+  color: #6c727d;
+}
+.adventure :is(.adventure-footer > div) {
+  display: flex;
+  gap: 25px;
+  margin-left: auto;
+  font-size: 12px;
+}
+.adventure :is(.adventure-footer small) {
+  width: 100%;
+  border-top: 1px solid #dce0e8;
+  padding-top: 20px;
+}
+@media (min-width: 1440px) {
+  .adventure :is(.adventure-hero) {
+    gap: 70px;
+  }
+}
+@media (max-width: 1050px) {
+  .adventure :is(.adventure-nav nav) {
+    display: none;
+  }
+  .adventure :is(.adventure-hero) {
+    gap: 24px;
+    padding-inline: 5%;
+  }
+  .adventure h1 {
+    letter-spacing: -2.8px;
+  }
+  .adventure :is(.note-message) {
+    right: -12px;
+  }
+  .adventure :is(.note-map) {
+    left: -10px;
+    font-size: 10px;
+  }
+  .adventure :is(.hero-actions) {
+    gap: 15px;
+  }
+  .adventure :is(.hero-description) {
+    font-size: 15px;
+  }
+  .adventure :is(.adventure-crew) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .adventure :is(.closing-flower) {
+    left: -50px;
+    opacity: 0.6;
+  }
+}
+@media (max-width: 760px) {
+  .adventure :is(.adventure-nav) {
+    padding: 20px 6%;
+  }
+  .adventure :is(.nav-actions) {
+    gap: 18px;
+  }
+  .adventure :is(.adventure-logo) {
+    font-size: 27px;
+  }
+  .adventure :is(.adventure-hero) {
+    grid-template-columns: 1fr;
+    padding: 40px 7% 35px;
+    gap: 27px;
+  }
+  .adventure :is(.hero-copy) {
+    padding-bottom: 0;
+  }
+  .adventure h1 {
+    font-size: clamp(48px, 9vw, 68px);
+    letter-spacing: -2.8px;
+  }
+  .adventure :is(.adventure-eyebrow) {
+    font-size: 8px;
+    letter-spacing: 1.3px;
+  }
+  .adventure :is(.hero-description) {
+    max-width: 490px;
+  }
+  .adventure :is(.hero-footnote) {
+    margin-top: 24px;
+  }
+  .adventure :is(.hero-world) {
+    max-width: 480px;
+    width: 100%;
+    margin: auto;
+    padding-top: 22px;
+  }
+  .adventure :is(.note-map) {
+    left: 0;
+  }
+  .adventure :is(.note-message) {
+    right: -8px;
+  }
+  .adventure :is(.world-orbit) {
+    inset-inline: 0;
+  }
+  .adventure :is(.world-landscape) {
+    width: 100%;
+    left: 0;
+  }
+  .adventure :is(.world-star) {
+    font-size: 45px;
+    left: 2%;
+  }
+  .adventure :is(.adventure-ribbon) {
+    flex-wrap: wrap;
+    gap: 12px 20px;
+    padding: 18px;
+    font-size: 10px;
+  }
+  .adventure :is(.adventure-ribbon i) {
+    font-size: 15px;
+  }
+  .adventure :is(.adventure-ribbon span) {
+    width: 35%;
+    text-align: center;
+  }
+  .adventure :is(.adventure-ribbon i:nth-child(4)) {
+    display: none;
+  }
+  .adventure :is(.adventure-ribbon i:last-child) {
+    display: none;
+  }
+  .adventure :is(.section-wrap) {
+    padding: 58px 7%;
+  }
+  .adventure :is(.possibility-grid) {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .adventure :is(.possibility-card) {
+    display: grid;
+    grid-template-columns: 0.85fr 1fr;
+  }
+  .adventure :is(.card-art) {
+    height: 100%;
+    min-height: 220px;
+  }
+  .adventure :is(.art-label) {
+    font-size: 6px;
+    left: 10px;
+    right: 8px;
+  }
+  .adventure :is(.possibility-body) {
+    padding: 22px 18px;
+  }
+  .adventure :is(.art-bubble) {
+    left: 12px;
+    padding: 10px;
+    font-size: 14px;
+  }
+  .adventure :is(.art-bubble.second) {
+    right: 6px;
+    font-size: 10px;
+  }
+  .adventure :is(.crew-heading) {
+    align-items: start;
+    flex-direction: column;
+  }
+  .adventure :is(.adventure-crew) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+  .adventure :is(.crew-info) {
+    padding: 14px;
+  }
+  .adventure :is(.crew-fallback) {
+    flex-wrap: wrap;
+    padding: 25px;
+    gap: 15px;
+  }
+  .adventure :is(.crew-fallback > span) {
+    display: none;
+  }
+  .adventure :is(.crew-fallback .adventure-button) {
+    margin-left: 0;
+  }
+  .adventure :is(.adventure-closing) {
+    padding: 58px 20px;
+  }
+  .adventure :is(.closing-flower) {
+    display: none;
+  }
+  .adventure :is(.adventure-footer) {
+    padding: 30px 7%;
+    gap: 14px;
+  }
+  .adventure :is(.adventure-footer > div) {
+    width: 100%;
+    margin-left: 0;
+  }
+  .adventure h3 {
+    font-size: 19px;
+  }
+}
+@media (max-width: 390px) {
+  .adventure :is(.hero-world) {
+    margin-inline: -7px;
+    width: calc(100% + 14px);
+  }
+  .adventure :is(.note-map) {
+    left: -7px;
+    padding: 8px 10px;
+  }
+  .adventure :is(.note-message) {
+    right: -10px;
+    padding: 10px;
+  }
+  .adventure :is(.note-message strong) {
+    font-size: 9px;
+  }
+  .adventure :is(.note-message small) {
+    font-size: 8px;
+  }
+  .adventure :is(.mood-options button) {
+    padding-inline: 8px;
+    font-size: 9px;
+  }
+  .adventure :is(.possibility-card) {
+    grid-template-columns: 1fr;
+  }
+  .adventure :is(.card-art) {
+    min-height: 180px;
+  }
+  .adventure :is(.hero-actions .adventure-button) {
+    font-size: 13px;
+    padding-inline: 19px;
+  }
+  .adventure :is(.nav-actions) {
+    gap: 12px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .adventure *,
+  .adventure *::before,
+  .adventure *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+.adventure .motion-paused .demo-message {
+  animation: none;
+}
+
+.adventure .hero-copy h1 {
+  font-size: clamp(44px, 4.25vw, 61px);
+  letter-spacing: -2.8px;
+}
+.adventure .world-orbit {
+  border-radius: 42px;
+  transform: rotate(-6deg);
+  background: #e7efff;
+  background-image: radial-gradient(#bfcfec 1px, transparent 1px);
+  background-size: 19px 19px;
+}
+.adventure .world-sun {
+  border-radius: 28px;
+  transform: rotate(12deg);
+}
+.adventure .world-star {
+  color: #5880cb;
+  top: 195px;
+}
+.adventure .chat-doodle {
+  position: absolute;
+  font-weight: 600;
+  border-radius: 18px 18px 18px 3px;
+}
+.adventure .doodle-one {
+  top: 21px;
+  left: -15px;
+  padding: 16px 21px;
+  background: #fff;
+  color: #335da8;
+  transform: rotate(-12deg);
+  box-shadow: 0 8px 30px #21478712;
+  font-size: 16px;
+}
+.adventure .doodle-one span {
+  color: #dfa735;
+  padding-left: 10px;
+}
+.adventure .doodle-two {
+  right: -5px;
+  top: 245px;
+  background: #4e75ca;
+  color: white;
+  font-size: 42px;
+  line-height: 1;
+  padding: 4px 20px 19px;
+  transform: rotate(12deg);
+}
+.adventure .doodle-three {
+  bottom: 117px;
+  left: -5px;
+  background: #d4e0ff;
+  color: #315595;
+  padding: 12px 15px;
+  font-size: 11px;
+  transform: rotate(-11deg);
+}
+.adventure .note-map {
+  top: 89px;
+  left: -20px;
+}
+.adventure .notification-preview {
+  text-align: left;
+  color: #213e72;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+.adventure .notification-preview:hover {
+  transform: rotate(-3deg) translateY(-4px);
+}
+.adventure .notification-preview small {
+  display: block;
+}
+.adventure .note-message {
+  right: -28px;
+  bottom: 123px;
+}
+.adventure .message-sender {
+  display: block;
+  font-size: 8px;
+  color: #345eb5;
+  margin-bottom: 3px;
+}
+.adventure .demo-message {
+  padding: 8px 11px;
+}
+.adventure .phone-messages {
+  gap: 8px;
+}
+.adventure .phone-heading small {
+  font-size: 7px;
+}
+.adventure .world-sticker {
+  position: absolute;
+  top: 15px;
+  left: 18px;
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+.adventure .world-city {
+  background: #e0eaff;
+}
+.adventure .world-academy {
+  background: #e8e4fa;
+}
+.adventure .world-heroes {
+  background: #f8eabd;
+}
+.adventure .card-art .art-bubble.first {
+  top: 47px;
+  left: 16px;
+  font-size: 13px;
+  padding: 12px 14px;
+  background: #fff;
+}
+.adventure .card-art .art-bubble.second {
+  top: 103px;
+  right: 12px;
+  font-size: 10px;
+  padding: 12px;
+  background: #355fae;
+}
+.adventure .world-academy .art-bubble.second {
+  background: #7060aa;
+}
+.adventure .world-heroes .art-bubble.second {
+  background: #324977;
+}
+.adventure .world-format {
+  display: block;
+  font-size: 10px;
+  border-top: 1px solid #dde5f2;
+  margin-top: 20px;
+  padding-top: 15px;
+  color: #49628e;
+}
+.adventure .world-preview-caption {
+  margin-top: 20px;
+  text-align: center;
+  font-size: 11px;
+  color: #6a7892;
+}
+.adventure .connected-story {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 55px;
+  padding-top: 0;
+  align-items: center;
+}
+.adventure .connected-story h2 {
+  font-size: 32px;
+}
+.adventure .connected-story > div > p:last-child {
+  font-size: 14px;
+  color: #687c9a;
+  line-height: 1.8;
+  margin-top: 20px;
+  max-width: 440px;
+}
+.adventure .story-messages {
+  padding: 28px;
+  background: #eef2fc;
+  border-radius: 24px;
+}
+.adventure .story-messages > div {
+  background: #fff;
+  border: 1px solid #dbe3f5;
+  padding: 20px;
+  border-radius: 15px 15px 15px 3px;
+  box-shadow: 0 5px 20px #253f7110;
+}
+.adventure .story-messages > div + div {
+  margin-top: 16px;
+  margin-left: 24px;
+  background: #fff6d9;
+  transform: rotate(-2deg);
+}
+.adventure .story-messages span {
+  font-size: 8px;
+  letter-spacing: 1px;
+  color: #64779b;
+}
+.adventure .story-messages p {
+  font-size: 13px;
+  line-height: 1.7;
+  margin-top: 9px;
+}
+.adventure .story-messages strong {
+  display: block;
+  color: #4d6cac;
+}
+@media (max-width: 760px) {
+  .adventure .hero-copy h1 {
+    font-size: clamp(36px, 7.9vw, 58px);
+    letter-spacing: -1.7px;
+  }
+  .adventure .hero-world {
+    margin-top: 20px;
+  }
+  .adventure .note-map {
+    left: -8px;
+    font-size: 10px;
+  }
+  .adventure .note-message {
+    right: -8px;
+  }
+  .adventure .doodle-one {
+    left: 0;
+    font-size: 12px;
+  }
+  .adventure .doodle-two {
+    right: -8px;
+  }
+  .adventure .possibility-card {
+    grid-template-columns: 1fr;
+  }
+  .adventure .card-art {
+    height: 195px;
+    min-height: 195px;
+  }
+  .adventure .card-art .art-bubble.first {
+    left: 27px;
+    font-size: 15px;
+  }
+  .adventure .card-art .art-bubble.second {
+    right: 25px;
+    font-size: 12px;
+  }
+  .adventure .connected-story {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+  .adventure .connected-story h2 {
+    font-size: 29px;
+  }
+  .adventure .story-messages {
+    padding: 18px;
+  }
+}
+@media (max-width: 760px) {
+  .adventure .adventure-nav { gap: 12px; }
+  .adventure .nav-actions { gap: 14px; white-space: nowrap; }
+  .adventure .nav-actions .adventure-button { padding: 10px 14px; gap: 12px; }
+}
+@media (max-width: 760px) {
+  .adventure .adventure-logo { font-size: 23px; letter-spacing: -1px; gap: 5px; }
+  .adventure .adventure-logo > span:first-child { font-size: 29px; }
+  .adventure .nav-actions { gap: 10px; font-size: 12px; }
+  .adventure .nav-actions .adventure-button { padding-inline: 10px; gap: 7px; }
+}

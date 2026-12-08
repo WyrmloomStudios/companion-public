@@ -1,0 +1,9 @@
+# The build context for the worker image is the whole repository, and the
+# image needs two files and the graphs from it. Named after the Dockerfile
+# and kept beside it, so it applies to that build alone and to nothing else
+# built from the root. Without it a local build sends node_modules and
+# everything else.
+*
+!api/workflows/worker/check-nodes.py
+!api/workflows/worker/extra_model_paths.yaml
+!api/workflows/*.json

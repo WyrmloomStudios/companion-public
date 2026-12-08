@@ -1,0 +1,311 @@
+{
+  "410": {
+    "inputs": {
+      "filename_prefix": "Krea2-realism",
+      "images": [
+        "500",
+        0
+      ]
+    },
+    "class_type": "SaveImage",
+    "_meta": {
+      "title": "Save Image"
+    }
+  },
+  "422": {
+    "inputs": {
+      "resize_to_input": "false",
+      "width": 1088,
+      "height": 1440,
+      "mask_channel": "red",
+      "invert_mask": false,
+      "latent_type": "16_channels",
+      "interpolation": "lanczos",
+      "method": "fill / crop",
+      "vae": [
+        "429",
+        0
+      ]
+    },
+    "class_type": "VAEEncodeAdvanced",
+    "_meta": {
+      "title": "VAEEncodeAdvanced"
+    }
+  },
+  "424": {
+    "inputs": {
+      "tile_size": 512,
+      "overlap": 64,
+      "temporal_size": 4096,
+      "temporal_overlap": 64,
+      "samples": [
+        "427",
+        1
+      ],
+      "vae": [
+        "429",
+        0
+      ]
+    },
+    "class_type": "VAEDecodeTiled",
+    "_meta": {
+      "title": "VAE Decode (Tiled)"
+    }
+  },
+  "426": {
+    "inputs": {
+      "eta": 0.5,
+      "sampler_name": "linear/euler",
+      "scheduler": "beta",
+      "steps": 15,
+      "steps_to_run": 12,
+      "denoise": 1,
+      "cfg": 1,
+      "seed": [
+        "433",
+        0
+      ],
+      "sampler_mode": "standard",
+      "bongmath": true,
+      "positive": [
+        "439",
+        0
+      ],
+      "latent_image": [
+        "422",
+        3
+      ],
+      "model": [
+        "459",
+        0
+      ],
+      "negative": [
+        "463",
+        0
+      ]
+    },
+    "class_type": "ClownsharKSampler_Beta",
+    "_meta": {
+      "title": "ClownsharKSampler"
+    }
+  },
+  "427": {
+    "inputs": {
+      "eta": 0.5,
+      "sampler_name": "exponential/res_4s_munthe-kaas",
+      "scheduler": "kl_optimal",
+      "steps": 15,
+      "steps_to_run": 3,
+      "denoise": 0.2,
+      "cfg": 1,
+      "seed": [
+        "433",
+        0
+      ],
+      "sampler_mode": "standard",
+      "bongmath": true,
+      "negative": [
+        "428",
+        0
+      ],
+      "latent_image": [
+        "426",
+        1
+      ],
+      "positive": [
+        "439",
+        0
+      ],
+      "model": [
+        "459",
+        0
+      ]
+    },
+    "class_type": "ClownsharKSampler_Beta",
+    "_meta": {
+      "title": "ClownsharKSampler"
+    }
+  },
+  "428": {
+    "inputs": {
+      "text": "",
+      "clip": [
+        "458",
+        1
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "Negative Prompt"
+    }
+  },
+  "429": {
+    "inputs": {
+      "vae_name": "wan_2.1_vae.safetensors"
+    },
+    "class_type": "VAELoader",
+    "_meta": {
+      "title": "Load VAE"
+    }
+  },
+  "430": {
+    "inputs": {
+      "unet_name": "realism_checkpoint.safetensors",
+      "weight_dtype": "default"
+    },
+    "class_type": "UNETLoader",
+    "_meta": {
+      "title": "Load Diffusion Model"
+    }
+  },
+  "431": {
+    "inputs": {
+      "clip_name": "qwen3vl_4b_fp8_scaled.safetensors",
+      "type": "krea2",
+      "device": "default"
+    },
+    "class_type": "CLIPLoader",
+    "_meta": {
+      "title": "Load CLIP"
+    }
+  },
+  "433": {
+    "inputs": {
+      "seed": 173966556613214
+    },
+    "class_type": "SeedGenerator",
+    "_meta": {
+      "title": "Sampler"
+    }
+  },
+  "439": {
+    "inputs": {
+      "text": "Candid photo of a 25-year-old woman sitting at a desk in a cozy bedroom streaming setup, warm smile mid-laugh, looking slightly off-camera. She has a soft oval face, light olive skin with natural texture and faint freckles across the nose, warm hazel-green eyes, slightly thick natural brows, a small beauty mark under her left eye, and shoulder-length wavy chestnut-brown hair with a few loose strands across her face. Minimal makeup, a bit of lip balm shine. Wearing an oversized cream knit sweater over a white tank top, thin gold hoop earrings. Background: soft-focus shelves with plushies and plants, warm string lights, a dim purple LED strip glowing behind the monitor. Lighting: soft key light from a ring light on the left, warm practical lights behind, gentle falloff. Shot on a Sony A7 IV, 50mm f/1.8, shallow depth of field, natural skin pores and fine peach fuzz, true-to-life color, unretouched, photorealistic.",
+      "clip": [
+        "458",
+        1
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "Positive Prompt"
+    }
+  },
+  "458": {
+    "inputs": {
+      "PowerLoraLoaderHeaderWidget": {
+        "type": "PowerLoraLoaderHeaderWidget"
+      },
+      "lora_1": {
+        "on": true,
+        "lora": "WeightSlider_Krea2_v2.safetensors",
+        "strength": 0.25
+      },
+      "lora_2": {
+        "on": true,
+        "lora": "lenovo_Krea2.safetensors",
+        "strength": 0.5
+      },
+      "lora_3": {
+        "on": true,
+        "lora": "skin_detail_slider_krea2_ZT-V1.safetensors",
+        "strength": 0.6
+      },
+      "lora_4": {
+        "on": true,
+        "lora": "RealisticSnapshotKrea2V2.safetensors",
+        "strength": 1.5
+      },
+      "➕ Add Lora": "",
+      "model": [
+        "430",
+        0
+      ],
+      "clip": [
+        "431",
+        0
+      ]
+    },
+    "class_type": "Power Lora Loader (rgthree)",
+    "_meta": {
+      "title": "Power Lora Loader (rgthree)"
+    }
+  },
+  "459": {
+    "inputs": {
+      "lora_name": "character_v1.safetensors",
+      "strength_model": 1,
+      "model": [
+        "458",
+        0
+      ]
+    },
+    "class_type": "LoraLoaderModelOnly",
+    "_meta": {
+      "title": "CharacterLora"
+    }
+  },
+  "463": {
+    "inputs": {
+      "conditioning": [
+        "428",
+        0
+      ]
+    },
+    "class_type": "ConditioningZeroOut",
+    "_meta": {
+      "title": "Conditioning Zero Out"
+    }
+  },
+  "470": {
+    "inputs": {
+      "mode": "skin texture (stable)",
+      "texture_model": "auto (ClearReality photo detail)",
+      "texture_strength": 1,
+      "face_identity_protect": 0.5,
+      "sam3_model": "auto (sam3.1_multiplex_fp16)",
+      "segmentation_threshold": 0.45,
+      "mask_expand": 4,
+      "mask_feather": 12,
+      "seed": 82783340623578,
+      "steps": 8,
+      "cfg": 1,
+      "denoise": 0.12,
+      "preserve_tone": 0.85,
+      "skin_prompt": "photorealistic skin with natural pore-level texture, smooth even skin tone, soft subsurface scattering, clean sharp detail",
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "processing_mode": "auto",
+      "texture_softness": 0.8,
+      "texture_cleanup": 0,
+      "texture_passes": 1,
+      "texture_detail_size": 1.1,
+      "skin_detail_amount": 0.2,
+      "image": [
+        "424",
+        0
+      ]
+    },
+    "class_type": "SkinDetailer",
+    "_meta": {
+      "title": "Skin Detailer (SAM3 • Texture • Refine)"
+    }
+  },
+  "500": {
+    "inputs": {
+      "density": 1.0,
+      "intensity": 0.05,
+      "highlights": 1.0,
+      "supersample_factor": 4,
+      "repeats": 1,
+      "image": [
+        "470",
+        0
+      ]
+    },
+    "class_type": "Film Grain",
+    "_meta": {
+      "title": "Film Grain (0.05-0.12)"
+    }
+  }
+}

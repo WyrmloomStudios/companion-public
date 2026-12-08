@@ -1,0 +1,217 @@
+{
+ "1": {
+  "class_type": "UNETLoader",
+  "inputs": {
+   "unet_name": "realism_checkpoint.safetensors",
+   "weight_dtype": "default"
+  }
+ },
+ "2": {
+  "class_type": "CLIPLoader",
+  "inputs": {
+   "clip_name": "qwen3vl_4b_fp8_scaled.safetensors",
+   "type": "krea2",
+   "device": "default"
+  }
+ },
+ "3": {
+  "class_type": "VAELoader",
+  "inputs": {
+   "vae_name": "wan_2.1_vae.safetensors"
+  }
+ },
+ "L0": {
+  "class_type": "LoraLoaderModelOnly",
+  "inputs": {
+   "model": [
+    "1",
+    0
+   ],
+   "lora_name": "WeightSlider_Krea2_v2.safetensors",
+   "strength_model": 0.25
+  }
+ },
+ "L1": {
+  "class_type": "LoraLoaderModelOnly",
+  "inputs": {
+   "model": [
+    "L0",
+    0
+   ],
+   "lora_name": "lenovo_Krea2.safetensors",
+   "strength_model": 0.5
+  }
+ },
+ "L2": {
+  "class_type": "LoraLoaderModelOnly",
+  "inputs": {
+   "model": [
+    "L1",
+    0
+   ],
+   "lora_name": "skin_detail_slider_krea2_ZT-V1.safetensors",
+   "strength_model": 0.6
+  }
+ },
+ "4": {
+  "class_type": "CLIPTextEncode",
+  "inputs": {
+   "clip": [
+    "2",
+    0
+   ],
+   "text": "Candid photo of a 25-year-old woman sitting at a desk in a cozy bedroom streaming setup, warm smile mid-laugh, looking slightly off-camera. She has a soft oval face, light olive skin with natural texture and faint freckles across the nose, warm hazel-green eyes, slightly thick natural brows, a small beauty mark under her left eye, and shoulder-length wavy chestnut-brown hair with a few loose strands across her face. Minimal makeup, a bit of lip balm shine. Wearing an oversized cream knit sweater over a white tank top, thin gold hoop earrings. Background: soft-focus shelves with plushies and plants, warm string lights, a dim purple LED strip glowing behind the monitor. Lighting: soft key light from a ring light on the left, warm practical lights behind, gentle falloff. Shot on a Sony A7 IV, 50mm f/1.8, shallow depth of field, natural skin pores and fine peach fuzz, true-to-life color, unretouched, photorealistic."
+  }
+ },
+ "5": {
+  "class_type": "ConditioningZeroOut",
+  "inputs": {
+   "conditioning": [
+    "4",
+    0
+   ]
+  }
+ },
+ "6": {
+  "class_type": "EmptySD3LatentImage",
+  "inputs": {
+   "width": 1088,
+   "height": 1440,
+   "batch_size": 1
+  }
+ },
+ "7": {
+  "class_type": "ClownsharKSampler_Beta",
+  "inputs": {
+   "eta": 0.5,
+   "steps": 15,
+   "cfg": 1.0,
+   "seed": 136733538400834,
+   "sampler_mode": "standard",
+   "bongmath": true,
+   "model": [
+    "L2",
+    0
+   ],
+   "positive": [
+    "4",
+    0
+   ],
+   "negative": [
+    "5",
+    0
+   ],
+   "sampler_name": "linear/euler",
+   "scheduler": "beta",
+   "steps_to_run": 12,
+   "denoise": 1.0,
+   "latent_image": [
+    "6",
+    0
+   ]
+  }
+ },
+ "8": {
+  "class_type": "ClownsharKSampler_Beta",
+  "inputs": {
+   "eta": 0.5,
+   "steps": 15,
+   "cfg": 1.0,
+   "seed": 136733538400834,
+   "sampler_mode": "standard",
+   "bongmath": true,
+   "model": [
+    "L2",
+    0
+   ],
+   "positive": [
+    "4",
+    0
+   ],
+   "negative": [
+    "5",
+    0
+   ],
+   "sampler_name": "exponential/res_4s_munthe-kaas",
+   "scheduler": "kl_optimal",
+   "steps_to_run": -1,
+   "denoise": 0.2,
+   "latent_image": [
+    "7",
+    1
+   ]
+  }
+ },
+ "9": {
+  "class_type": "VAEDecodeTiled",
+  "inputs": {
+   "samples": [
+    "8",
+    1
+   ],
+   "vae": [
+    "3",
+    0
+   ],
+   "tile_size": 512,
+   "overlap": 64,
+   "temporal_size": 4096,
+   "temporal_overlap": 64
+  }
+ },
+ "10": {
+  "class_type": "SkinDetailer",
+  "inputs": {
+   "mode": "skin texture (stable)",
+   "texture_model": "auto (ClearReality photo detail)",
+   "texture_strength": 1.0,
+   "face_identity_protect": 0.5,
+   "sam3_model": "auto (sam3.1_multiplex_fp16)",
+   "segmentation_threshold": 0.45,
+   "mask_expand": 4,
+   "mask_feather": 12.0,
+   "seed": 3254532674,
+   "steps": 8,
+   "cfg": 1.0,
+   "denoise": 0.12,
+   "preserve_tone": 0.85,
+   "skin_prompt": "photorealistic skin with natural pore-level texture, smooth even skin tone, soft subsurface scattering, clean sharp detail",
+   "sampler_name": "euler",
+   "scheduler": "simple",
+   "processing_mode": "auto",
+   "texture_softness": 0.8,
+   "texture_cleanup": 0.0,
+   "texture_passes": 1,
+   "texture_detail_size": 1.1,
+   "skin_detail_amount": 0.2,
+   "image": [
+    "9",
+    0
+   ]
+  }
+ },
+ "11": {
+  "class_type": "Film Grain",
+  "inputs": {
+   "image": [
+    "10",
+    0
+   ],
+   "density": 1.0,
+   "intensity": 0.12,
+   "highlights": 1.0,
+   "supersample_factor": 4,
+   "repeats": 1
+  }
+ },
+ "99": {
+  "class_type": "SaveImage",
+  "inputs": {
+   "images": [
+    "11",
+    0
+   ],
+   "filename_prefix": "realism/char"
+  }
+ }
+}

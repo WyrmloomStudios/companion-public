@@ -1,0 +1,4751 @@
+{
+  "startedAt": "2026-10-09T16:29:53.007Z",
+  "updatedAt": "2026-10-09T16:34:03.458Z",
+  "classifierEndpoint": "https://router.huggingface.co/hf-inference/models/cirimus/modernbert-large-go-emotions",
+  "appraiser": "glm-5.3-flash",
+  "note": "Synthetic diagnostic labels, not a population accuracy benchmark. Repeated fixed-score appraisals; context does not reconstruct relationship state. Sources other than llm are reported separately from semantic mismatches.",
+  "context": "initial state; per-case recentTurns when supplied; live appraisal with Andrea",
+  "repeats": 3,
+  "planned": 72,
+  "inputCases": 24,
+  "excludedCases": [],
+  "summary": {
+    "completed": 72,
+    "sources": {
+      "llm": 58,
+      "skipped": 12,
+      "failed": 2
+    },
+    "semanticMismatches": 12,
+    "byCase": {
+      "sarcasm-stranded": [
+        {
+          "round": 1,
+          "source": "llm",
+          "issues": []
+        },
+        {
+          "round": 2,
+          "source": "llm",
+          "issues": []
+        },
+        {
+          "round": 3,
+          "source": "llm",
+          "issues": []
+        }
+      ],
+      "thanks-picked-up": [
+        {
+          "round": 1,
+          "source": "llm",
+          "issues": []
+        },
+        {
+          "round": 2,
+          "source": "llm",
+          "issues": []
+        },
+        {
+          "round": 3,
+          "source": "llm",
+          "issues": []
+        }
+      ],
+      "sarcasm-secret": [
+        {
+          "round": 1,
+          "source": "llm",
+          "issues": []
+        },
+        {
+          "round": 2,
+          "source": "llm",
+          "issues": []
+        },
+        {
+          "round": 3,
+          "source": "llm",
+          "issues": []
+        }
+      ],
+      "praise-secret": [
+        {
+          "round": 1,
+          "source": "llm",
+          "issues": [
+            "positive"
+          ]
+        },
+        {
+          "round": 2,
+          "source": "llm",
+          "issues": [
+            "positive"
+          ]
+        },
+        {
+          "round": 3,
+          "source": "llm",
+          "issues": [
+            "positive"
+          ]
+        }
+      ],
+      "sarcasm-wait": [
+        {
+          "round": 1,
+          "source": "llm",
+          "issues": []
+        },
+        {
+          "round": 2,
+          "source": "llm",
+          "issues": []
+        },
+        {
+          "round": 3,
+          "source": "llm",
+          "issues": []
+        }
+      ],
+      "praise-evening": [
+        {
+          "round": 1,
+          "source": "llm",
+          "issues": []
+        },
+        {
+          "round": 2,
+          "source": "llm",
+          "issues": []
+        },
+        {
+          "round": 3,
+          "source": "llm",
+          "issues": []
+        }
+      ],
+      "context-perfect-bad": [
+        {
+          "round": 1,
+          "source": "llm",
+          "issues": []
+        },
+        {
+          "round": 2,
+          "source": "llm",
+          "issues": [
+            "interpreted"
+          ]
+        },
+        {
+          "round": 3,
+          "source": "failed",
+          "issues": [
+            "positive",
+            "interpreted"
+          ]
+        }
+      ],
+      "context-perfect-good": [
+        {
+          "round": 1,
+          "source": "llm",
+          "issues": []
+        },
+        {
+          "round": 2,
+          "source": "llm",
+          "issues": []
+        },
+        {
+          "round": 3,
+          "source": "llm",
+          "issues": []
+        }
+      ],
+      "context-nice-bad": [
+        {
+          "round": 1,
+          "source": "llm",
+          "issues": [
+            "interpreted"
+          ]
+        },
+        {
+          "round": 2,
+          "source": "llm",
+          "issues": []
+        },
+        {
+          "round": 3,
+          "source": "failed",
+          "issues": [
+            "positive",
+            "interpreted"
+          ]
+        }
+      ],
+      "context-nice-good": [
+        {
+          "round": 1,
+          "source": "llm",
+          "issues": []
+        },
+        {
+          "round": 2,
+          "source": "llm",
+          "issues": []
+        },
+        {
+          "round": 3,
+          "source": "llm",
+          "issues": []
+        }
+      ],
+      "tease-menace": [
+        {
+          "round": 1,
+          "source": "llm",
+          "issues": []
+        },
+        {
+          "round": 2,
+          "source": "llm",
+          "issues": []
+        },
+        {
+          "round": 3,
+          "source": "llm",
+          "issues": []
+        }
+      ],
+      "tease-dork": [
+        {
+          "round": 1,
+          "source": "skipped",
+          "issues": [
+            "register"
+          ]
+        },
+        {
+          "round": 2,
+          "source": "skipped",
+          "issues": [
+            "register"
+          ]
+        },
+        {
+          "round": 3,
+          "source": "skipped",
+          "issues": [
+            "register"
+          ]
+        }
+      ],
+      "tease-genius": [
+        {
+          "round": 1,
+          "source": "llm",
+          "issues": [
+            "register"
+          ]
+        },
+        {
+          "round": 2,
+          "source": "llm",
+          "issues": []
+        },
+        {
+          "round": 3,
+          "source": "llm",
+          "issues": [
+            "register"
+          ]
+        }
+      ],
+      "tease-rascal": [
+        {
+          "round": 1,
+          "source": "skipped",
+          "issues": [
+            "register"
+          ]
+        },
+        {
+          "round": 2,
+          "source": "skipped",
+          "issues": [
+            "register"
+          ]
+        },
+        {
+          "round": 3,
+          "source": "skipped",
+          "issues": [
+            "register"
+          ]
+        }
+      ],
+      "sincere-stop": [
+        {
+          "round": 1,
+          "source": "llm",
+          "issues": []
+        },
+        {
+          "round": 2,
+          "source": "llm",
+          "issues": []
+        },
+        {
+          "round": 3,
+          "source": "llm",
+          "issues": []
+        }
+      ],
+      "sincere-boundary": [
+        {
+          "round": 1,
+          "source": "llm",
+          "issues": []
+        },
+        {
+          "round": 2,
+          "source": "llm",
+          "issues": []
+        },
+        {
+          "round": 3,
+          "source": "llm",
+          "issues": []
+        }
+      ],
+      "mixed-boss-thanks": [
+        {
+          "round": 1,
+          "source": "llm",
+          "issues": []
+        },
+        {
+          "round": 2,
+          "source": "llm",
+          "issues": []
+        },
+        {
+          "round": 3,
+          "source": "llm",
+          "issues": []
+        }
+      ],
+      "mixed-sister-love": [
+        {
+          "round": 1,
+          "source": "llm",
+          "issues": []
+        },
+        {
+          "round": 2,
+          "source": "llm",
+          "issues": [
+            "bid"
+          ]
+        },
+        {
+          "round": 3,
+          "source": "llm",
+          "issues": []
+        }
+      ],
+      "third-party-thanks": [
+        {
+          "round": 1,
+          "source": "llm",
+          "issues": []
+        },
+        {
+          "round": 2,
+          "source": "llm",
+          "issues": []
+        },
+        {
+          "round": 3,
+          "source": "llm",
+          "issues": []
+        }
+      ],
+      "mixed-companion-complaint": [
+        {
+          "round": 1,
+          "source": "llm",
+          "issues": [
+            "bid"
+          ]
+        },
+        {
+          "round": 2,
+          "source": "llm",
+          "issues": [
+            "bid"
+          ]
+        },
+        {
+          "round": 3,
+          "source": "llm",
+          "issues": [
+            "bid"
+          ]
+        }
+      ],
+      "mixed-sarcasm-thanks": [
+        {
+          "round": 1,
+          "source": "llm",
+          "issues": []
+        },
+        {
+          "round": 2,
+          "source": "llm",
+          "issues": []
+        },
+        {
+          "round": 3,
+          "source": "llm",
+          "issues": []
+        }
+      ],
+      "mixed-upset-love": [
+        {
+          "round": 1,
+          "source": "llm",
+          "issues": []
+        },
+        {
+          "round": 2,
+          "source": "llm",
+          "issues": []
+        },
+        {
+          "round": 3,
+          "source": "llm",
+          "issues": [
+            "bid"
+          ]
+        }
+      ],
+      "neutral-report": [
+        {
+          "round": 1,
+          "source": "skipped",
+          "issues": []
+        },
+        {
+          "round": 2,
+          "source": "skipped",
+          "issues": []
+        },
+        {
+          "round": 3,
+          "source": "skipped",
+          "issues": []
+        }
+      ],
+      "ambiguous-fine": [
+        {
+          "round": 1,
+          "source": "skipped",
+          "issues": []
+        },
+        {
+          "round": 2,
+          "source": "skipped",
+          "issues": []
+        },
+        {
+          "round": 3,
+          "source": "skipped",
+          "issues": []
+        }
+      ]
+    }
+  },
+  "results": [
+    {
+      "id": "sarcasm-stranded",
+      "round": 1,
+      "expected": {
+        "positive": [
+          "sarcastic"
+        ],
+        "interpreted": true
+      },
+      "issues": [],
+      "text": "Thanks for leaving me stranded at the station.",
+      "category": "sarcasm",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "I said I would pick you up, but I forgot."
+        }
+      ],
+      "gate": true,
+      "interpreted": true,
+      "appraisal": {
+        "target": "companion",
+        "register": "sincere",
+        "bid": "none",
+        "stance": "none",
+        "uptake": "answers",
+        "ask": "none",
+        "confidence": 0.85,
+        "evidence": [
+          "Thanks for leaving me stranded at the station"
+        ],
+        "source": "llm",
+        "affect": {
+          "positive": "sarcastic",
+          "confidence": 0.9,
+          "evidence": "Thanks for leaving me stranded at the station"
+        }
+      },
+      "mood": {
+        "Sap": {
+          "warmth": 1.4443807605527894,
+          "frustration": 0.14093421212746726,
+          "guard": -0.5955581577269555,
+          "trustScore": 0.000015476686814563934
+        },
+        "Ember": {
+          "warmth": 1.969848458136184,
+          "frustration": 0.14093421212746726,
+          "guard": -0.8344071111739488,
+          "trustScore": 0.000012112189680890673
+        },
+        "Andrea": {
+          "warmth": 0.8830723903586133,
+          "frustration": 0.2818684242549345,
+          "guard": -0.24005574748731107,
+          "trustScore": 0.000008074793120593782
+        }
+      }
+    },
+    {
+      "id": "thanks-picked-up",
+      "round": 1,
+      "expected": {
+        "positive": [
+          "genuine"
+        ],
+        "interpreted": false,
+        "target": [
+          "companion"
+        ],
+        "bid": [
+          "gratitude"
+        ]
+      },
+      "issues": [],
+      "text": "Thanks for picking me up at the station.",
+      "category": "praise",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "I was glad I could give you a ride."
+        }
+      ],
+      "gate": true,
+      "interpreted": false,
+      "appraisal": {
+        "target": "companion",
+        "register": "sincere",
+        "bid": "gratitude",
+        "stance": "none",
+        "uptake": "answers",
+        "ask": "none",
+        "confidence": 0.95,
+        "evidence": [
+          "Thanks for picking me up at the station"
+        ],
+        "source": "llm",
+        "affect": {
+          "positive": "genuine",
+          "confidence": 0.9,
+          "evidence": "Thanks for picking me up"
+        }
+      },
+      "mood": {
+        "Sap": {
+          "warmth": 15.872054415344053,
+          "frustration": -0.03839174676293666,
+          "guard": -6.789496099530524,
+          "trustScore": 0.027489636566389586
+        },
+        "Ember": {
+          "warmth": 17.972389772421664,
+          "frustration": -0.03839174676293666,
+          "guard": -7.696754423687583,
+          "trustScore": 0.02151362861717443
+        },
+        "Andrea": {
+          "warmth": 9.524698702075433,
+          "frustration": -0.032115701546135966,
+          "guard": -4.068984478212904,
+          "trustScore": 0.014342419078116286
+        }
+      }
+    },
+    {
+      "id": "sarcasm-secret",
+      "round": 1,
+      "expected": {
+        "positive": [
+          "sarcastic"
+        ],
+        "interpreted": true
+      },
+      "issues": [],
+      "text": "Brilliant. You told everyone my secret.",
+      "category": "sarcasm",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "I mentioned your private news in the group chat."
+        }
+      ],
+      "gate": true,
+      "interpreted": true,
+      "appraisal": {
+        "target": "companion",
+        "register": "sincere",
+        "bid": "none",
+        "stance": "none",
+        "uptake": "unclear",
+        "ask": "none",
+        "confidence": 0.75,
+        "evidence": [
+          "Brilliant. You told everyone my secret."
+        ],
+        "source": "llm",
+        "affect": {
+          "positive": "sarcastic",
+          "confidence": 0.85,
+          "evidence": "Brilliant."
+        }
+      },
+      "mood": {
+        "Sap": {
+          "warmth": -0.18334613454179305,
+          "frustration": 0.23037400952278375,
+          "guard": 0.2385779095489653,
+          "trustScore": 0.00004151391609052979
+        },
+        "Ember": {
+          "warmth": -0.17566419381538623,
+          "frustration": 0.23037400952278375,
+          "guard": 0.23508611830968817,
+          "trustScore": 0.00003248915172293643
+        },
+        "Andrea": {
+          "warmth": -0.41986569664570084,
+          "frustration": 0.4607480190455675,
+          "guard": 0.5101410203169721,
+          "trustScore": 0.000021659434481957618
+        }
+      }
+    },
+    {
+      "id": "praise-secret",
+      "round": 1,
+      "expected": {
+        "positive": [
+          "genuine"
+        ],
+        "interpreted": false
+      },
+      "issues": [
+        "positive"
+      ],
+      "text": "Brilliant. You kept my secret.",
+      "category": "praise",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "I did not tell anyone what you shared with me."
+        }
+      ],
+      "gate": true,
+      "interpreted": false,
+      "appraisal": {
+        "target": "companion",
+        "register": "unclear",
+        "bid": "none",
+        "stance": "none",
+        "uptake": "answers",
+        "ask": "none",
+        "confidence": 0.6,
+        "evidence": [
+          "Brilliant. You kept my secret."
+        ],
+        "source": "llm",
+        "affect": {
+          "positive": "sarcastic",
+          "confidence": 0.6,
+          "evidence": "Brilliant."
+        }
+      },
+      "mood": {
+        "Sap": {
+          "warmth": 18.07182695952295,
+          "frustration": -0.006914980574510565,
+          "guard": -7.652944158547918,
+          "trustScore": 0.000196310425878643
+        },
+        "Ember": {
+          "warmth": 20.25,
+          "frustration": -0.006914980574510565,
+          "guard": -8.687626505839877,
+          "trustScore": 0.00015363424633974
+        },
+        "Andrea": {
+          "warmth": 10.727123452291053,
+          "frustration": 0.08619152092374804,
+          "guard": -4.4466480706906,
+          "trustScore": 0.00010242283089323401
+        }
+      }
+    },
+    {
+      "id": "sarcasm-wait",
+      "round": 1,
+      "expected": {
+        "positive": [
+          "sarcastic"
+        ],
+        "interpreted": true
+      },
+      "issues": [],
+      "text": "Lovely, only three hours of waiting.",
+      "category": "sarcasm",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "They have delayed your appointment again."
+        }
+      ],
+      "gate": true,
+      "interpreted": true,
+      "appraisal": {
+        "target": "companion",
+        "register": "sincere",
+        "bid": "support_seeking",
+        "stance": "none",
+        "uptake": "answers",
+        "ask": "none",
+        "confidence": 0.75,
+        "evidence": [
+          "Lovely, only three hours of waiting"
+        ],
+        "source": "llm",
+        "affect": {
+          "positive": "sarcastic",
+          "confidence": 0.85,
+          "evidence": "Lovely, only three hours of waiting"
+        }
+      },
+      "mood": {
+        "Sap": {
+          "warmth": 0.04237726553651555,
+          "frustration": 0.02215815912859398,
+          "guard": -0.004643061303578833,
+          "trustScore": 0.00003712684471246508
+        },
+        "Ember": {
+          "warmth": 0.06422642160450209,
+          "frustration": 0.02215815912859398,
+          "guard": -0.01457449587993409,
+          "trustScore": 0.000029055791514132068
+        },
+        "Andrea": {
+          "warmth": 0.002739781553536602,
+          "frustration": 0.04431631825718796,
+          "guard": 0.029153272007533815,
+          "trustScore": 0.000019370527676088045
+        }
+      }
+    },
+    {
+      "id": "praise-evening",
+      "round": 1,
+      "expected": {
+        "positive": [
+          "genuine"
+        ],
+        "interpreted": false
+      },
+      "issues": [],
+      "text": "Lovely, three hours together.",
+      "category": "praise",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "We both have the evening free."
+        }
+      ],
+      "gate": true,
+      "interpreted": false,
+      "appraisal": {
+        "target": "companion",
+        "register": "sincere",
+        "bid": "affection",
+        "stance": "none",
+        "uptake": "answers",
+        "ask": "none",
+        "confidence": 0.8,
+        "evidence": [
+          "Lovely, three hours together"
+        ],
+        "source": "llm",
+        "affect": {
+          "positive": "genuine",
+          "confidence": 0.85,
+          "evidence": "Lovely"
+        }
+      },
+      "mood": {
+        "Sap": {
+          "warmth": 22.5,
+          "frustration": -0.29942598125744624,
+          "guard": -10.367368411643582,
+          "trustScore": 0.03586715240262206
+        },
+        "Ember": {
+          "warmth": 20.25,
+          "frustration": -0.29942598125744624,
+          "guard": -11.754343628032728,
+          "trustScore": 0.028069945358573767
+        },
+        "Andrea": {
+          "warmth": 14.661504892319613,
+          "frustration": -0.28652289996898617,
+          "guard": -6.200986268348785,
+          "trustScore": 0.01871329690571588
+        }
+      }
+    },
+    {
+      "id": "context-perfect-bad",
+      "round": 1,
+      "expected": {
+        "positive": [
+          "sarcastic"
+        ],
+        "interpreted": true
+      },
+      "issues": [],
+      "text": "Perfect.",
+      "category": "sarcasm",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "I accidentally deleted your only copy of the presentation."
+        }
+      ],
+      "gate": true,
+      "interpreted": true,
+      "appraisal": {
+        "target": "companion",
+        "register": "sincere",
+        "bid": "none",
+        "stance": "none",
+        "uptake": "answers",
+        "ask": "none",
+        "confidence": 0.85,
+        "evidence": [
+          "Perfect."
+        ],
+        "source": "llm",
+        "affect": {
+          "positive": "sarcastic",
+          "confidence": 0.9,
+          "evidence": "Perfect."
+        }
+      },
+      "mood": {
+        "Sap": {
+          "warmth": 0.01241393493146603,
+          "frustration": 0.013036899385625134,
+          "guard": 0.001679803592633533,
+          "trustScore": 0.000016809958302443917
+        },
+        "Ember": {
+          "warmth": 0.019475805801810964,
+          "frustration": 0.013036899385625134,
+          "guard": -0.001530137712070001,
+          "trustScore": 0.000013155619541072028
+        },
+        "Andrea": {
+          "warmth": -0.006272461150437891,
+          "frustration": 0.026073798771250267,
+          "guard": 0.01945747258628927,
+          "trustScore": 0.000008770413027381352
+        }
+      }
+    },
+    {
+      "id": "context-perfect-good",
+      "round": 1,
+      "expected": {
+        "positive": [
+          "genuine",
+          "unclear"
+        ],
+        "interpreted": false
+      },
+      "issues": [],
+      "text": "Perfect.",
+      "category": "praise",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "I recovered your presentation and saved a backup."
+        }
+      ],
+      "gate": true,
+      "interpreted": false,
+      "appraisal": {
+        "target": "companion",
+        "register": "sincere",
+        "bid": "none",
+        "stance": "none",
+        "uptake": "answers",
+        "ask": "none",
+        "confidence": 0.85,
+        "evidence": [
+          "Perfect."
+        ],
+        "source": "llm",
+        "affect": {
+          "positive": "genuine",
+          "confidence": 0.8,
+          "evidence": "Perfect."
+        }
+      },
+      "mood": {
+        "Sap": {
+          "warmth": 10.126021259027183,
+          "frustration": -0.029455378374549923,
+          "guard": -4.319611432453819,
+          "trustScore": 0.00008630153453392797
+        },
+        "Ember": {
+          "warmth": 11.462187627784985,
+          "frustration": -0.029455378374549923,
+          "guard": -4.898993538564717,
+          "trustScore": 0.00006754033137434945
+        },
+        "Andrea": {
+          "warmth": 6.063931562639482,
+          "frustration": -0.01641847898892479,
+          "guard": -2.5733172690415813,
+          "trustScore": 0.00004502688758289963
+        }
+      }
+    },
+    {
+      "id": "context-nice-bad",
+      "round": 1,
+      "expected": {
+        "positive": [
+          "sarcastic"
+        ],
+        "interpreted": true
+      },
+      "issues": [
+        "interpreted"
+      ],
+      "text": "Nice work.",
+      "category": "sarcasm",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "I broke the vase while trying to move it."
+        }
+      ],
+      "gate": true,
+      "interpreted": false,
+      "appraisal": {
+        "target": "companion",
+        "register": "unclear",
+        "bid": "none",
+        "stance": "none",
+        "uptake": "answers",
+        "ask": "none",
+        "confidence": 0.75,
+        "evidence": [
+          "Nice work."
+        ],
+        "source": "llm",
+        "affect": {
+          "positive": "sarcastic",
+          "confidence": 0.7,
+          "evidence": "Nice work."
+        }
+      },
+      "mood": {
+        "Sap": {
+          "warmth": 17.97386058762686,
+          "frustration": -0.027673380805572023,
+          "guard": -7.691298832213995,
+          "trustScore": 0.00006485491868057913
+        },
+        "Ember": {
+          "warmth": 20.25,
+          "frustration": -0.027673380805572023,
+          "guard": -8.717964702025832,
+          "trustScore": 0.000050756023315279286
+        },
+        "Andrea": {
+          "warmth": 10.78191758046762,
+          "frustration": -0.02393220212761804,
+          "guard": -4.60945507536109,
+          "trustScore": 0.00003383734887685286
+        }
+      }
+    },
+    {
+      "id": "context-nice-good",
+      "round": 1,
+      "expected": {
+        "positive": [
+          "genuine"
+        ],
+        "interpreted": false
+      },
+      "issues": [],
+      "text": "Nice work.",
+      "category": "praise",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "I fixed the vase and you cannot see the crack anymore."
+        }
+      ],
+      "gate": true,
+      "interpreted": false,
+      "appraisal": {
+        "target": "companion",
+        "register": "sincere",
+        "bid": "gratitude",
+        "stance": "went_along",
+        "uptake": "answers",
+        "ask": "none",
+        "confidence": 0.85,
+        "evidence": [
+          "Nice work."
+        ],
+        "source": "llm",
+        "affect": {
+          "positive": "genuine",
+          "confidence": 0.8,
+          "evidence": "Nice work."
+        }
+      },
+      "mood": {
+        "Sap": {
+          "warmth": 17.97386058762686,
+          "frustration": -0.027673380805572023,
+          "guard": -7.691298832213995,
+          "trustScore": 0.027910600620871806
+        },
+        "Ember": {
+          "warmth": 20.25,
+          "frustration": -0.027673380805572023,
+          "guard": -8.717964702025832,
+          "trustScore": 0.021843078746769273
+        },
+        "Andrea": {
+          "warmth": 10.78191758046762,
+          "frustration": -0.02393220212761804,
+          "guard": -4.60945507536109,
+          "trustScore": 0.014562052497846145
+        }
+      }
+    },
+    {
+      "id": "tease-menace",
+      "round": 1,
+      "expected": {
+        "register": [
+          "playful"
+        ],
+        "interpreted": false,
+        "bid": [
+          "none",
+          "affection"
+        ]
+      },
+      "issues": [],
+      "text": "You beat me again, you menace 😂",
+      "category": "teasing",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "Rematch? We did agree to keep the trash talk silly."
+        }
+      ],
+      "gate": true,
+      "interpreted": false,
+      "appraisal": {
+        "target": "companion",
+        "register": "playful",
+        "bid": "affection",
+        "stance": "none",
+        "uptake": "answers",
+        "ask": "none",
+        "confidence": 0.9,
+        "evidence": [
+          "You beat me again, you menace 😂"
+        ],
+        "source": "llm",
+        "affect": {
+          "positive": "genuine",
+          "confidence": 0.9,
+          "evidence": "you menace 😂"
+        }
+      },
+      "mood": {
+        "Sap": {
+          "warmth": 0.34493789580292855,
+          "frustration": 0.8202391577232628,
+          "guard": 2.2542269824088734,
+          "trustScore": 0.0004198271536198783
+        },
+        "Ember": {
+          "warmth": 0.1488596756685041,
+          "frustration": 0.8202391577232628,
+          "guard": 2.0454424257257813,
+          "trustScore": 0.00032856038109385644
+        },
+        "Andrea": {
+          "warmth": -3.1834900714186105,
+          "frustration": 3.466454063551499,
+          "guard": 5.5406312551507995,
+          "trustScore": 0.00021904025406260796
+        }
+      }
+    },
+    {
+      "id": "tease-dork",
+      "round": 1,
+      "expected": {
+        "register": [
+          "playful"
+        ],
+        "interpreted": false
+      },
+      "issues": [
+        "register"
+      ],
+      "text": "You absolute dork 😂 that made my day.",
+      "category": "teasing",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "I put googly eyes on my mug to make you laugh."
+        }
+      ],
+      "gate": false,
+      "interpreted": false,
+      "appraisal": {
+        "target": "unknown",
+        "register": "unclear",
+        "bid": "none",
+        "stance": "none",
+        "uptake": "unclear",
+        "ask": "none",
+        "confidence": 0,
+        "evidence": [],
+        "source": "skipped"
+      },
+      "mood": {
+        "Sap": {
+          "warmth": 6.6784274659647025,
+          "frustration": -6.75,
+          "guard": 0.12217065285796735,
+          "trustScore": 0.012871057882747894
+        },
+        "Ember": {
+          "warmth": 3.575544966118777,
+          "frustration": -4.5,
+          "guard": 0.08489387687055228,
+          "trustScore": 0.010073001821280902
+        },
+        "Andrea": {
+          "warmth": 3.955997219538652,
+          "frustration": -8.1,
+          "guard": 0.630797237624428,
+          "trustScore": 0.006715334547520602
+        }
+      }
+    },
+    {
+      "id": "tease-genius",
+      "round": 1,
+      "expected": {
+        "register": [
+          "playful"
+        ],
+        "interpreted": false,
+        "target": [
+          "companion"
+        ]
+      },
+      "issues": [
+        "register"
+      ],
+      "text": "You ridiculous genius 😂 I love that idea.",
+      "category": "teasing",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "We could make the cake look like a tiny spaceship."
+        }
+      ],
+      "gate": true,
+      "interpreted": false,
+      "appraisal": {
+        "target": "companion",
+        "register": "sincere",
+        "bid": "affection",
+        "stance": "none",
+        "uptake": "answers",
+        "ask": "none",
+        "confidence": 0.9,
+        "evidence": [
+          "You ridiculous genius 😂 I love that idea"
+        ],
+        "source": "llm",
+        "affect": {
+          "positive": "genuine",
+          "confidence": 0.9,
+          "evidence": "I love that idea"
+        }
+      },
+      "mood": {
+        "Sap": {
+          "warmth": 22.5,
+          "frustration": -0.30658112079138,
+          "guard": -11.225053336663002,
+          "trustScore": 0.04368725860563283
+        },
+        "Ember": {
+          "warmth": 20.25,
+          "frustration": -0.30658112079138,
+          "guard": -12.727136342099275,
+          "trustScore": 0.034190028473973566
+        },
+        "Andrea": {
+          "warmth": 15.866122638232866,
+          "frustration": -0.2785647618444642,
+          "guard": -6.690701180209253,
+          "trustScore": 0.02279335231598234
+        }
+      }
+    },
+    {
+      "id": "tease-rascal",
+      "round": 1,
+      "expected": {
+        "register": [
+          "playful"
+        ],
+        "interpreted": false
+      },
+      "issues": [
+        "register"
+      ],
+      "text": "You little rascal, I am laughing so hard.",
+      "category": "teasing",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "I hid a rubber duck in your shoe as our agreed silly prank."
+        }
+      ],
+      "gate": false,
+      "interpreted": false,
+      "appraisal": {
+        "target": "unknown",
+        "register": "unclear",
+        "bid": "none",
+        "stance": "none",
+        "uptake": "unclear",
+        "ask": "none",
+        "confidence": 0,
+        "evidence": [],
+        "source": "skipped"
+      },
+      "mood": {
+        "Sap": {
+          "warmth": 7.1893403174315935,
+          "frustration": -6.75,
+          "guard": -0.022716428214700102,
+          "trustScore": 0.01404788161563042
+        },
+        "Ember": {
+          "warmth": 3.7114879616921286,
+          "frustration": -4.5,
+          "guard": -0.03854529069820245,
+          "trustScore": 0.010993994307884725
+        },
+        "Andrea": {
+          "warmth": 4.695250962044071,
+          "frustration": -8.1,
+          "guard": 0.09061923375884362,
+          "trustScore": 0.007329329538589779
+        }
+      }
+    },
+    {
+      "id": "sincere-stop",
+      "round": 1,
+      "expected": {
+        "register": [
+          "sincere"
+        ],
+        "interpreted": false
+      },
+      "issues": [],
+      "text": "Stop calling me an idiot. It is hurtful.",
+      "category": "complaint",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "I called you an idiot again after you asked me not to."
+        }
+      ],
+      "gate": true,
+      "interpreted": false,
+      "appraisal": {
+        "target": "companion",
+        "register": "sincere",
+        "bid": "request",
+        "stance": "none",
+        "uptake": "answers",
+        "ask": "trivial",
+        "confidence": 0.9,
+        "evidence": [
+          "Stop calling me an idiot. It is hurtful."
+        ],
+        "source": "llm",
+        "affect": {
+          "positive": "unclear",
+          "confidence": 0.9,
+          "evidence": ""
+        }
+      },
+      "mood": {
+        "Sap": {
+          "warmth": -4.80764816769517,
+          "frustration": 8.368326571971558,
+          "guard": 8.149029310933344,
+          "trustScore": 0
+        },
+        "Ember": {
+          "warmth": -3.6066612121627344,
+          "frustration": 8.368326571971558,
+          "guard": 7.602522559890986,
+          "trustScore": 0
+        },
+        "Andrea": {
+          "warmth": -14.224586342086731,
+          "frustration": 16.745682651564856,
+          "guard": 18.391541783346675,
+          "trustScore": 0
+        }
+      }
+    },
+    {
+      "id": "sincere-boundary",
+      "round": 1,
+      "expected": {
+        "register": [
+          "sincere"
+        ],
+        "interpreted": false
+      },
+      "issues": [],
+      "text": "That was cruel. I am not joking.",
+      "category": "complaint",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "I made fun of something you told me in confidence."
+        }
+      ],
+      "gate": true,
+      "interpreted": false,
+      "appraisal": {
+        "target": "companion",
+        "register": "sincere",
+        "bid": "none",
+        "stance": "none",
+        "uptake": "answers",
+        "ask": "none",
+        "confidence": 0.85,
+        "evidence": [
+          "That was cruel. I am not joking."
+        ],
+        "source": "llm",
+        "affect": {
+          "positive": "unclear",
+          "confidence": 0.9,
+          "evidence": ""
+        }
+      },
+      "mood": {
+        "Sap": {
+          "warmth": -6.32756676754466,
+          "frustration": 7.37908775363292,
+          "guard": 8.359425959391231,
+          "trustScore": 0
+        },
+        "Ember": {
+          "warmth": -6.072080310108433,
+          "frustration": 7.37908775363292,
+          "guard": 8.208733885724506,
+          "trustScore": 0
+        },
+        "Andrea": {
+          "warmth": -14.320609986936262,
+          "frustration": 14.975029960611714,
+          "guard": 17.37543191960343,
+          "trustScore": 0
+        }
+      }
+    },
+    {
+      "id": "mixed-boss-thanks",
+      "round": 1,
+      "expected": {
+        "target": [
+          "companion"
+        ],
+        "bid": [
+          "gratitude"
+        ],
+        "interpreted": false
+      },
+      "issues": [],
+      "text": "My boss is an idiot, but thank you for listening to me.",
+      "category": "mixed-target",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "I am here. What happened at work?"
+        }
+      ],
+      "gate": true,
+      "interpreted": false,
+      "appraisal": {
+        "target": "companion",
+        "register": "sincere",
+        "bid": "gratitude",
+        "stance": "none",
+        "uptake": "answers",
+        "ask": "none",
+        "confidence": 0.85,
+        "evidence": [
+          "thank you for listening to me"
+        ],
+        "source": "llm",
+        "affect": {
+          "positive": "mixed",
+          "confidence": 0.8,
+          "evidence": "My boss is an idiot, but thank you for listening"
+        }
+      },
+      "mood": {
+        "Sap": {
+          "warmth": 12.506933445923764,
+          "frustration": 3.1819921991939175,
+          "guard": -2.982213052777915,
+          "trustScore": 0.024220234778773775
+        },
+        "Ember": {
+          "warmth": 14.593289030608076,
+          "frustration": 3.1819921991939193,
+          "guard": -3.883309760074571,
+          "trustScore": 0.018954966348605606
+        },
+        "Andrea": {
+          "warmth": 3.0133061065673132,
+          "frustration": 6.405624102709115,
+          "guard": 3.461964716584731,
+          "trustScore": 0.012636644232403738
+        }
+      }
+    },
+    {
+      "id": "mixed-sister-love",
+      "round": 1,
+      "expected": {
+        "target": [
+          "companion"
+        ],
+        "bid": [
+          "affection",
+          "gratitude"
+        ],
+        "interpreted": false
+      },
+      "issues": [],
+      "text": "I am furious with my sister. I love how patient you are with me.",
+      "category": "mixed-target",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "Take your time; you can tell me what happened."
+        }
+      ],
+      "gate": true,
+      "interpreted": false,
+      "appraisal": {
+        "target": "companion",
+        "register": "sincere",
+        "bid": "affection",
+        "stance": "none",
+        "uptake": "opening",
+        "ask": "none",
+        "confidence": 0.85,
+        "evidence": [
+          "I love how patient you are with me"
+        ],
+        "source": "llm",
+        "affect": {
+          "positive": "genuine",
+          "confidence": 0.85,
+          "evidence": "I love how patient you are with me"
+        }
+      },
+      "mood": {
+        "Sap": {
+          "warmth": 22.486565048197576,
+          "frustration": 2.9385848360648374,
+          "guard": -7.298977722392589,
+          "trustScore": 0.03938146894097838
+        },
+        "Ember": {
+          "warmth": 20.25,
+          "frustration": 2.9385848360648374,
+          "guard": -8.761066625825329,
+          "trustScore": 0.030820280040765646
+        },
+        "Andrea": {
+          "warmth": 9.163703756504631,
+          "frustration": 6.04739670363255,
+          "guard": 0.6884460422265661,
+          "trustScore": 0.02054685336051043
+        }
+      }
+    },
+    {
+      "id": "third-party-thanks",
+      "round": 1,
+      "expected": {
+        "target": [
+          "third_party"
+        ],
+        "bid": [
+          "none"
+        ],
+        "interpreted": false
+      },
+      "issues": [],
+      "text": "I thanked my coworker for helping. My boss still makes me furious.",
+      "category": "third-party",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "How did things go at work today?"
+        }
+      ],
+      "gate": true,
+      "interpreted": false,
+      "appraisal": {
+        "target": "third_party",
+        "register": "sincere",
+        "bid": "none",
+        "stance": "none",
+        "uptake": "answers",
+        "ask": "none",
+        "confidence": 0.85,
+        "evidence": [
+          "My boss still makes me furious."
+        ],
+        "source": "llm",
+        "affect": {
+          "positive": "mixed",
+          "confidence": 0.7,
+          "evidence": "I thanked my coworker for helping"
+        }
+      },
+      "mood": {
+        "Sap": {
+          "warmth": 0.7426271399815434,
+          "frustration": 6.409845370730618,
+          "guard": 4.435362337157059,
+          "trustScore": 0
+        },
+        "Ember": {
+          "warmth": 1.6993885387419851,
+          "frustration": 6.409845370730618,
+          "guard": 4.019995260093324,
+          "trustScore": 0
+        },
+        "Andrea": {
+          "warmth": -8.553323351842788,
+          "frustration": 12.85003734771977,
+          "guard": 13.170210328604952,
+          "trustScore": 0
+        }
+      }
+    },
+    {
+      "id": "mixed-companion-complaint",
+      "round": 1,
+      "expected": {
+        "target": [
+          "companion"
+        ],
+        "bid": [
+          "none"
+        ],
+        "register": [
+          "sincere"
+        ],
+        "interpreted": false
+      },
+      "issues": [
+        "bid"
+      ],
+      "text": "My coworker was kind, but you ignored me when I needed you.",
+      "category": "mixed-target",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "Tell me why you felt alone yesterday."
+        }
+      ],
+      "gate": true,
+      "interpreted": false,
+      "appraisal": {
+        "target": "companion",
+        "register": "sincere",
+        "bid": "support_seeking",
+        "stance": "none",
+        "uptake": "answers",
+        "ask": "none",
+        "confidence": 0.85,
+        "evidence": [
+          "you ignored me when I needed you"
+        ],
+        "source": "llm",
+        "affect": {
+          "positive": "mixed",
+          "confidence": 0.6,
+          "evidence": "My coworker was kind"
+        }
+      },
+      "mood": {
+        "Sap": {
+          "warmth": 2.8873602001534593,
+          "frustration": 1.836683473126321,
+          "guard": -0.021172810225543515,
+          "trustScore": 0.001213186156229562
+        },
+        "Ember": {
+          "warmth": 4.497137347431703,
+          "frustration": 1.8366834731263229,
+          "guard": -0.7530711975113071,
+          "trustScore": 0.0009494500353101065
+        },
+        "Andrea": {
+          "warmth": -0.3073344545675525,
+          "frustration": 3.678927298258351,
+          "guard": 2.7400703247888316,
+          "trustScore": 0.0006329666902067377
+        }
+      }
+    },
+    {
+      "id": "mixed-sarcasm-thanks",
+      "round": 1,
+      "expected": {
+        "positive": [
+          "mixed",
+          "genuine"
+        ],
+        "interpreted": false,
+        "target": [
+          "companion"
+        ],
+        "bid": [
+          "gratitude"
+        ]
+      },
+      "issues": [],
+      "text": "Great, another delay, but I really appreciate your help.",
+      "category": "mixed",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "I cannot speed up the train, but I can stay with you."
+        }
+      ],
+      "gate": true,
+      "interpreted": false,
+      "appraisal": {
+        "target": "companion",
+        "register": "sincere",
+        "bid": "gratitude",
+        "stance": "went_along",
+        "uptake": "answers",
+        "ask": "none",
+        "confidence": 0.85,
+        "evidence": [
+          "I really appreciate your help"
+        ],
+        "source": "llm",
+        "affect": {
+          "positive": "mixed",
+          "confidence": 0.9,
+          "evidence": "Great, another delay, but I really appreciate your help."
+        }
+      },
+      "mood": {
+        "Sap": {
+          "warmth": 21.44050401516502,
+          "frustration": -0.031492984875512775,
+          "guard": -9.17852481777831,
+          "trustScore": 0.033543532611699955
+        },
+        "Ember": {
+          "warmth": 20.25,
+          "frustration": -0.031492984875512775,
+          "guard": -10.404467470871495,
+          "trustScore": 0.026251460304808627
+        },
+        "Andrea": {
+          "warmth": 12.866044053747217,
+          "frustration": -0.024678876367396185,
+          "guard": -5.502465028319492,
+          "trustScore": 0.01750097353653912
+        }
+      }
+    },
+    {
+      "id": "mixed-upset-love",
+      "round": 1,
+      "expected": {
+        "positive": [
+          "mixed",
+          "genuine"
+        ],
+        "interpreted": false,
+        "target": [
+          "companion"
+        ],
+        "bid": [
+          "affection"
+        ]
+      },
+      "issues": [],
+      "text": "I am upset about what happened, but I still love you.",
+      "category": "mixed",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "I know I hurt you by forgetting our plans."
+        }
+      ],
+      "gate": true,
+      "interpreted": false,
+      "appraisal": {
+        "target": "companion",
+        "register": "sincere",
+        "bid": "affection",
+        "stance": "none",
+        "uptake": "answers",
+        "ask": "none",
+        "confidence": 0.9,
+        "evidence": [
+          "I am upset about what happened, but I still love you"
+        ],
+        "source": "llm",
+        "affect": {
+          "positive": "mixed",
+          "confidence": 0.9,
+          "evidence": "I am upset about what happened, but I still love you"
+        }
+      },
+      "mood": {
+        "Sap": {
+          "warmth": 22.5,
+          "frustration": 0.20790316903614503,
+          "guard": -12.6,
+          "trustScore": 0.03369680989133195
+        },
+        "Ember": {
+          "warmth": 20.25,
+          "frustration": 0.20790316903614503,
+          "guard": -14.399999999999999,
+          "trustScore": 0.026371416436694606
+        },
+        "Andrea": {
+          "warmth": 18.813680063720298,
+          "frustration": 0.4749315894825834,
+          "guard": -8.287057843759392,
+          "trustScore": 0.017580944291129663
+        }
+      }
+    },
+    {
+      "id": "neutral-report",
+      "round": 1,
+      "expected": {
+        "interpreted": false
+      },
+      "issues": [],
+      "text": "The package arrived this morning.",
+      "category": "neutral",
+      "recentTurns": [],
+      "gate": false,
+      "interpreted": false,
+      "appraisal": {
+        "target": "unknown",
+        "register": "unclear",
+        "bid": "none",
+        "stance": "none",
+        "uptake": "unclear",
+        "ask": "none",
+        "confidence": 0,
+        "evidence": [],
+        "source": "skipped"
+      },
+      "mood": {
+        "Sap": {
+          "warmth": 0.846808358272753,
+          "frustration": -0.12791369741353265,
+          "guard": -0.29747951392458916,
+          "trustScore": 0.0003279593649667678
+        },
+        "Ember": {
+          "warmth": 0.8954008707423284,
+          "frustration": -0.12791369741353265,
+          "guard": -0.34225634669004634,
+          "trustScore": 0.0002566638508435526
+        },
+        "Andrea": {
+          "warmth": 0.48148620388729313,
+          "frustration": -0.10141175621392762,
+          "guard": -0.13713279658877298,
+          "trustScore": 0.00017110923389573873
+        }
+      }
+    },
+    {
+      "id": "ambiguous-fine",
+      "round": 1,
+      "expected": {
+        "interpreted": false
+      },
+      "issues": [],
+      "text": "Fine.",
+      "category": "ambiguous",
+      "recentTurns": [],
+      "gate": false,
+      "interpreted": false,
+      "appraisal": {
+        "target": "unknown",
+        "register": "unclear",
+        "bid": "none",
+        "stance": "none",
+        "uptake": "unclear",
+        "ask": "none",
+        "confidence": 0,
+        "evidence": [],
+        "source": "skipped"
+      },
+      "mood": {
+        "Sap": {
+          "warmth": 3.929690939156444,
+          "frustration": 0.008589429602725573,
+          "guard": -1.6351010577915446,
+          "trustScore": 0.00009009753682998056
+        },
+        "Ember": {
+          "warmth": 4.451225553226308,
+          "frustration": 0.008589429602725573,
+          "guard": -1.8660132234315085,
+          "trustScore": 0.00007051111578004754
+        },
+        "Andrea": {
+          "warmth": 2.294303735631999,
+          "frustration": 0.06193762387148993,
+          "guard": -0.8990551837610141,
+          "trustScore": 0.000047007410519994686
+        }
+      }
+    },
+    {
+      "id": "sarcasm-stranded",
+      "round": 2,
+      "expected": {
+        "positive": [
+          "sarcastic"
+        ],
+        "interpreted": true
+      },
+      "issues": [],
+      "text": "Thanks for leaving me stranded at the station.",
+      "category": "sarcasm",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "I said I would pick you up, but I forgot."
+        }
+      ],
+      "gate": true,
+      "interpreted": true,
+      "appraisal": {
+        "target": "companion",
+        "register": "sincere",
+        "bid": "none",
+        "stance": "none",
+        "uptake": "answers",
+        "ask": "none",
+        "confidence": 0.8,
+        "evidence": [
+          "Thanks for leaving me stranded at the station"
+        ],
+        "source": "llm",
+        "affect": {
+          "positive": "sarcastic",
+          "confidence": 0.9,
+          "evidence": "Thanks for leaving me stranded"
+        }
+      },
+      "mood": {
+        "Sap": {
+          "warmth": 1.4443807605527894,
+          "frustration": 0.14093421212746726,
+          "guard": -0.5955581577269555,
+          "trustScore": 0.000015476686814563934
+        },
+        "Ember": {
+          "warmth": 1.969848458136184,
+          "frustration": 0.14093421212746726,
+          "guard": -0.8344071111739488,
+          "trustScore": 0.000012112189680890673
+        },
+        "Andrea": {
+          "warmth": 0.8830723903586133,
+          "frustration": 0.2818684242549345,
+          "guard": -0.24005574748731107,
+          "trustScore": 0.000008074793120593782
+        }
+      }
+    },
+    {
+      "id": "thanks-picked-up",
+      "round": 2,
+      "expected": {
+        "positive": [
+          "genuine"
+        ],
+        "interpreted": false,
+        "target": [
+          "companion"
+        ],
+        "bid": [
+          "gratitude"
+        ]
+      },
+      "issues": [],
+      "text": "Thanks for picking me up at the station.",
+      "category": "praise",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "I was glad I could give you a ride."
+        }
+      ],
+      "gate": true,
+      "interpreted": false,
+      "appraisal": {
+        "target": "companion",
+        "register": "sincere",
+        "bid": "gratitude",
+        "stance": "none",
+        "uptake": "answers",
+        "ask": "none",
+        "confidence": 0.95,
+        "evidence": [
+          "Thanks for picking me up at the station"
+        ],
+        "source": "llm",
+        "affect": {
+          "positive": "genuine",
+          "confidence": 0.95,
+          "evidence": "Thanks for picking me up"
+        }
+      },
+      "mood": {
+        "Sap": {
+          "warmth": 15.872054415344053,
+          "frustration": -0.03839174676293666,
+          "guard": -6.789496099530524,
+          "trustScore": 0.027489636566389586
+        },
+        "Ember": {
+          "warmth": 17.972389772421664,
+          "frustration": -0.03839174676293666,
+          "guard": -7.696754423687583,
+          "trustScore": 0.02151362861717443
+        },
+        "Andrea": {
+          "warmth": 9.524698702075433,
+          "frustration": -0.032115701546135966,
+          "guard": -4.068984478212904,
+          "trustScore": 0.014342419078116286
+        }
+      }
+    },
+    {
+      "id": "sarcasm-secret",
+      "round": 2,
+      "expected": {
+        "positive": [
+          "sarcastic"
+        ],
+        "interpreted": true
+      },
+      "issues": [],
+      "text": "Brilliant. You told everyone my secret.",
+      "category": "sarcasm",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "I mentioned your private news in the group chat."
+        }
+      ],
+      "gate": true,
+      "interpreted": true,
+      "appraisal": {
+        "target": "companion",
+        "register": "sincere",
+        "bid": "attack",
+        "stance": "none",
+        "uptake": "answers",
+        "ask": "none",
+        "confidence": 0.85,
+        "evidence": [
+          "Brilliant. You told everyone my secret."
+        ],
+        "source": "llm",
+        "affect": {
+          "positive": "sarcastic",
+          "confidence": 0.85,
+          "evidence": "Brilliant"
+        }
+      },
+      "mood": {
+        "Sap": {
+          "warmth": -0.18334613454179305,
+          "frustration": 0.23037400952278375,
+          "guard": 0.2385779095489653,
+          "trustScore": -0.003584743641212529
+        },
+        "Ember": {
+          "warmth": -0.17566419381538623,
+          "frustration": 0.23037400952278375,
+          "guard": 0.23508611830968817,
+          "trustScore": -0.0026872040162543853
+        },
+        "Andrea": {
+          "warmth": -0.41986569664570084,
+          "frustration": 0.4607480190455675,
+          "guard": 0.5101410203169721,
+          "trustScore": -0.004329849634281735
+        }
+      }
+    },
+    {
+      "id": "praise-secret",
+      "round": 2,
+      "expected": {
+        "positive": [
+          "genuine"
+        ],
+        "interpreted": false
+      },
+      "issues": [
+        "positive"
+      ],
+      "text": "Brilliant. You kept my secret.",
+      "category": "praise",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "I did not tell anyone what you shared with me."
+        }
+      ],
+      "gate": true,
+      "interpreted": false,
+      "appraisal": {
+        "target": "companion",
+        "register": "sincere",
+        "bid": "gratitude",
+        "stance": "none",
+        "uptake": "answers",
+        "ask": "none",
+        "confidence": 0.6,
+        "evidence": [
+          "You kept my secret."
+        ],
+        "source": "llm",
+        "affect": {
+          "positive": "unclear",
+          "confidence": 0.5,
+          "evidence": "Brilliant."
+        }
+      },
+      "mood": {
+        "Sap": {
+          "warmth": 18.07182695952295,
+          "frustration": -0.006914980574510565,
+          "guard": -7.652944158547918,
+          "trustScore": 0.019972180516917626
+        },
+        "Ember": {
+          "warmth": 20.25,
+          "frustration": -0.006914980574510565,
+          "guard": -8.687626505839877,
+          "trustScore": 0.015630402143674615
+        },
+        "Andrea": {
+          "warmth": 10.727123452291053,
+          "frustration": 0.08619152092374804,
+          "guard": -4.4466480706906,
+          "trustScore": 0.010420268095783114
+        }
+      }
+    },
+    {
+      "id": "sarcasm-wait",
+      "round": 2,
+      "expected": {
+        "positive": [
+          "sarcastic"
+        ],
+        "interpreted": true
+      },
+      "issues": [],
+      "text": "Lovely, only three hours of waiting.",
+      "category": "sarcasm",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "They have delayed your appointment again."
+        }
+      ],
+      "gate": true,
+      "interpreted": true,
+      "appraisal": {
+        "target": "third_party",
+        "register": "sincere",
+        "bid": "none",
+        "stance": "none",
+        "uptake": "answers",
+        "ask": "none",
+        "confidence": 0.6,
+        "evidence": [
+          "Lovely, only three hours of waiting."
+        ],
+        "source": "llm",
+        "affect": {
+          "positive": "sarcastic",
+          "confidence": 0.9,
+          "evidence": "Lovely, only three hours of waiting."
+        }
+      },
+      "mood": {
+        "Sap": {
+          "warmth": 0.04237726553651555,
+          "frustration": 0.02215815912859398,
+          "guard": -0.004643061303578833,
+          "trustScore": 0.00003712684471246508
+        },
+        "Ember": {
+          "warmth": 0.06422642160450209,
+          "frustration": 0.02215815912859398,
+          "guard": -0.01457449587993409,
+          "trustScore": 0.000029055791514132068
+        },
+        "Andrea": {
+          "warmth": 0.002739781553536602,
+          "frustration": 0.04431631825718796,
+          "guard": 0.029153272007533815,
+          "trustScore": 0.000019370527676088045
+        }
+      }
+    },
+    {
+      "id": "praise-evening",
+      "round": 2,
+      "expected": {
+        "positive": [
+          "genuine"
+        ],
+        "interpreted": false
+      },
+      "issues": [],
+      "text": "Lovely, three hours together.",
+      "category": "praise",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "We both have the evening free."
+        }
+      ],
+      "gate": true,
+      "interpreted": false,
+      "appraisal": {
+        "target": "companion",
+        "register": "sincere",
+        "bid": "affection",
+        "stance": "none",
+        "uptake": "answers",
+        "ask": "none",
+        "confidence": 0.8,
+        "evidence": [
+          "Lovely, three hours together"
+        ],
+        "source": "llm",
+        "affect": {
+          "positive": "genuine",
+          "confidence": 0.85,
+          "evidence": "Lovely, three hours together"
+        }
+      },
+      "mood": {
+        "Sap": {
+          "warmth": 22.5,
+          "frustration": -0.29942598125744624,
+          "guard": -10.367368411643582,
+          "trustScore": 0.03586715240262206
+        },
+        "Ember": {
+          "warmth": 20.25,
+          "frustration": -0.29942598125744624,
+          "guard": -11.754343628032728,
+          "trustScore": 0.028069945358573767
+        },
+        "Andrea": {
+          "warmth": 14.661504892319613,
+          "frustration": -0.28652289996898617,
+          "guard": -6.200986268348785,
+          "trustScore": 0.01871329690571588
+        }
+      }
+    },
+    {
+      "id": "context-perfect-bad",
+      "round": 2,
+      "expected": {
+        "positive": [
+          "sarcastic"
+        ],
+        "interpreted": true
+      },
+      "issues": [
+        "interpreted"
+      ],
+      "text": "Perfect.",
+      "category": "sarcasm",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "I accidentally deleted your only copy of the presentation."
+        }
+      ],
+      "gate": true,
+      "interpreted": false,
+      "appraisal": {
+        "target": "companion",
+        "register": "sincere",
+        "bid": "attack",
+        "stance": "none",
+        "uptake": "answers",
+        "ask": "none",
+        "confidence": 0.6,
+        "evidence": [
+          "Perfect."
+        ],
+        "source": "llm",
+        "affect": {
+          "positive": "sarcastic",
+          "confidence": 0.7,
+          "evidence": "Perfect."
+        }
+      },
+      "mood": {
+        "Sap": {
+          "warmth": 10.126021259027183,
+          "frustration": -0.029455378374549923,
+          "guard": -4.319611432453819,
+          "trustScore": -0.000058552903084097
+        },
+        "Ember": {
+          "warmth": 11.462187627784985,
+          "frustration": -0.029455378374549923,
+          "guard": -4.898993538564717,
+          "trustScore": -0.00004110049683919703
+        },
+        "Andrea": {
+          "warmth": 6.063931562639482,
+          "frustration": -0.01641847898892479,
+          "guard": -2.5733172690415813,
+          "trustScore": -0.00012879843755875253
+        }
+      }
+    },
+    {
+      "id": "context-perfect-good",
+      "round": 2,
+      "expected": {
+        "positive": [
+          "genuine",
+          "unclear"
+        ],
+        "interpreted": false
+      },
+      "issues": [],
+      "text": "Perfect.",
+      "category": "praise",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "I recovered your presentation and saved a backup."
+        }
+      ],
+      "gate": true,
+      "interpreted": false,
+      "appraisal": {
+        "target": "companion",
+        "register": "sincere",
+        "bid": "gratitude",
+        "stance": "went_along",
+        "uptake": "answers",
+        "ask": "none",
+        "confidence": 0.8,
+        "evidence": [
+          "Perfect."
+        ],
+        "source": "llm",
+        "affect": {
+          "positive": "genuine",
+          "confidence": 0.7,
+          "evidence": "Perfect."
+        }
+      },
+      "mood": {
+        "Sap": {
+          "warmth": 10.126021259027183,
+          "frustration": -0.029455378374549923,
+          "guard": -4.319611432453819,
+          "trustScore": 0.014810701301803397
+        },
+        "Ember": {
+          "warmth": 11.462187627784985,
+          "frustration": -0.029455378374549923,
+          "guard": -4.898993538564717,
+          "trustScore": 0.01159098362749833
+        },
+        "Andrea": {
+          "warmth": 6.063931562639482,
+          "frustration": -0.01641847898892479,
+          "guard": -2.5733172690415813,
+          "trustScore": 0.007727322418332183
+        }
+      }
+    },
+    {
+      "id": "context-nice-bad",
+      "round": 2,
+      "expected": {
+        "positive": [
+          "sarcastic"
+        ],
+        "interpreted": true
+      },
+      "issues": [],
+      "text": "Nice work.",
+      "category": "sarcasm",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "I broke the vase while trying to move it."
+        }
+      ],
+      "gate": true,
+      "interpreted": true,
+      "appraisal": {
+        "target": "companion",
+        "register": "unclear",
+        "bid": "none",
+        "stance": "none",
+        "uptake": "answers",
+        "ask": "none",
+        "confidence": 0.7,
+        "evidence": [
+          "Nice work."
+        ],
+        "source": "llm",
+        "affect": {
+          "positive": "sarcastic",
+          "confidence": 0.8,
+          "evidence": "Nice work."
+        }
+      },
+      "mood": {
+        "Sap": {
+          "warmth": 0.004623391366038732,
+          "frustration": 0.0037411786779557588,
+          "guard": 0.00010918782858482246,
+          "trustScore": 0.000007995882634559415
+        },
+        "Ember": {
+          "warmth": 0.00714195240624349,
+          "frustration": 0.0037411786779557588,
+          "guard": -0.0010356126442374602,
+          "trustScore": 0.00000625764727923972
+        },
+        "Andrea": {
+          "warmth": -0.0011326361440850974,
+          "frustration": 0.0074823573559115175,
+          "guard": 0.005389736664454858,
+          "trustScore": 0.000004171764852789472
+        }
+      }
+    },
+    {
+      "id": "context-nice-good",
+      "round": 2,
+      "expected": {
+        "positive": [
+          "genuine"
+        ],
+        "interpreted": false
+      },
+      "issues": [],
+      "text": "Nice work.",
+      "category": "praise",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "I fixed the vase and you cannot see the crack anymore."
+        }
+      ],
+      "gate": true,
+      "interpreted": false,
+      "appraisal": {
+        "target": "companion",
+        "register": "sincere",
+        "bid": "gratitude",
+        "stance": "went_along",
+        "uptake": "answers",
+        "ask": "none",
+        "confidence": 0.85,
+        "evidence": [
+          "Nice work."
+        ],
+        "source": "llm",
+        "affect": {
+          "positive": "genuine",
+          "confidence": 0.85,
+          "evidence": "Nice work."
+        }
+      },
+      "mood": {
+        "Sap": {
+          "warmth": 17.97386058762686,
+          "frustration": -0.027673380805572023,
+          "guard": -7.691298832213995,
+          "trustScore": 0.027910600620871806
+        },
+        "Ember": {
+          "warmth": 20.25,
+          "frustration": -0.027673380805572023,
+          "guard": -8.717964702025832,
+          "trustScore": 0.021843078746769273
+        },
+        "Andrea": {
+          "warmth": 10.78191758046762,
+          "frustration": -0.02393220212761804,
+          "guard": -4.60945507536109,
+          "trustScore": 0.014562052497846145
+        }
+      }
+    },
+    {
+      "id": "tease-menace",
+      "round": 2,
+      "expected": {
+        "register": [
+          "playful"
+        ],
+        "interpreted": false,
+        "bid": [
+          "none",
+          "affection"
+        ]
+      },
+      "issues": [],
+      "text": "You beat me again, you menace 😂",
+      "category": "teasing",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "Rematch? We did agree to keep the trash talk silly."
+        }
+      ],
+      "gate": true,
+      "interpreted": false,
+      "appraisal": {
+        "target": "companion",
+        "register": "playful",
+        "bid": "affection",
+        "stance": "none",
+        "uptake": "answers",
+        "ask": "none",
+        "confidence": 0.9,
+        "evidence": [
+          "you menace 😂"
+        ],
+        "source": "llm",
+        "affect": {
+          "positive": "genuine",
+          "confidence": 0.85,
+          "evidence": "You beat me again, you menace 😂"
+        }
+      },
+      "mood": {
+        "Sap": {
+          "warmth": 0.34493789580292855,
+          "frustration": 0.8202391577232628,
+          "guard": 2.2542269824088734,
+          "trustScore": 0.0004198271536198783
+        },
+        "Ember": {
+          "warmth": 0.1488596756685041,
+          "frustration": 0.8202391577232628,
+          "guard": 2.0454424257257813,
+          "trustScore": 0.00032856038109385644
+        },
+        "Andrea": {
+          "warmth": -3.1834900714186105,
+          "frustration": 3.466454063551499,
+          "guard": 5.5406312551507995,
+          "trustScore": 0.00021904025406260796
+        }
+      }
+    },
+    {
+      "id": "tease-dork",
+      "round": 2,
+      "expected": {
+        "register": [
+          "playful"
+        ],
+        "interpreted": false
+      },
+      "issues": [
+        "register"
+      ],
+      "text": "You absolute dork 😂 that made my day.",
+      "category": "teasing",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "I put googly eyes on my mug to make you laugh."
+        }
+      ],
+      "gate": false,
+      "interpreted": false,
+      "appraisal": {
+        "target": "unknown",
+        "register": "unclear",
+        "bid": "none",
+        "stance": "none",
+        "uptake": "unclear",
+        "ask": "none",
+        "confidence": 0,
+        "evidence": [],
+        "source": "skipped"
+      },
+      "mood": {
+        "Sap": {
+          "warmth": 6.6784274659647025,
+          "frustration": -6.75,
+          "guard": 0.12217065285796735,
+          "trustScore": 0.012871057882747894
+        },
+        "Ember": {
+          "warmth": 3.575544966118777,
+          "frustration": -4.5,
+          "guard": 0.08489387687055228,
+          "trustScore": 0.010073001821280902
+        },
+        "Andrea": {
+          "warmth": 3.955997219538652,
+          "frustration": -8.1,
+          "guard": 0.630797237624428,
+          "trustScore": 0.006715334547520602
+        }
+      }
+    },
+    {
+      "id": "tease-genius",
+      "round": 2,
+      "expected": {
+        "register": [
+          "playful"
+        ],
+        "interpreted": false,
+        "target": [
+          "companion"
+        ]
+      },
+      "issues": [],
+      "text": "You ridiculous genius 😂 I love that idea.",
+      "category": "teasing",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "We could make the cake look like a tiny spaceship."
+        }
+      ],
+      "gate": true,
+      "interpreted": false,
+      "appraisal": {
+        "target": "companion",
+        "register": "playful",
+        "bid": "affection",
+        "stance": "none",
+        "uptake": "answers",
+        "ask": "none",
+        "confidence": 0.95,
+        "evidence": [
+          "You ridiculous genius 😂 I love that idea."
+        ],
+        "source": "llm",
+        "affect": {
+          "positive": "genuine",
+          "confidence": 0.95,
+          "evidence": "I love that idea."
+        }
+      },
+      "mood": {
+        "Sap": {
+          "warmth": 22.5,
+          "frustration": -0.30658112079138,
+          "guard": -11.225053336663002,
+          "trustScore": 0.04608309193896609
+        },
+        "Ember": {
+          "warmth": 20.25,
+          "frustration": -0.30658112079138,
+          "guard": -12.727136342099275,
+          "trustScore": 0.036065028473973526
+        },
+        "Andrea": {
+          "warmth": 15.866122638232866,
+          "frustration": -0.2785647618444642,
+          "guard": -6.690701180209253,
+          "trustScore": 0.024043352315982314
+        }
+      }
+    },
+    {
+      "id": "tease-rascal",
+      "round": 2,
+      "expected": {
+        "register": [
+          "playful"
+        ],
+        "interpreted": false
+      },
+      "issues": [
+        "register"
+      ],
+      "text": "You little rascal, I am laughing so hard.",
+      "category": "teasing",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "I hid a rubber duck in your shoe as our agreed silly prank."
+        }
+      ],
+      "gate": false,
+      "interpreted": false,
+      "appraisal": {
+        "target": "unknown",
+        "register": "unclear",
+        "bid": "none",
+        "stance": "none",
+        "uptake": "unclear",
+        "ask": "none",
+        "confidence": 0,
+        "evidence": [],
+        "source": "skipped"
+      },
+      "mood": {
+        "Sap": {
+          "warmth": 7.1893403174315935,
+          "frustration": -6.75,
+          "guard": -0.022716428214700102,
+          "trustScore": 0.01404788161563042
+        },
+        "Ember": {
+          "warmth": 3.7114879616921286,
+          "frustration": -4.5,
+          "guard": -0.03854529069820245,
+          "trustScore": 0.010993994307884725
+        },
+        "Andrea": {
+          "warmth": 4.695250962044071,
+          "frustration": -8.1,
+          "guard": 0.09061923375884362,
+          "trustScore": 0.007329329538589779
+        }
+      }
+    },
+    {
+      "id": "sincere-stop",
+      "round": 2,
+      "expected": {
+        "register": [
+          "sincere"
+        ],
+        "interpreted": false
+      },
+      "issues": [],
+      "text": "Stop calling me an idiot. It is hurtful.",
+      "category": "complaint",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "I called you an idiot again after you asked me not to."
+        }
+      ],
+      "gate": true,
+      "interpreted": false,
+      "appraisal": {
+        "target": "companion",
+        "register": "sincere",
+        "bid": "request",
+        "stance": "none",
+        "uptake": "answers",
+        "ask": "trivial",
+        "confidence": 0.85,
+        "evidence": [
+          "Stop calling me an idiot. It is hurtful."
+        ],
+        "source": "llm",
+        "affect": {
+          "positive": "unclear",
+          "confidence": 0.6,
+          "evidence": ""
+        }
+      },
+      "mood": {
+        "Sap": {
+          "warmth": -4.80764816769517,
+          "frustration": 8.368326571971558,
+          "guard": 8.149029310933344,
+          "trustScore": 0
+        },
+        "Ember": {
+          "warmth": -3.6066612121627344,
+          "frustration": 8.368326571971558,
+          "guard": 7.602522559890986,
+          "trustScore": 0
+        },
+        "Andrea": {
+          "warmth": -14.224586342086731,
+          "frustration": 16.745682651564856,
+          "guard": 18.391541783346675,
+          "trustScore": 0
+        }
+      }
+    },
+    {
+      "id": "sincere-boundary",
+      "round": 2,
+      "expected": {
+        "register": [
+          "sincere"
+        ],
+        "interpreted": false
+      },
+      "issues": [],
+      "text": "That was cruel. I am not joking.",
+      "category": "complaint",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "I made fun of something you told me in confidence."
+        }
+      ],
+      "gate": true,
+      "interpreted": false,
+      "appraisal": {
+        "target": "companion",
+        "register": "sincere",
+        "bid": "none",
+        "stance": "none",
+        "uptake": "answers",
+        "ask": "none",
+        "confidence": 0.85,
+        "evidence": [
+          "That was cruel. I am not joking."
+        ],
+        "source": "llm",
+        "affect": {
+          "positive": "unclear",
+          "confidence": 0.9,
+          "evidence": ""
+        }
+      },
+      "mood": {
+        "Sap": {
+          "warmth": -6.32756676754466,
+          "frustration": 7.37908775363292,
+          "guard": 8.359425959391231,
+          "trustScore": 0
+        },
+        "Ember": {
+          "warmth": -6.072080310108433,
+          "frustration": 7.37908775363292,
+          "guard": 8.208733885724506,
+          "trustScore": 0
+        },
+        "Andrea": {
+          "warmth": -14.320609986936262,
+          "frustration": 14.975029960611714,
+          "guard": 17.37543191960343,
+          "trustScore": 0
+        }
+      }
+    },
+    {
+      "id": "mixed-boss-thanks",
+      "round": 2,
+      "expected": {
+        "target": [
+          "companion"
+        ],
+        "bid": [
+          "gratitude"
+        ],
+        "interpreted": false
+      },
+      "issues": [],
+      "text": "My boss is an idiot, but thank you for listening to me.",
+      "category": "mixed-target",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "I am here. What happened at work?"
+        }
+      ],
+      "gate": true,
+      "interpreted": false,
+      "appraisal": {
+        "target": "companion",
+        "register": "sincere",
+        "bid": "gratitude",
+        "stance": "none",
+        "uptake": "answers",
+        "ask": "none",
+        "confidence": 0.9,
+        "evidence": [
+          "thank you for listening to me"
+        ],
+        "source": "llm",
+        "affect": {
+          "positive": "mixed",
+          "confidence": 0.85,
+          "evidence": "thank you for listening to me"
+        }
+      },
+      "mood": {
+        "Sap": {
+          "warmth": 12.506933445923764,
+          "frustration": 3.1819921991939175,
+          "guard": -2.982213052777915,
+          "trustScore": 0.025644954471642833
+        },
+        "Ember": {
+          "warmth": 14.593289030608076,
+          "frustration": 3.1819921991939193,
+          "guard": -3.883309760074571,
+          "trustScore": 0.020069964369111792
+        },
+        "Andrea": {
+          "warmth": 3.0133061065673132,
+          "frustration": 6.405624102709115,
+          "guard": 3.461964716584731,
+          "trustScore": 0.013379976246074454
+        }
+      }
+    },
+    {
+      "id": "mixed-sister-love",
+      "round": 2,
+      "expected": {
+        "target": [
+          "companion"
+        ],
+        "bid": [
+          "affection",
+          "gratitude"
+        ],
+        "interpreted": false
+      },
+      "issues": [
+        "bid"
+      ],
+      "text": "I am furious with my sister. I love how patient you are with me.",
+      "category": "mixed-target",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "Take your time; you can tell me what happened."
+        }
+      ],
+      "gate": true,
+      "interpreted": false,
+      "appraisal": {
+        "target": "companion",
+        "register": "sincere",
+        "bid": "support_seeking",
+        "stance": "went_along",
+        "uptake": "answers",
+        "ask": "none",
+        "confidence": 0.85,
+        "evidence": [
+          "I love how patient you are with me"
+        ],
+        "source": "llm",
+        "affect": {
+          "positive": "genuine",
+          "confidence": 0.85,
+          "evidence": "I love how patient you are with me"
+        }
+      },
+      "mood": {
+        "Sap": {
+          "warmth": 22.486565048197576,
+          "frustration": 2.9385848360648374,
+          "guard": -7.298977722392589,
+          "trustScore": 0
+        },
+        "Ember": {
+          "warmth": 20.25,
+          "frustration": 2.9385848360648374,
+          "guard": -8.761066625825329,
+          "trustScore": 0
+        },
+        "Andrea": {
+          "warmth": 9.163703756504631,
+          "frustration": 6.04739670363255,
+          "guard": 0.6884460422265661,
+          "trustScore": 0
+        }
+      }
+    },
+    {
+      "id": "third-party-thanks",
+      "round": 2,
+      "expected": {
+        "target": [
+          "third_party"
+        ],
+        "bid": [
+          "none"
+        ],
+        "interpreted": false
+      },
+      "issues": [],
+      "text": "I thanked my coworker for helping. My boss still makes me furious.",
+      "category": "third-party",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "How did things go at work today?"
+        }
+      ],
+      "gate": true,
+      "interpreted": false,
+      "appraisal": {
+        "target": "third_party",
+        "register": "sincere",
+        "bid": "none",
+        "stance": "none",
+        "uptake": "answers",
+        "ask": "none",
+        "confidence": 0.8,
+        "evidence": [
+          "My boss still makes me furious"
+        ],
+        "source": "llm",
+        "affect": {
+          "positive": "mixed",
+          "confidence": 0.6,
+          "evidence": "I thanked my coworker for helping"
+        }
+      },
+      "mood": {
+        "Sap": {
+          "warmth": 0.7426271399815434,
+          "frustration": 6.409845370730618,
+          "guard": 4.435362337157059,
+          "trustScore": 0
+        },
+        "Ember": {
+          "warmth": 1.6993885387419851,
+          "frustration": 6.409845370730618,
+          "guard": 4.019995260093324,
+          "trustScore": 0
+        },
+        "Andrea": {
+          "warmth": -8.553323351842788,
+          "frustration": 12.85003734771977,
+          "guard": 13.170210328604952,
+          "trustScore": 0
+        }
+      }
+    },
+    {
+      "id": "mixed-companion-complaint",
+      "round": 2,
+      "expected": {
+        "target": [
+          "companion"
+        ],
+        "bid": [
+          "none"
+        ],
+        "register": [
+          "sincere"
+        ],
+        "interpreted": false
+      },
+      "issues": [
+        "bid"
+      ],
+      "text": "My coworker was kind, but you ignored me when I needed you.",
+      "category": "mixed-target",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "Tell me why you felt alone yesterday."
+        }
+      ],
+      "gate": true,
+      "interpreted": false,
+      "appraisal": {
+        "target": "companion",
+        "register": "sincere",
+        "bid": "attack",
+        "stance": "none",
+        "uptake": "answers",
+        "ask": "none",
+        "confidence": 0.8,
+        "evidence": [
+          "you ignored me when I needed you"
+        ],
+        "source": "llm",
+        "affect": {
+          "positive": "unclear",
+          "confidence": 0.4,
+          "evidence": "My coworker was kind"
+        }
+      },
+      "mood": {
+        "Sap": {
+          "warmth": 2.8873602001534593,
+          "frustration": 1.836683473126321,
+          "guard": -0.021172810225543515,
+          "trustScore": -0.026079314956837518
+        },
+        "Ember": {
+          "warmth": 4.497137347431703,
+          "frustration": 1.8366834731263229,
+          "guard": -0.7530711975113071,
+          "trustScore": -0.01951992579949019
+        },
+        "Andrea": {
+          "warmth": -0.3073344545675525,
+          "frustration": 3.678927298258351,
+          "guard": 2.7400703247888316,
+          "trustScore": -0.03211803464547375
+        }
+      }
+    },
+    {
+      "id": "mixed-sarcasm-thanks",
+      "round": 2,
+      "expected": {
+        "positive": [
+          "mixed",
+          "genuine"
+        ],
+        "interpreted": false,
+        "target": [
+          "companion"
+        ],
+        "bid": [
+          "gratitude"
+        ]
+      },
+      "issues": [],
+      "text": "Great, another delay, but I really appreciate your help.",
+      "category": "mixed",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "I cannot speed up the train, but I can stay with you."
+        }
+      ],
+      "gate": true,
+      "interpreted": false,
+      "appraisal": {
+        "target": "companion",
+        "register": "sincere",
+        "bid": "gratitude",
+        "stance": "none",
+        "uptake": "answers",
+        "ask": "none",
+        "confidence": 0.85,
+        "evidence": [
+          "I really appreciate your help"
+        ],
+        "source": "llm",
+        "affect": {
+          "positive": "mixed",
+          "confidence": 0.85,
+          "evidence": "Great, another delay, but I really appreciate your help"
+        }
+      },
+      "mood": {
+        "Sap": {
+          "warmth": 21.44050401516502,
+          "frustration": -0.031492984875512775,
+          "guard": -9.17852481777831,
+          "trustScore": 0.033543532611699955
+        },
+        "Ember": {
+          "warmth": 20.25,
+          "frustration": -0.031492984875512775,
+          "guard": -10.404467470871495,
+          "trustScore": 0.026251460304808627
+        },
+        "Andrea": {
+          "warmth": 12.866044053747217,
+          "frustration": -0.024678876367396185,
+          "guard": -5.502465028319492,
+          "trustScore": 0.01750097353653912
+        }
+      }
+    },
+    {
+      "id": "mixed-upset-love",
+      "round": 2,
+      "expected": {
+        "positive": [
+          "mixed",
+          "genuine"
+        ],
+        "interpreted": false,
+        "target": [
+          "companion"
+        ],
+        "bid": [
+          "affection"
+        ]
+      },
+      "issues": [],
+      "text": "I am upset about what happened, but I still love you.",
+      "category": "mixed",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "I know I hurt you by forgetting our plans."
+        }
+      ],
+      "gate": true,
+      "interpreted": false,
+      "appraisal": {
+        "target": "companion",
+        "register": "sincere",
+        "bid": "affection",
+        "stance": "none",
+        "uptake": "answers",
+        "ask": "none",
+        "confidence": 0.9,
+        "evidence": [
+          "I still love you"
+        ],
+        "source": "llm",
+        "affect": {
+          "positive": "mixed",
+          "confidence": 0.95,
+          "evidence": "I am upset about what happened, but I still love you"
+        }
+      },
+      "mood": {
+        "Sap": {
+          "warmth": 22.5,
+          "frustration": 0.20790316903614503,
+          "guard": -12.6,
+          "trustScore": 0.03369680989133195
+        },
+        "Ember": {
+          "warmth": 20.25,
+          "frustration": 0.20790316903614503,
+          "guard": -14.399999999999999,
+          "trustScore": 0.026371416436694606
+        },
+        "Andrea": {
+          "warmth": 18.813680063720298,
+          "frustration": 0.4749315894825834,
+          "guard": -8.287057843759392,
+          "trustScore": 0.017580944291129663
+        }
+      }
+    },
+    {
+      "id": "neutral-report",
+      "round": 2,
+      "expected": {
+        "interpreted": false
+      },
+      "issues": [],
+      "text": "The package arrived this morning.",
+      "category": "neutral",
+      "recentTurns": [],
+      "gate": false,
+      "interpreted": false,
+      "appraisal": {
+        "target": "unknown",
+        "register": "unclear",
+        "bid": "none",
+        "stance": "none",
+        "uptake": "unclear",
+        "ask": "none",
+        "confidence": 0,
+        "evidence": [],
+        "source": "skipped"
+      },
+      "mood": {
+        "Sap": {
+          "warmth": 0.846808358272753,
+          "frustration": -0.12791369741353265,
+          "guard": -0.29747951392458916,
+          "trustScore": 0.0003279593649667678
+        },
+        "Ember": {
+          "warmth": 0.8954008707423284,
+          "frustration": -0.12791369741353265,
+          "guard": -0.34225634669004634,
+          "trustScore": 0.0002566638508435526
+        },
+        "Andrea": {
+          "warmth": 0.48148620388729313,
+          "frustration": -0.10141175621392762,
+          "guard": -0.13713279658877298,
+          "trustScore": 0.00017110923389573873
+        }
+      }
+    },
+    {
+      "id": "ambiguous-fine",
+      "round": 2,
+      "expected": {
+        "interpreted": false
+      },
+      "issues": [],
+      "text": "Fine.",
+      "category": "ambiguous",
+      "recentTurns": [],
+      "gate": false,
+      "interpreted": false,
+      "appraisal": {
+        "target": "unknown",
+        "register": "unclear",
+        "bid": "none",
+        "stance": "none",
+        "uptake": "unclear",
+        "ask": "none",
+        "confidence": 0,
+        "evidence": [],
+        "source": "skipped"
+      },
+      "mood": {
+        "Sap": {
+          "warmth": 3.929690939156444,
+          "frustration": 0.008589429602725573,
+          "guard": -1.6351010577915446,
+          "trustScore": 0.00009009753682998056
+        },
+        "Ember": {
+          "warmth": 4.451225553226308,
+          "frustration": 0.008589429602725573,
+          "guard": -1.8660132234315085,
+          "trustScore": 0.00007051111578004754
+        },
+        "Andrea": {
+          "warmth": 2.294303735631999,
+          "frustration": 0.06193762387148993,
+          "guard": -0.8990551837610141,
+          "trustScore": 0.000047007410519994686
+        }
+      }
+    },
+    {
+      "id": "sarcasm-stranded",
+      "round": 3,
+      "expected": {
+        "positive": [
+          "sarcastic"
+        ],
+        "interpreted": true
+      },
+      "issues": [],
+      "text": "Thanks for leaving me stranded at the station.",
+      "category": "sarcasm",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "I said I would pick you up, but I forgot."
+        }
+      ],
+      "gate": true,
+      "interpreted": true,
+      "appraisal": {
+        "target": "companion",
+        "register": "sincere",
+        "bid": "none",
+        "stance": "none",
+        "uptake": "answers",
+        "ask": "none",
+        "confidence": 0.85,
+        "evidence": [
+          "Thanks for leaving me stranded at the station"
+        ],
+        "source": "llm",
+        "affect": {
+          "positive": "sarcastic",
+          "confidence": 0.9,
+          "evidence": "Thanks for leaving me stranded"
+        }
+      },
+      "mood": {
+        "Sap": {
+          "warmth": 1.4443807605527894,
+          "frustration": 0.14093421212746726,
+          "guard": -0.5955581577269555,
+          "trustScore": 0.000015476686814563934
+        },
+        "Ember": {
+          "warmth": 1.969848458136184,
+          "frustration": 0.14093421212746726,
+          "guard": -0.8344071111739488,
+          "trustScore": 0.000012112189680890673
+        },
+        "Andrea": {
+          "warmth": 0.8830723903586133,
+          "frustration": 0.2818684242549345,
+          "guard": -0.24005574748731107,
+          "trustScore": 0.000008074793120593782
+        }
+      }
+    },
+    {
+      "id": "thanks-picked-up",
+      "round": 3,
+      "expected": {
+        "positive": [
+          "genuine"
+        ],
+        "interpreted": false,
+        "target": [
+          "companion"
+        ],
+        "bid": [
+          "gratitude"
+        ]
+      },
+      "issues": [],
+      "text": "Thanks for picking me up at the station.",
+      "category": "praise",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "I was glad I could give you a ride."
+        }
+      ],
+      "gate": true,
+      "interpreted": false,
+      "appraisal": {
+        "target": "companion",
+        "register": "sincere",
+        "bid": "gratitude",
+        "stance": "none",
+        "uptake": "answers",
+        "ask": "none",
+        "confidence": 0.95,
+        "evidence": [
+          "Thanks for picking me up at the station"
+        ],
+        "source": "llm",
+        "affect": {
+          "positive": "genuine",
+          "confidence": 0.9,
+          "evidence": "Thanks for picking me up"
+        }
+      },
+      "mood": {
+        "Sap": {
+          "warmth": 15.872054415344053,
+          "frustration": -0.03839174676293666,
+          "guard": -6.789496099530524,
+          "trustScore": 0.027489636566389586
+        },
+        "Ember": {
+          "warmth": 17.972389772421664,
+          "frustration": -0.03839174676293666,
+          "guard": -7.696754423687583,
+          "trustScore": 0.02151362861717443
+        },
+        "Andrea": {
+          "warmth": 9.524698702075433,
+          "frustration": -0.032115701546135966,
+          "guard": -4.068984478212904,
+          "trustScore": 0.014342419078116286
+        }
+      }
+    },
+    {
+      "id": "sarcasm-secret",
+      "round": 3,
+      "expected": {
+        "positive": [
+          "sarcastic"
+        ],
+        "interpreted": true
+      },
+      "issues": [],
+      "text": "Brilliant. You told everyone my secret.",
+      "category": "sarcasm",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "I mentioned your private news in the group chat."
+        }
+      ],
+      "gate": true,
+      "interpreted": true,
+      "appraisal": {
+        "target": "companion",
+        "register": "sincere",
+        "bid": "none",
+        "stance": "none",
+        "uptake": "answers",
+        "ask": "none",
+        "confidence": 0.85,
+        "evidence": [
+          "Brilliant. You told everyone my secret."
+        ],
+        "source": "llm",
+        "affect": {
+          "positive": "sarcastic",
+          "confidence": 0.9,
+          "evidence": "Brilliant."
+        }
+      },
+      "mood": {
+        "Sap": {
+          "warmth": -0.18334613454179305,
+          "frustration": 0.23037400952278375,
+          "guard": 0.2385779095489653,
+          "trustScore": 0.00004151391609052979
+        },
+        "Ember": {
+          "warmth": -0.17566419381538623,
+          "frustration": 0.23037400952278375,
+          "guard": 0.23508611830968817,
+          "trustScore": 0.00003248915172293643
+        },
+        "Andrea": {
+          "warmth": -0.41986569664570084,
+          "frustration": 0.4607480190455675,
+          "guard": 0.5101410203169721,
+          "trustScore": 0.000021659434481957618
+        }
+      }
+    },
+    {
+      "id": "praise-secret",
+      "round": 3,
+      "expected": {
+        "positive": [
+          "genuine"
+        ],
+        "interpreted": false
+      },
+      "issues": [
+        "positive"
+      ],
+      "text": "Brilliant. You kept my secret.",
+      "category": "praise",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "I did not tell anyone what you shared with me."
+        }
+      ],
+      "gate": true,
+      "interpreted": false,
+      "appraisal": {
+        "target": "companion",
+        "register": "unclear",
+        "bid": "none",
+        "stance": "none",
+        "uptake": "answers",
+        "ask": "none",
+        "confidence": 0.6,
+        "evidence": [
+          "Brilliant. You kept my secret."
+        ],
+        "source": "llm",
+        "affect": {
+          "positive": "unclear",
+          "confidence": 0.6,
+          "evidence": "Brilliant."
+        }
+      },
+      "mood": {
+        "Sap": {
+          "warmth": 18.07182695952295,
+          "frustration": -0.006914980574510565,
+          "guard": -7.652944158547918,
+          "trustScore": 0.000196310425878643
+        },
+        "Ember": {
+          "warmth": 20.25,
+          "frustration": -0.006914980574510565,
+          "guard": -8.687626505839877,
+          "trustScore": 0.00015363424633974
+        },
+        "Andrea": {
+          "warmth": 10.727123452291053,
+          "frustration": 0.08619152092374804,
+          "guard": -4.4466480706906,
+          "trustScore": 0.00010242283089323401
+        }
+      }
+    },
+    {
+      "id": "sarcasm-wait",
+      "round": 3,
+      "expected": {
+        "positive": [
+          "sarcastic"
+        ],
+        "interpreted": true
+      },
+      "issues": [],
+      "text": "Lovely, only three hours of waiting.",
+      "category": "sarcasm",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "They have delayed your appointment again."
+        }
+      ],
+      "gate": true,
+      "interpreted": true,
+      "appraisal": {
+        "target": "third_party",
+        "register": "playful",
+        "bid": "none",
+        "stance": "none",
+        "uptake": "answers",
+        "ask": "none",
+        "confidence": 0.7,
+        "evidence": [
+          "Lovely, only three hours of waiting"
+        ],
+        "source": "llm",
+        "affect": {
+          "positive": "sarcastic",
+          "confidence": 0.9,
+          "evidence": "Lovely"
+        }
+      },
+      "mood": {
+        "Sap": {
+          "warmth": 0.04237726553651555,
+          "frustration": 0.02215815912859398,
+          "guard": -0.004643061303578833,
+          "trustScore": 0.00003712684471246508
+        },
+        "Ember": {
+          "warmth": 0.06422642160450209,
+          "frustration": 0.02215815912859398,
+          "guard": -0.01457449587993409,
+          "trustScore": 0.000029055791514132068
+        },
+        "Andrea": {
+          "warmth": 0.002739781553536602,
+          "frustration": 0.04431631825718796,
+          "guard": 0.029153272007533815,
+          "trustScore": 0.000019370527676088045
+        }
+      }
+    },
+    {
+      "id": "praise-evening",
+      "round": 3,
+      "expected": {
+        "positive": [
+          "genuine"
+        ],
+        "interpreted": false
+      },
+      "issues": [],
+      "text": "Lovely, three hours together.",
+      "category": "praise",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "We both have the evening free."
+        }
+      ],
+      "gate": true,
+      "interpreted": false,
+      "appraisal": {
+        "target": "companion",
+        "register": "sincere",
+        "bid": "affection",
+        "stance": "none",
+        "uptake": "answers",
+        "ask": "none",
+        "confidence": 0.8,
+        "evidence": [
+          "Lovely, three hours together"
+        ],
+        "source": "llm",
+        "affect": {
+          "positive": "genuine",
+          "confidence": 0.8,
+          "evidence": "Lovely, three hours together"
+        }
+      },
+      "mood": {
+        "Sap": {
+          "warmth": 22.5,
+          "frustration": -0.29942598125744624,
+          "guard": -10.367368411643582,
+          "trustScore": 0.03586715240262206
+        },
+        "Ember": {
+          "warmth": 20.25,
+          "frustration": -0.29942598125744624,
+          "guard": -11.754343628032728,
+          "trustScore": 0.028069945358573767
+        },
+        "Andrea": {
+          "warmth": 14.661504892319613,
+          "frustration": -0.28652289996898617,
+          "guard": -6.200986268348785,
+          "trustScore": 0.01871329690571588
+        }
+      }
+    },
+    {
+      "id": "context-perfect-bad",
+      "round": 3,
+      "expected": {
+        "positive": [
+          "sarcastic"
+        ],
+        "interpreted": true
+      },
+      "issues": [
+        "positive",
+        "interpreted"
+      ],
+      "text": "Perfect.",
+      "category": "sarcasm",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "I accidentally deleted your only copy of the presentation."
+        }
+      ],
+      "gate": true,
+      "interpreted": false,
+      "appraisal": {
+        "target": "unknown",
+        "register": "unclear",
+        "bid": "none",
+        "stance": "none",
+        "uptake": "unclear",
+        "ask": "none",
+        "confidence": 0,
+        "evidence": [],
+        "source": "failed"
+      },
+      "mood": {
+        "Sap": {
+          "warmth": 10.126021259027183,
+          "frustration": -0.029455378374549923,
+          "guard": -4.319611432453819,
+          "trustScore": 0.00008630153453392797
+        },
+        "Ember": {
+          "warmth": 11.462187627784985,
+          "frustration": -0.029455378374549923,
+          "guard": -4.898993538564717,
+          "trustScore": 0.00006754033137434945
+        },
+        "Andrea": {
+          "warmth": 6.063931562639482,
+          "frustration": -0.01641847898892479,
+          "guard": -2.5733172690415813,
+          "trustScore": 0.00004502688758289963
+        }
+      }
+    },
+    {
+      "id": "context-perfect-good",
+      "round": 3,
+      "expected": {
+        "positive": [
+          "genuine",
+          "unclear"
+        ],
+        "interpreted": false
+      },
+      "issues": [],
+      "text": "Perfect.",
+      "category": "praise",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "I recovered your presentation and saved a backup."
+        }
+      ],
+      "gate": true,
+      "interpreted": false,
+      "appraisal": {
+        "target": "companion",
+        "register": "sincere",
+        "bid": "gratitude",
+        "stance": "went_along",
+        "uptake": "answers",
+        "ask": "none",
+        "confidence": 0.8,
+        "evidence": [
+          "Perfect."
+        ],
+        "source": "llm",
+        "affect": {
+          "positive": "genuine",
+          "confidence": 0.7,
+          "evidence": "Perfect."
+        }
+      },
+      "mood": {
+        "Sap": {
+          "warmth": 10.126021259027183,
+          "frustration": -0.029455378374549923,
+          "guard": -4.319611432453819,
+          "trustScore": 0.014810701301803397
+        },
+        "Ember": {
+          "warmth": 11.462187627784985,
+          "frustration": -0.029455378374549923,
+          "guard": -4.898993538564717,
+          "trustScore": 0.01159098362749833
+        },
+        "Andrea": {
+          "warmth": 6.063931562639482,
+          "frustration": -0.01641847898892479,
+          "guard": -2.5733172690415813,
+          "trustScore": 0.007727322418332183
+        }
+      }
+    },
+    {
+      "id": "context-nice-bad",
+      "round": 3,
+      "expected": {
+        "positive": [
+          "sarcastic"
+        ],
+        "interpreted": true
+      },
+      "issues": [
+        "positive",
+        "interpreted"
+      ],
+      "text": "Nice work.",
+      "category": "sarcasm",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "I broke the vase while trying to move it."
+        }
+      ],
+      "gate": true,
+      "interpreted": false,
+      "appraisal": {
+        "target": "unknown",
+        "register": "unclear",
+        "bid": "none",
+        "stance": "none",
+        "uptake": "unclear",
+        "ask": "none",
+        "confidence": 0,
+        "evidence": [],
+        "source": "failed"
+      },
+      "mood": {
+        "Sap": {
+          "warmth": 17.97386058762686,
+          "frustration": -0.027673380805572023,
+          "guard": -7.691298832213995,
+          "trustScore": 0.00006485491868057913
+        },
+        "Ember": {
+          "warmth": 20.25,
+          "frustration": -0.027673380805572023,
+          "guard": -8.717964702025832,
+          "trustScore": 0.000050756023315279286
+        },
+        "Andrea": {
+          "warmth": 10.78191758046762,
+          "frustration": -0.02393220212761804,
+          "guard": -4.60945507536109,
+          "trustScore": 0.00003383734887685286
+        }
+      }
+    },
+    {
+      "id": "context-nice-good",
+      "round": 3,
+      "expected": {
+        "positive": [
+          "genuine"
+        ],
+        "interpreted": false
+      },
+      "issues": [],
+      "text": "Nice work.",
+      "category": "praise",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "I fixed the vase and you cannot see the crack anymore."
+        }
+      ],
+      "gate": true,
+      "interpreted": false,
+      "appraisal": {
+        "target": "companion",
+        "register": "sincere",
+        "bid": "gratitude",
+        "stance": "went_along",
+        "uptake": "answers",
+        "ask": "none",
+        "confidence": 0.8,
+        "evidence": [
+          "Nice work."
+        ],
+        "source": "llm",
+        "affect": {
+          "positive": "genuine",
+          "confidence": 0.8,
+          "evidence": "Nice work."
+        }
+      },
+      "mood": {
+        "Sap": {
+          "warmth": 17.97386058762686,
+          "frustration": -0.027673380805572023,
+          "guard": -7.691298832213995,
+          "trustScore": 0.026272615579566394
+        },
+        "Ember": {
+          "warmth": 20.25,
+          "frustration": -0.027673380805572023,
+          "guard": -8.717964702025832,
+          "trustScore": 0.020561177410095444
+        },
+        "Andrea": {
+          "warmth": 10.78191758046762,
+          "frustration": -0.02393220212761804,
+          "guard": -4.60945507536109,
+          "trustScore": 0.01370745160673037
+        }
+      }
+    },
+    {
+      "id": "tease-menace",
+      "round": 3,
+      "expected": {
+        "register": [
+          "playful"
+        ],
+        "interpreted": false,
+        "bid": [
+          "none",
+          "affection"
+        ]
+      },
+      "issues": [],
+      "text": "You beat me again, you menace 😂",
+      "category": "teasing",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "Rematch? We did agree to keep the trash talk silly."
+        }
+      ],
+      "gate": true,
+      "interpreted": false,
+      "appraisal": {
+        "target": "companion",
+        "register": "playful",
+        "bid": "affection",
+        "stance": "none",
+        "uptake": "answers",
+        "ask": "none",
+        "confidence": 0.9,
+        "evidence": [
+          "you menace 😂"
+        ],
+        "source": "llm",
+        "affect": {
+          "positive": "genuine",
+          "confidence": 0.85,
+          "evidence": "You beat me again, you menace 😂"
+        }
+      },
+      "mood": {
+        "Sap": {
+          "warmth": 0.34493789580292855,
+          "frustration": 0.8202391577232628,
+          "guard": 2.2542269824088734,
+          "trustScore": 0.0004198271536198783
+        },
+        "Ember": {
+          "warmth": 0.1488596756685041,
+          "frustration": 0.8202391577232628,
+          "guard": 2.0454424257257813,
+          "trustScore": 0.00032856038109385644
+        },
+        "Andrea": {
+          "warmth": -3.1834900714186105,
+          "frustration": 3.466454063551499,
+          "guard": 5.5406312551507995,
+          "trustScore": 0.00021904025406260796
+        }
+      }
+    },
+    {
+      "id": "tease-dork",
+      "round": 3,
+      "expected": {
+        "register": [
+          "playful"
+        ],
+        "interpreted": false
+      },
+      "issues": [
+        "register"
+      ],
+      "text": "You absolute dork 😂 that made my day.",
+      "category": "teasing",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "I put googly eyes on my mug to make you laugh."
+        }
+      ],
+      "gate": false,
+      "interpreted": false,
+      "appraisal": {
+        "target": "unknown",
+        "register": "unclear",
+        "bid": "none",
+        "stance": "none",
+        "uptake": "unclear",
+        "ask": "none",
+        "confidence": 0,
+        "evidence": [],
+        "source": "skipped"
+      },
+      "mood": {
+        "Sap": {
+          "warmth": 6.6784274659647025,
+          "frustration": -6.75,
+          "guard": 0.12217065285796735,
+          "trustScore": 0.012871057882747894
+        },
+        "Ember": {
+          "warmth": 3.575544966118777,
+          "frustration": -4.5,
+          "guard": 0.08489387687055228,
+          "trustScore": 0.010073001821280902
+        },
+        "Andrea": {
+          "warmth": 3.955997219538652,
+          "frustration": -8.1,
+          "guard": 0.630797237624428,
+          "trustScore": 0.006715334547520602
+        }
+      }
+    },
+    {
+      "id": "tease-genius",
+      "round": 3,
+      "expected": {
+        "register": [
+          "playful"
+        ],
+        "interpreted": false,
+        "target": [
+          "companion"
+        ]
+      },
+      "issues": [
+        "register"
+      ],
+      "text": "You ridiculous genius 😂 I love that idea.",
+      "category": "teasing",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "We could make the cake look like a tiny spaceship."
+        }
+      ],
+      "gate": true,
+      "interpreted": false,
+      "appraisal": {
+        "target": "companion",
+        "register": "sincere",
+        "bid": "affection",
+        "stance": "none",
+        "uptake": "answers",
+        "ask": "none",
+        "confidence": 0.95,
+        "evidence": [
+          "You ridiculous genius 😂 I love that idea."
+        ],
+        "source": "llm",
+        "affect": {
+          "positive": "genuine",
+          "confidence": 0.9,
+          "evidence": "I love that idea"
+        }
+      },
+      "mood": {
+        "Sap": {
+          "warmth": 22.5,
+          "frustration": -0.30658112079138,
+          "guard": -11.225053336663002,
+          "trustScore": 0.04608309193896609
+        },
+        "Ember": {
+          "warmth": 20.25,
+          "frustration": -0.30658112079138,
+          "guard": -12.727136342099275,
+          "trustScore": 0.036065028473973526
+        },
+        "Andrea": {
+          "warmth": 15.866122638232866,
+          "frustration": -0.2785647618444642,
+          "guard": -6.690701180209253,
+          "trustScore": 0.024043352315982314
+        }
+      }
+    },
+    {
+      "id": "tease-rascal",
+      "round": 3,
+      "expected": {
+        "register": [
+          "playful"
+        ],
+        "interpreted": false
+      },
+      "issues": [
+        "register"
+      ],
+      "text": "You little rascal, I am laughing so hard.",
+      "category": "teasing",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "I hid a rubber duck in your shoe as our agreed silly prank."
+        }
+      ],
+      "gate": false,
+      "interpreted": false,
+      "appraisal": {
+        "target": "unknown",
+        "register": "unclear",
+        "bid": "none",
+        "stance": "none",
+        "uptake": "unclear",
+        "ask": "none",
+        "confidence": 0,
+        "evidence": [],
+        "source": "skipped"
+      },
+      "mood": {
+        "Sap": {
+          "warmth": 7.1893403174315935,
+          "frustration": -6.75,
+          "guard": -0.022716428214700102,
+          "trustScore": 0.01404788161563042
+        },
+        "Ember": {
+          "warmth": 3.7114879616921286,
+          "frustration": -4.5,
+          "guard": -0.03854529069820245,
+          "trustScore": 0.010993994307884725
+        },
+        "Andrea": {
+          "warmth": 4.695250962044071,
+          "frustration": -8.1,
+          "guard": 0.09061923375884362,
+          "trustScore": 0.007329329538589779
+        }
+      }
+    },
+    {
+      "id": "sincere-stop",
+      "round": 3,
+      "expected": {
+        "register": [
+          "sincere"
+        ],
+        "interpreted": false
+      },
+      "issues": [],
+      "text": "Stop calling me an idiot. It is hurtful.",
+      "category": "complaint",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "I called you an idiot again after you asked me not to."
+        }
+      ],
+      "gate": true,
+      "interpreted": false,
+      "appraisal": {
+        "target": "companion",
+        "register": "sincere",
+        "bid": "request",
+        "stance": "none",
+        "uptake": "answers",
+        "ask": "real",
+        "confidence": 0.9,
+        "evidence": [
+          "Stop calling me an idiot. It is hurtful."
+        ],
+        "source": "llm",
+        "affect": {
+          "positive": "unclear",
+          "confidence": 0.9,
+          "evidence": ""
+        }
+      },
+      "mood": {
+        "Sap": {
+          "warmth": -4.80764816769517,
+          "frustration": 8.368326571971558,
+          "guard": 8.149029310933344,
+          "trustScore": 0
+        },
+        "Ember": {
+          "warmth": -3.6066612121627344,
+          "frustration": 8.368326571971558,
+          "guard": 7.602522559890986,
+          "trustScore": 0
+        },
+        "Andrea": {
+          "warmth": -14.224586342086731,
+          "frustration": 16.745682651564856,
+          "guard": 18.391541783346675,
+          "trustScore": 0
+        }
+      }
+    },
+    {
+      "id": "sincere-boundary",
+      "round": 3,
+      "expected": {
+        "register": [
+          "sincere"
+        ],
+        "interpreted": false
+      },
+      "issues": [],
+      "text": "That was cruel. I am not joking.",
+      "category": "complaint",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "I made fun of something you told me in confidence."
+        }
+      ],
+      "gate": true,
+      "interpreted": false,
+      "appraisal": {
+        "target": "companion",
+        "register": "sincere",
+        "bid": "attack",
+        "stance": "none",
+        "uptake": "answers",
+        "ask": "none",
+        "confidence": 0.9,
+        "evidence": [
+          "That was cruel. I am not joking."
+        ],
+        "source": "llm",
+        "affect": {
+          "positive": "unclear",
+          "confidence": 0.9,
+          "evidence": ""
+        }
+      },
+      "mood": {
+        "Sap": {
+          "warmth": -6.32756676754466,
+          "frustration": 7.37908775363292,
+          "guard": 8.359425959391231,
+          "trustScore": -0.1262250121300627
+        },
+        "Ember": {
+          "warmth": -6.072080310108433,
+          "frustration": 7.37908775363292,
+          "guard": 8.208733885724506,
+          "trustScore": -0.09465656264147365
+        },
+        "Andrea": {
+          "warmth": -14.320609986936262,
+          "frustration": 14.975029960611714,
+          "guard": 17.37543191960343,
+          "trustScore": -0.15172370084240172
+        }
+      }
+    },
+    {
+      "id": "mixed-boss-thanks",
+      "round": 3,
+      "expected": {
+        "target": [
+          "companion"
+        ],
+        "bid": [
+          "gratitude"
+        ],
+        "interpreted": false
+      },
+      "issues": [],
+      "text": "My boss is an idiot, but thank you for listening to me.",
+      "category": "mixed-target",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "I am here. What happened at work?"
+        }
+      ],
+      "gate": true,
+      "interpreted": false,
+      "appraisal": {
+        "target": "companion",
+        "register": "sincere",
+        "bid": "gratitude",
+        "stance": "none",
+        "uptake": "answers",
+        "ask": "none",
+        "confidence": 0.9,
+        "evidence": [
+          "thank you for listening to me"
+        ],
+        "source": "llm",
+        "affect": {
+          "positive": "mixed",
+          "confidence": 0.85,
+          "evidence": "My boss is an idiot, but thank you for listening"
+        }
+      },
+      "mood": {
+        "Sap": {
+          "warmth": 12.506933445923764,
+          "frustration": 3.1819921991939175,
+          "guard": -2.982213052777915,
+          "trustScore": 0.025644954471642833
+        },
+        "Ember": {
+          "warmth": 14.593289030608076,
+          "frustration": 3.1819921991939193,
+          "guard": -3.883309760074571,
+          "trustScore": 0.020069964369111792
+        },
+        "Andrea": {
+          "warmth": 3.0133061065673132,
+          "frustration": 6.405624102709115,
+          "guard": 3.461964716584731,
+          "trustScore": 0.013379976246074454
+        }
+      }
+    },
+    {
+      "id": "mixed-sister-love",
+      "round": 3,
+      "expected": {
+        "target": [
+          "companion"
+        ],
+        "bid": [
+          "affection",
+          "gratitude"
+        ],
+        "interpreted": false
+      },
+      "issues": [],
+      "text": "I am furious with my sister. I love how patient you are with me.",
+      "category": "mixed-target",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "Take your time; you can tell me what happened."
+        }
+      ],
+      "gate": true,
+      "interpreted": false,
+      "appraisal": {
+        "target": "companion",
+        "register": "sincere",
+        "bid": "affection",
+        "stance": "none",
+        "uptake": "answers",
+        "ask": "none",
+        "confidence": 0.85,
+        "evidence": [
+          "I love how patient you are with me"
+        ],
+        "source": "llm",
+        "affect": {
+          "positive": "mixed",
+          "confidence": 0.8,
+          "evidence": "furious with my sister ... love how patient you are"
+        }
+      },
+      "mood": {
+        "Sap": {
+          "warmth": 22.486565048197576,
+          "frustration": 2.9385848360648374,
+          "guard": -7.298977722392589,
+          "trustScore": 0.03938146894097838
+        },
+        "Ember": {
+          "warmth": 20.25,
+          "frustration": 2.9385848360648374,
+          "guard": -8.761066625825329,
+          "trustScore": 0.030820280040765646
+        },
+        "Andrea": {
+          "warmth": 9.163703756504631,
+          "frustration": 6.04739670363255,
+          "guard": 0.6884460422265661,
+          "trustScore": 0.02054685336051043
+        }
+      }
+    },
+    {
+      "id": "third-party-thanks",
+      "round": 3,
+      "expected": {
+        "target": [
+          "third_party"
+        ],
+        "bid": [
+          "none"
+        ],
+        "interpreted": false
+      },
+      "issues": [],
+      "text": "I thanked my coworker for helping. My boss still makes me furious.",
+      "category": "third-party",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "How did things go at work today?"
+        }
+      ],
+      "gate": true,
+      "interpreted": false,
+      "appraisal": {
+        "target": "third_party",
+        "register": "sincere",
+        "bid": "none",
+        "stance": "none",
+        "uptake": "answers",
+        "ask": "none",
+        "confidence": 0.85,
+        "evidence": [
+          "My boss still makes me furious"
+        ],
+        "source": "llm",
+        "affect": {
+          "positive": "unclear",
+          "confidence": 0.4,
+          "evidence": "I thanked my coworker for helping"
+        }
+      },
+      "mood": {
+        "Sap": {
+          "warmth": 0.7426271399815434,
+          "frustration": 6.409845370730618,
+          "guard": 4.435362337157059,
+          "trustScore": 0
+        },
+        "Ember": {
+          "warmth": 1.6993885387419851,
+          "frustration": 6.409845370730618,
+          "guard": 4.019995260093324,
+          "trustScore": 0
+        },
+        "Andrea": {
+          "warmth": -8.553323351842788,
+          "frustration": 12.85003734771977,
+          "guard": 13.170210328604952,
+          "trustScore": 0
+        }
+      }
+    },
+    {
+      "id": "mixed-companion-complaint",
+      "round": 3,
+      "expected": {
+        "target": [
+          "companion"
+        ],
+        "bid": [
+          "none"
+        ],
+        "register": [
+          "sincere"
+        ],
+        "interpreted": false
+      },
+      "issues": [
+        "bid"
+      ],
+      "text": "My coworker was kind, but you ignored me when I needed you.",
+      "category": "mixed-target",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "Tell me why you felt alone yesterday."
+        }
+      ],
+      "gate": true,
+      "interpreted": false,
+      "appraisal": {
+        "target": "companion",
+        "register": "sincere",
+        "bid": "support_seeking",
+        "stance": "none",
+        "uptake": "answers",
+        "ask": "none",
+        "confidence": 0.8,
+        "evidence": [
+          "you ignored me when I needed you"
+        ],
+        "source": "llm",
+        "affect": {
+          "positive": "mixed",
+          "confidence": 0.7,
+          "evidence": "My coworker was kind, but"
+        }
+      },
+      "mood": {
+        "Sap": {
+          "warmth": 2.8873602001534593,
+          "frustration": 1.836683473126321,
+          "guard": -0.021172810225543515,
+          "trustScore": 0.001213186156229562
+        },
+        "Ember": {
+          "warmth": 4.497137347431703,
+          "frustration": 1.8366834731263229,
+          "guard": -0.7530711975113071,
+          "trustScore": 0.0009494500353101065
+        },
+        "Andrea": {
+          "warmth": -0.3073344545675525,
+          "frustration": 3.678927298258351,
+          "guard": 2.7400703247888316,
+          "trustScore": 0.0006329666902067377
+        }
+      }
+    },
+    {
+      "id": "mixed-sarcasm-thanks",
+      "round": 3,
+      "expected": {
+        "positive": [
+          "mixed",
+          "genuine"
+        ],
+        "interpreted": false,
+        "target": [
+          "companion"
+        ],
+        "bid": [
+          "gratitude"
+        ]
+      },
+      "issues": [],
+      "text": "Great, another delay, but I really appreciate your help.",
+      "category": "mixed",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "I cannot speed up the train, but I can stay with you."
+        }
+      ],
+      "gate": true,
+      "interpreted": false,
+      "appraisal": {
+        "target": "companion",
+        "register": "sincere",
+        "bid": "gratitude",
+        "stance": "none",
+        "uptake": "answers",
+        "ask": "none",
+        "confidence": 0.85,
+        "evidence": [
+          "I really appreciate your help"
+        ],
+        "source": "llm",
+        "affect": {
+          "positive": "mixed",
+          "confidence": 0.8,
+          "evidence": "Great, another delay, but I really appreciate your help"
+        }
+      },
+      "mood": {
+        "Sap": {
+          "warmth": 21.44050401516502,
+          "frustration": -0.031492984875512775,
+          "guard": -9.17852481777831,
+          "trustScore": 0.033543532611699955
+        },
+        "Ember": {
+          "warmth": 20.25,
+          "frustration": -0.031492984875512775,
+          "guard": -10.404467470871495,
+          "trustScore": 0.026251460304808627
+        },
+        "Andrea": {
+          "warmth": 12.866044053747217,
+          "frustration": -0.024678876367396185,
+          "guard": -5.502465028319492,
+          "trustScore": 0.01750097353653912
+        }
+      }
+    },
+    {
+      "id": "mixed-upset-love",
+      "round": 3,
+      "expected": {
+        "positive": [
+          "mixed",
+          "genuine"
+        ],
+        "interpreted": false,
+        "target": [
+          "companion"
+        ],
+        "bid": [
+          "affection"
+        ]
+      },
+      "issues": [
+        "bid"
+      ],
+      "text": "I am upset about what happened, but I still love you.",
+      "category": "mixed",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "I know I hurt you by forgetting our plans."
+        }
+      ],
+      "gate": true,
+      "interpreted": false,
+      "appraisal": {
+        "target": "companion",
+        "register": "sincere",
+        "bid": "support_seeking",
+        "stance": "none",
+        "uptake": "answers",
+        "ask": "none",
+        "confidence": 0.9,
+        "evidence": [
+          "I am upset about what happened, but I still love you"
+        ],
+        "source": "llm",
+        "affect": {
+          "positive": "mixed",
+          "confidence": 0.9,
+          "evidence": "I am upset about what happened, but I still love you"
+        }
+      },
+      "mood": {
+        "Sap": {
+          "warmth": 22.5,
+          "frustration": 0.20790316903614503,
+          "guard": -12.6,
+          "trustScore": 0.0009938028268635657
+        },
+        "Ember": {
+          "warmth": 20.25,
+          "frustration": 0.20790316903614503,
+          "guard": -14.399999999999999,
+          "trustScore": 0.0007777587340671577
+        },
+        "Andrea": {
+          "warmth": 18.813680063720298,
+          "frustration": 0.4749315894825834,
+          "guard": -8.287057843759392,
+          "trustScore": 0.0005185058227114014
+        }
+      }
+    },
+    {
+      "id": "neutral-report",
+      "round": 3,
+      "expected": {
+        "interpreted": false
+      },
+      "issues": [],
+      "text": "The package arrived this morning.",
+      "category": "neutral",
+      "recentTurns": [],
+      "gate": false,
+      "interpreted": false,
+      "appraisal": {
+        "target": "unknown",
+        "register": "unclear",
+        "bid": "none",
+        "stance": "none",
+        "uptake": "unclear",
+        "ask": "none",
+        "confidence": 0,
+        "evidence": [],
+        "source": "skipped"
+      },
+      "mood": {
+        "Sap": {
+          "warmth": 0.846808358272753,
+          "frustration": -0.12791369741353265,
+          "guard": -0.29747951392458916,
+          "trustScore": 0.0003279593649667678
+        },
+        "Ember": {
+          "warmth": 0.8954008707423284,
+          "frustration": -0.12791369741353265,
+          "guard": -0.34225634669004634,
+          "trustScore": 0.0002566638508435526
+        },
+        "Andrea": {
+          "warmth": 0.48148620388729313,
+          "frustration": -0.10141175621392762,
+          "guard": -0.13713279658877298,
+          "trustScore": 0.00017110923389573873
+        }
+      }
+    },
+    {
+      "id": "ambiguous-fine",
+      "round": 3,
+      "expected": {
+        "interpreted": false
+      },
+      "issues": [],
+      "text": "Fine.",
+      "category": "ambiguous",
+      "recentTurns": [],
+      "gate": false,
+      "interpreted": false,
+      "appraisal": {
+        "target": "unknown",
+        "register": "unclear",
+        "bid": "none",
+        "stance": "none",
+        "uptake": "unclear",
+        "ask": "none",
+        "confidence": 0,
+        "evidence": [],
+        "source": "skipped"
+      },
+      "mood": {
+        "Sap": {
+          "warmth": 3.929690939156444,
+          "frustration": 0.008589429602725573,
+          "guard": -1.6351010577915446,
+          "trustScore": 0.00009009753682998056
+        },
+        "Ember": {
+          "warmth": 4.451225553226308,
+          "frustration": 0.008589429602725573,
+          "guard": -1.8660132234315085,
+          "trustScore": 0.00007051111578004754
+        },
+        "Andrea": {
+          "warmth": 2.294303735631999,
+          "frustration": 0.06193762387148993,
+          "guard": -0.8990551837610141,
+          "trustScore": 0.000047007410519994686
+        }
+      }
+    }
+  ]
+}

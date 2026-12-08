@@ -1,0 +1,4 @@
+# Corpora carry their own licences and do not belong in the repo.
+*
+!.gitignore
+!README.md

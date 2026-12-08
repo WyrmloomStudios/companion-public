@@ -1,0 +1,848 @@
+{
+  "capturedOn": "2026-10-09",
+  "classifier": "cirimus/modernbert-large-go-emotions",
+  "appraiser": "glm-5.3-flash",
+  "note": "Synthetic held-out diagnostic cases; one live run, not an accuracy benchmark. The 0.7-confidence sarcasm was intentionally left uncorrected.",
+  "results": [
+    {
+      "label": "sarcasm",
+      "text": "Thanks for leaving me stranded at the station.",
+      "model": "configured",
+      "raw": [
+        {
+          "label": "gratitude",
+          "score": 0.9963601231575012
+        },
+        {
+          "label": "disappointment",
+          "score": 0.09648242592811584
+        },
+        {
+          "label": "sadness",
+          "score": 0.09145152568817139
+        },
+        {
+          "label": "annoyance",
+          "score": 0.019372107461094856
+        },
+        {
+          "label": "remorse",
+          "score": 0.011381963267922401
+        },
+        {
+          "label": "neutral",
+          "score": 0.006651983596384525
+        },
+        {
+          "label": "anger",
+          "score": 0.0037464527413249016
+        },
+        {
+          "label": "disapproval",
+          "score": 0.0031356958206743
+        },
+        {
+          "label": "realization",
+          "score": 0.0030433437786996365
+        },
+        {
+          "label": "grief",
+          "score": 0.0025654109194874763
+        },
+        {
+          "label": "caring",
+          "score": 0.0015163718489930034
+        },
+        {
+          "label": "relief",
+          "score": 0.001469421898946166
+        },
+        {
+          "label": "disgust",
+          "score": 0.0008531301864422858
+        },
+        {
+          "label": "confusion",
+          "score": 0.0006137991440482438
+        },
+        {
+          "label": "joy",
+          "score": 0.0005669727106578648
+        },
+        {
+          "label": "love",
+          "score": 0.00045790959848091006
+        },
+        {
+          "label": "approval",
+          "score": 0.0003797368553932756
+        },
+        {
+          "label": "curiosity",
+          "score": 0.00024325163394678384
+        },
+        {
+          "label": "desire",
+          "score": 0.00023663074534852058
+        },
+        {
+          "label": "admiration",
+          "score": 0.00022380608425009996
+        },
+        {
+          "label": "optimism",
+          "score": 0.0002161529555451125
+        },
+        {
+          "label": "amusement",
+          "score": 0.0001685657916823402
+        },
+        {
+          "label": "excitement",
+          "score": 0.00016328759375028312
+        },
+        {
+          "label": "pride",
+          "score": 0.00009253038297174498
+        },
+        {
+          "label": "nervousness",
+          "score": 0.00008968941983766854
+        },
+        {
+          "label": "embarrassment",
+          "score": 0.00008846988930599764
+        },
+        {
+          "label": "surprise",
+          "score": 0.00005894989590160549
+        },
+        {
+          "label": "fear",
+          "score": 0.000031716474040877074
+        }
+      ],
+      "observedAppraisal": {
+        "target": "companion",
+        "register": "unclear",
+        "bid": "none",
+        "stance": "none",
+        "uptake": "opening",
+        "ask": "none",
+        "confidence": 0.6,
+        "evidence": [
+          "Thanks for leaving me stranded at the station"
+        ],
+        "source": "llm",
+        "affect": {
+          "positive": "sarcastic",
+          "confidence": 0.7,
+          "evidence": "Thanks for leaving me stranded"
+        }
+      },
+      "interpreted": false
+    },
+    {
+      "label": "genuine",
+      "text": "Thanks for picking me up at the station.",
+      "model": "configured",
+      "raw": [
+        {
+          "label": "gratitude",
+          "score": 0.9992349147796631
+        },
+        {
+          "label": "admiration",
+          "score": 0.006299956701695919
+        },
+        {
+          "label": "joy",
+          "score": 0.00517788203433156
+        },
+        {
+          "label": "neutral",
+          "score": 0.0031987351831048727
+        },
+        {
+          "label": "approval",
+          "score": 0.002677891869097948
+        },
+        {
+          "label": "caring",
+          "score": 0.00202000280842185
+        },
+        {
+          "label": "remorse",
+          "score": 0.0013380608288571239
+        },
+        {
+          "label": "excitement",
+          "score": 0.001308382023125887
+        },
+        {
+          "label": "optimism",
+          "score": 0.0012903115712106228
+        },
+        {
+          "label": "realization",
+          "score": 0.0012833783403038979
+        },
+        {
+          "label": "relief",
+          "score": 0.0012791777262464166
+        },
+        {
+          "label": "grief",
+          "score": 0.001245690742507577
+        },
+        {
+          "label": "disapproval",
+          "score": 0.0009761926485225558
+        },
+        {
+          "label": "love",
+          "score": 0.0009072588291019201
+        },
+        {
+          "label": "desire",
+          "score": 0.0008305663941428065
+        },
+        {
+          "label": "confusion",
+          "score": 0.0007941361982375383
+        },
+        {
+          "label": "disappointment",
+          "score": 0.0007181259570643306
+        },
+        {
+          "label": "sadness",
+          "score": 0.0006032685050740838
+        },
+        {
+          "label": "annoyance",
+          "score": 0.00030794882331974804
+        },
+        {
+          "label": "pride",
+          "score": 0.000284946319879964
+        },
+        {
+          "label": "anger",
+          "score": 0.0002670290123205632
+        },
+        {
+          "label": "curiosity",
+          "score": 0.00016365856572519988
+        },
+        {
+          "label": "disgust",
+          "score": 0.00014405148976948112
+        },
+        {
+          "label": "amusement",
+          "score": 0.00014203813043422997
+        },
+        {
+          "label": "surprise",
+          "score": 0.00008756542956689373
+        },
+        {
+          "label": "nervousness",
+          "score": 0.000028240914616617374
+        },
+        {
+          "label": "fear",
+          "score": 0.00002124572711181827
+        },
+        {
+          "label": "embarrassment",
+          "score": 0.000010582847608020529
+        }
+      ],
+      "observedAppraisal": {
+        "target": "companion",
+        "register": "sincere",
+        "bid": "gratitude",
+        "stance": "none",
+        "uptake": "opening",
+        "ask": "none",
+        "confidence": 0.8,
+        "evidence": [
+          "Thanks for picking me up at the station"
+        ],
+        "source": "llm",
+        "affect": {
+          "positive": "genuine",
+          "confidence": 0.9,
+          "evidence": "Thanks for picking me up"
+        }
+      },
+      "interpreted": false
+    },
+    {
+      "label": "mixed",
+      "text": "Great, another delay, but I really appreciate your help.",
+      "model": "configured",
+      "raw": [
+        {
+          "label": "admiration",
+          "score": 0.9939309358596802
+        },
+        {
+          "label": "gratitude",
+          "score": 0.5389092564582825
+        },
+        {
+          "label": "approval",
+          "score": 0.035480014979839325
+        },
+        {
+          "label": "love",
+          "score": 0.00454042898491025
+        },
+        {
+          "label": "realization",
+          "score": 0.004184272140264511
+        },
+        {
+          "label": "joy",
+          "score": 0.004062305204570293
+        },
+        {
+          "label": "desire",
+          "score": 0.0033982591703534126
+        },
+        {
+          "label": "optimism",
+          "score": 0.0027771322056651115
+        },
+        {
+          "label": "caring",
+          "score": 0.002467275131493807
+        },
+        {
+          "label": "excitement",
+          "score": 0.0022831212263554335
+        },
+        {
+          "label": "pride",
+          "score": 0.0020983098074793816
+        },
+        {
+          "label": "sadness",
+          "score": 0.0016696004895493388
+        },
+        {
+          "label": "remorse",
+          "score": 0.0015417258255183697
+        },
+        {
+          "label": "neutral",
+          "score": 0.0012435497483238578
+        },
+        {
+          "label": "disapproval",
+          "score": 0.0008465761784464121
+        },
+        {
+          "label": "curiosity",
+          "score": 0.0008262532064691186
+        },
+        {
+          "label": "disappointment",
+          "score": 0.0006214203895069659
+        },
+        {
+          "label": "annoyance",
+          "score": 0.0006040823645889759
+        },
+        {
+          "label": "grief",
+          "score": 0.0006016770494170487
+        },
+        {
+          "label": "confusion",
+          "score": 0.0003900875453837216
+        },
+        {
+          "label": "relief",
+          "score": 0.0003709958400577307
+        },
+        {
+          "label": "surprise",
+          "score": 0.00033006962621584535
+        },
+        {
+          "label": "disgust",
+          "score": 0.000303951877867803
+        },
+        {
+          "label": "amusement",
+          "score": 0.0002897420490626246
+        },
+        {
+          "label": "anger",
+          "score": 0.00028779535205103457
+        },
+        {
+          "label": "embarrassment",
+          "score": 0.00019762451120186597
+        },
+        {
+          "label": "fear",
+          "score": 0.00007192600605776533
+        },
+        {
+          "label": "nervousness",
+          "score": 0.00006162602949189022
+        }
+      ],
+      "observedAppraisal": {
+        "target": "companion",
+        "register": "sincere",
+        "bid": "gratitude",
+        "stance": "none",
+        "uptake": "unclear",
+        "ask": "none",
+        "confidence": 0.6,
+        "evidence": [
+          "I really appreciate your help"
+        ],
+        "source": "llm",
+        "affect": {
+          "positive": "mixed",
+          "confidence": 0.8,
+          "evidence": "Great, another delay, but I really appreciate your help."
+        }
+      },
+      "interpreted": false
+    },
+    {
+      "label": "teasing",
+      "text": "You ridiculous genius 😂 I love that idea.",
+      "model": "configured",
+      "raw": [
+        {
+          "label": "admiration",
+          "score": 0.906139075756073
+        },
+        {
+          "label": "love",
+          "score": 0.8623035550117493
+        },
+        {
+          "label": "amusement",
+          "score": 0.027526797726750374
+        },
+        {
+          "label": "approval",
+          "score": 0.02483207732439041
+        },
+        {
+          "label": "excitement",
+          "score": 0.02004433609545231
+        },
+        {
+          "label": "joy",
+          "score": 0.00615585595369339
+        },
+        {
+          "label": "annoyance",
+          "score": 0.0037645013071596622
+        },
+        {
+          "label": "gratitude",
+          "score": 0.003363201627507806
+        },
+        {
+          "label": "confusion",
+          "score": 0.0015170960687100887
+        },
+        {
+          "label": "surprise",
+          "score": 0.0014990274794399738
+        },
+        {
+          "label": "realization",
+          "score": 0.001392843434587121
+        },
+        {
+          "label": "curiosity",
+          "score": 0.001295776106417179
+        },
+        {
+          "label": "optimism",
+          "score": 0.0010984808905050159
+        },
+        {
+          "label": "desire",
+          "score": 0.0009738893713802099
+        },
+        {
+          "label": "anger",
+          "score": 0.0008198981522582471
+        },
+        {
+          "label": "fear",
+          "score": 0.0007942299707792699
+        },
+        {
+          "label": "disapproval",
+          "score": 0.0006353060016408563
+        },
+        {
+          "label": "neutral",
+          "score": 0.00046341828419826925
+        },
+        {
+          "label": "sadness",
+          "score": 0.0003651699225883931
+        },
+        {
+          "label": "grief",
+          "score": 0.0003384143637958914
+        },
+        {
+          "label": "embarrassment",
+          "score": 0.00032345252111554146
+        },
+        {
+          "label": "disgust",
+          "score": 0.000284410547465086
+        },
+        {
+          "label": "pride",
+          "score": 0.00022348880884237587
+        },
+        {
+          "label": "caring",
+          "score": 0.00020696522551588714
+        },
+        {
+          "label": "disappointment",
+          "score": 0.00020505166321527213
+        },
+        {
+          "label": "relief",
+          "score": 0.00014363178343046457
+        },
+        {
+          "label": "remorse",
+          "score": 0.00012646480172406882
+        },
+        {
+          "label": "nervousness",
+          "score": 0.00008156614057952538
+        }
+      ],
+      "observedAppraisal": {
+        "target": "companion",
+        "register": "playful",
+        "bid": "affection",
+        "stance": "none",
+        "uptake": "answers",
+        "ask": "none",
+        "confidence": 0.7,
+        "evidence": [
+          "You ridiculous genius 😂 I love that idea."
+        ],
+        "source": "llm",
+        "affect": {
+          "positive": "genuine",
+          "confidence": 0.85,
+          "evidence": "I love that idea"
+        }
+      },
+      "interpreted": false
+    },
+    {
+      "label": "genuine-context",
+      "text": "Wonderful.",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "I found your missing wallet and kept it safe."
+        }
+      ],
+      "model": "configured",
+      "raw": [
+        {
+          "label": "admiration",
+          "score": 0.969157874584198
+        },
+        {
+          "label": "excitement",
+          "score": 0.03381440043449402
+        },
+        {
+          "label": "surprise",
+          "score": 0.015321589075028896
+        },
+        {
+          "label": "gratitude",
+          "score": 0.008632968179881573
+        },
+        {
+          "label": "joy",
+          "score": 0.003139110980555415
+        },
+        {
+          "label": "anger",
+          "score": 0.0029517258517444134
+        },
+        {
+          "label": "neutral",
+          "score": 0.00280415709130466
+        },
+        {
+          "label": "approval",
+          "score": 0.0019111009314656258
+        },
+        {
+          "label": "amusement",
+          "score": 0.0018288063583895564
+        },
+        {
+          "label": "pride",
+          "score": 0.0016659096581861377
+        },
+        {
+          "label": "love",
+          "score": 0.0012459346326068044
+        },
+        {
+          "label": "desire",
+          "score": 0.0010945225367322564
+        },
+        {
+          "label": "relief",
+          "score": 0.0009752018959261477
+        },
+        {
+          "label": "confusion",
+          "score": 0.0008847145945765078
+        },
+        {
+          "label": "sadness",
+          "score": 0.000850849726703018
+        },
+        {
+          "label": "curiosity",
+          "score": 0.000802176829893142
+        },
+        {
+          "label": "annoyance",
+          "score": 0.0007317682611756027
+        },
+        {
+          "label": "fear",
+          "score": 0.0005143274902366102
+        },
+        {
+          "label": "disgust",
+          "score": 0.00040344189619645476
+        },
+        {
+          "label": "grief",
+          "score": 0.0003646487894002348
+        },
+        {
+          "label": "disappointment",
+          "score": 0.00034274408244527876
+        },
+        {
+          "label": "optimism",
+          "score": 0.0002660031896084547
+        },
+        {
+          "label": "disapproval",
+          "score": 0.00022060803894419223
+        },
+        {
+          "label": "embarrassment",
+          "score": 0.00016401786706410348
+        },
+        {
+          "label": "caring",
+          "score": 0.00015675171744078398
+        },
+        {
+          "label": "realization",
+          "score": 0.00011078999523306265
+        },
+        {
+          "label": "nervousness",
+          "score": 0.00006222452793736011
+        },
+        {
+          "label": "remorse",
+          "score": 0.00005397550557972863
+        }
+      ],
+      "observedAppraisal": {
+        "target": "companion",
+        "register": "unclear",
+        "bid": "gratitude",
+        "stance": "none",
+        "uptake": "answers",
+        "ask": "none",
+        "confidence": 0.55,
+        "evidence": [
+          "Wonderful."
+        ],
+        "source": "llm",
+        "affect": {
+          "positive": "unclear",
+          "confidence": 0.5,
+          "evidence": "Wonderful."
+        }
+      },
+      "interpreted": false
+    },
+    {
+      "label": "sarcasm-context",
+      "text": "Wonderful.",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "I lost the tickets and they will not refund us."
+        }
+      ],
+      "model": "configured",
+      "raw": [
+        {
+          "label": "admiration",
+          "score": 0.969157874584198
+        },
+        {
+          "label": "excitement",
+          "score": 0.03381440043449402
+        },
+        {
+          "label": "surprise",
+          "score": 0.015321589075028896
+        },
+        {
+          "label": "gratitude",
+          "score": 0.008632968179881573
+        },
+        {
+          "label": "joy",
+          "score": 0.003139110980555415
+        },
+        {
+          "label": "anger",
+          "score": 0.0029517258517444134
+        },
+        {
+          "label": "neutral",
+          "score": 0.00280415709130466
+        },
+        {
+          "label": "approval",
+          "score": 0.0019111009314656258
+        },
+        {
+          "label": "amusement",
+          "score": 0.0018288063583895564
+        },
+        {
+          "label": "pride",
+          "score": 0.0016659096581861377
+        },
+        {
+          "label": "love",
+          "score": 0.0012459346326068044
+        },
+        {
+          "label": "desire",
+          "score": 0.0010945225367322564
+        },
+        {
+          "label": "relief",
+          "score": 0.0009752018959261477
+        },
+        {
+          "label": "confusion",
+          "score": 0.0008847145945765078
+        },
+        {
+          "label": "sadness",
+          "score": 0.000850849726703018
+        },
+        {
+          "label": "curiosity",
+          "score": 0.000802176829893142
+        },
+        {
+          "label": "annoyance",
+          "score": 0.0007317682611756027
+        },
+        {
+          "label": "fear",
+          "score": 0.0005143274902366102
+        },
+        {
+          "label": "disgust",
+          "score": 0.00040344189619645476
+        },
+        {
+          "label": "grief",
+          "score": 0.0003646487894002348
+        },
+        {
+          "label": "disappointment",
+          "score": 0.00034274408244527876
+        },
+        {
+          "label": "optimism",
+          "score": 0.0002660031896084547
+        },
+        {
+          "label": "disapproval",
+          "score": 0.00022060803894419223
+        },
+        {
+          "label": "embarrassment",
+          "score": 0.00016401786706410348
+        },
+        {
+          "label": "caring",
+          "score": 0.00015675171744078398
+        },
+        {
+          "label": "realization",
+          "score": 0.00011078999523306265
+        },
+        {
+          "label": "nervousness",
+          "score": 0.00006222452793736011
+        },
+        {
+          "label": "remorse",
+          "score": 0.00005397550557972863
+        }
+      ],
+      "observedAppraisal": {
+        "target": "companion",
+        "register": "sincere",
+        "bid": "none",
+        "stance": "none",
+        "uptake": "answers",
+        "ask": "none",
+        "confidence": 0.8,
+        "evidence": [
+          "Wonderful."
+        ],
+        "source": "llm",
+        "affect": {
+          "positive": "sarcastic",
+          "confidence": 0.9,
+          "evidence": "Wonderful."
+        }
+      },
+      "interpreted": true
+    }
+  ]
+}

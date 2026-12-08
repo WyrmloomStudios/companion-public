@@ -1,0 +1,5 @@
+{
+  "checkpoint": "realism_checkpoint.safetensors",
+  "clip": "qwen3vl_4b_fp8_scaled.safetensors",
+  "vae": "wan_2.1_vae.safetensors"
+}

@@ -1,0 +1,177 @@
+# DigitalOcean App Platform spec: the API, the app, the managed Postgres,
+# and a job that runs the migrations before each deploy. See ../DEPLOY.md.
+#
+# The names here (the app `companion`, the database `companion-db`, the
+# components `companion-api` and `companion-app`, the repository
+# `your-org/your-repo`) are placeholders: put your own in. If the console
+# wizard already created the app, use the names it chose, because a spec
+# upload that renames a database is a delete and a create, which the
+# platform refuses in one change -- and should. Secrets are not in this file. Every key below is either a
+# platform binding (${...}), a fixed value, or environment-specific and
+# left empty to be filled in the console; the secret keys are added in the
+# console and listed in DEPLOY.md. No value here is real.
+#
+# The API runs as exactly one instance: its crons and the per-pair locks
+# live in the process, and two copies would run every cron twice.
+
+name: companion
+region: nyc
+
+databases:
+  - name: companion-db
+    engine: PG
+    version: "17"
+
+ingress:
+  rules:
+    # The API under /api on the app's own origin; the prefix is stripped
+    # before the request reaches the server. Same origin as the app, so the
+    # browser needs no cross-site cookies and the sockets no second host.
+    - component:
+        name: companion-api
+      match:
+        path:
+          prefix: /api
+    - component:
+        name: companion-app
+      match:
+        path:
+          prefix: /
+
+services:
+  - name: companion-api
+    source_dir: api
+    dockerfile_path: api/Dockerfile
+    github:
+      repo: your-org/your-repo
+      branch: master
+      deploy_on_push: true
+    http_port: 3000
+    instance_count: 1
+    # The memory embedder runs in-process (onnxruntime, a 25 MB model
+    # fetched on first use) and uploads are held in memory; half a gigabyte
+    # is not enough. Sentiment is an API call, not in-process.
+    instance_size_slug: apps-s-1vcpu-2gb
+    health_check:
+      http_path: /health
+      initial_delay_seconds: 40
+      period_seconds: 30
+    envs:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: "3000"
+      - key: DATABASE_URL
+        value: ${companion-db.DATABASE_URL}
+        scope: RUN_TIME
+      # The cluster's CA, so the connection verifies against it rather than
+      # against the system CAs, which its certificate fails. See db/connection.ts.
+      - key: DATABASE_CA_CERT
+        value: ${companion-db.CA_CERT}
+        scope: RUN_TIME
+      # The crons (the 23:xx end-of-day cluster) fire in this zone.
+      # Change it to yours.
+      - key: TZ
+        value: Etc/UTC
+      - key: ALLOWED_ORIGINS
+        value: ${APP_URL}
+      - key: BASE_URL
+        value: ${APP_URL}/api
+      - key: COMFY_MODELS_PATH
+        value: workflows/models.json
+      # The selfie graph is required: without it pictures are off. Realism
+      # takes pictures of something.
+      # COMFY_WORKFLOW_PATH (the universal graph) is gone: remove it from
+      # the console too. Set alone it is fatal at boot, by design. The
+      # volume needs 4xNomosWebPhoto_RealPLKSR.pth under upscale_models and
+      # skin_detail_slider_krea2_ZT-V1.safetensors under loras; a missing
+      # file fails the job that uses it.
+      - key: COMFY_WORKFLOW_PATH_SELFIE
+        value: workflows/selfie.json
+      - key: COMFY_WORKFLOW_PATH_REALISM
+        value: workflows/realism.json
+      - key: LLM_BASE_URL
+        value: https://your-llm-provider.example/v1
+      - key: APPRAISAL_BASE_URL
+        value: https://your-llm-provider.example/v1
+      - key: HF_API_URL
+        value: https://router.huggingface.co/hf-inference/models/cirimus/modernbert-large-go-emotions
+      - key: LLM_MAX_PARALLEL
+        value: "4"
+      - key: RUNPOD_MAX_WORKERS
+        value: "1"
+      # Environment-specific, not secret: fill in the console. The VAPID
+      # three and the RunPod pair are all-or-nothing and are NOT listed
+      # here, so setting their secrets does not leave a half that crashes
+      # the boot; add them together, in the console (DEPLOY.md).
+      - key: LLM_MODEL
+        value: ""
+      - key: APPRAISAL_MODEL
+        value: ""
+      - key: VISION_MODEL
+        value: ""
+      - key: R2_ENDPOINT
+        value: ""
+      - key: R2_BUCKET
+        value: ""
+      - key: ASSET_CDN_BASE
+        value: ""
+      - key: CHROMA_DB_TENANT
+        value: ""
+      - key: UPSTASH_REDIS_REST_URL
+        value: ""
+
+  - name: companion-app
+    source_dir: app
+    dockerfile_path: app/Dockerfile
+    github:
+      repo: your-org/your-repo
+      branch: master
+      deploy_on_push: true
+    http_port: 3000
+    instance_count: 1
+    instance_size_slug: apps-s-1vcpu-0.5gb
+    envs:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: "3000"
+      # adapter-node needs the public origin for form actions and redirects.
+      - key: ORIGIN
+        value: ${APP_URL}
+      # The browser's address, for the API's login and sign-up limits;
+      # DigitalOcean's ingress sets this header (app/src/lib/server/client.ts).
+      - key: ADDRESS_HEADER
+        value: do-connecting-ip
+      # The server side reaches the API over the app's private network, by
+      # component name. If that ever fails, ${APP_URL}/api works too.
+      - key: BASE_URL
+        value: http://companion-api:3000
+      # The browser reaches it on the app's own origin, under /api.
+      - key: PUBLIC_API_URL
+        value: ${APP_URL}/api
+
+jobs:
+  - name: migrate
+    kind: PRE_DEPLOY
+    source_dir: api
+    dockerfile_path: api/Dockerfile
+    github:
+      repo: your-org/your-repo
+      branch: master
+      deploy_on_push: true
+    run_command: tsx db/migrate.ts
+    instance_size_slug: apps-s-1vcpu-0.5gb
+    envs:
+      - key: NODE_ENV
+        value: production
+      # A dev database's user may not create schemas; the bookkeeping table
+      # goes beside the tables instead. See db/migrate.ts.
+      - key: MIGRATIONS_SCHEMA
+        value: public
+      - key: DATABASE_URL
+        value: ${companion-db.DATABASE_URL}
+        scope: RUN_TIME
+      - key: DATABASE_CA_CERT
+        value: ${companion-db.CA_CERT}
+        scope: RUN_TIME

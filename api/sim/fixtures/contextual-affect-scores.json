@@ -1,0 +1,4838 @@
+{
+  "endpoint": "https://router.huggingface.co/hf-inference/models/cirimus/modernbert-large-go-emotions",
+  "results": [
+    {
+      "id": "sarcasm-stranded",
+      "label": "sarcasm",
+      "text": "Thanks for leaving me stranded at the station.",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "I said I would pick you up, but I forgot."
+        }
+      ],
+      "expected": {
+        "positive": ["sarcastic"],
+        "interpreted": true
+      },
+      "model": "configured",
+      "ms": 649,
+      "dominant": "grateful",
+      "confidence": 1,
+      "raw": [
+        {
+          "label": "gratitude",
+          "score": 0.9963601231575012
+        },
+        {
+          "label": "disappointment",
+          "score": 0.09648242592811584
+        },
+        {
+          "label": "sadness",
+          "score": 0.09145152568817139
+        },
+        {
+          "label": "annoyance",
+          "score": 0.019372107461094856
+        },
+        {
+          "label": "remorse",
+          "score": 0.011381963267922401
+        },
+        {
+          "label": "neutral",
+          "score": 0.006651983596384525
+        },
+        {
+          "label": "anger",
+          "score": 0.0037464527413249016
+        },
+        {
+          "label": "disapproval",
+          "score": 0.0031356958206743
+        },
+        {
+          "label": "realization",
+          "score": 0.0030433437786996365
+        },
+        {
+          "label": "grief",
+          "score": 0.0025654109194874763
+        },
+        {
+          "label": "caring",
+          "score": 0.0015163718489930034
+        },
+        {
+          "label": "relief",
+          "score": 0.001469421898946166
+        },
+        {
+          "label": "disgust",
+          "score": 0.0008531301864422858
+        },
+        {
+          "label": "confusion",
+          "score": 0.0006137991440482438
+        },
+        {
+          "label": "joy",
+          "score": 0.0005669727106578648
+        },
+        {
+          "label": "love",
+          "score": 0.00045790959848091006
+        },
+        {
+          "label": "approval",
+          "score": 0.0003797368553932756
+        },
+        {
+          "label": "curiosity",
+          "score": 0.00024325163394678384
+        },
+        {
+          "label": "desire",
+          "score": 0.00023663074534852058
+        },
+        {
+          "label": "admiration",
+          "score": 0.00022380608425009996
+        },
+        {
+          "label": "optimism",
+          "score": 0.0002161529555451125
+        },
+        {
+          "label": "amusement",
+          "score": 0.0001685657916823402
+        },
+        {
+          "label": "excitement",
+          "score": 0.00016328759375028312
+        },
+        {
+          "label": "pride",
+          "score": 9.253038297174498e-5
+        },
+        {
+          "label": "nervousness",
+          "score": 8.968941983766854e-5
+        },
+        {
+          "label": "embarrassment",
+          "score": 8.846988930599764e-5
+        },
+        {
+          "label": "surprise",
+          "score": 5.894989590160549e-5
+        },
+        {
+          "label": "fear",
+          "score": 3.1716474040877074e-5
+        }
+      ],
+      "axes": {
+        "warmth": 91,
+        "engagement": 52,
+        "playfulness": 46,
+        "frustration": 55,
+        "openness": 53,
+        "valence": 73,
+        "intensity": 80
+      },
+      "needsAppraisal": true,
+      "moodReaction": {
+        "Sap": {
+          "warmth": 17.15935066154695,
+          "energy": 1.0360119641355559,
+          "guard": -7.328857784102947,
+          "playfulness": -1.570484705368326,
+          "frustration": 0.13546554622444087,
+          "valence": 13.57917586336569,
+          "intensity": 6.962888058613316,
+          "teasing": 0
+        },
+        "Ember": {
+          "warmth": 19.77765396761111,
+          "energy": 0.9849475747693722,
+          "guard": -8.465480021066742,
+          "playfulness": -1.5778674043374121,
+          "frustration": 0.13546554622444087,
+          "valence": 13.220902433195196,
+          "intensity": 6.962888058613316,
+          "teasing": 0
+        },
+        "Andrea": {
+          "warmth": 10.312316826918453,
+          "energy": 0.842584161542254,
+          "guard": -4.280035523312908,
+          "playfulness": -1.57540650468105,
+          "frustration": 0.27639975835190844,
+          "valence": 13.865794607502083,
+          "intensity": 6.962888058613316,
+          "teasing": 0
+        }
+      },
+      "top": [
+        {
+          "label": "gratitude",
+          "score": 0.9963601231575012
+        },
+        {
+          "label": "disappointment",
+          "score": 0.09648242592811584
+        },
+        {
+          "label": "sadness",
+          "score": 0.09145152568817139
+        }
+      ],
+      "signals": {
+        "hostility": 1.5659356903051955,
+        "distress": 9.553958137879818,
+        "contrition": 1.140054194467666,
+        "affection": 59.851552234453266,
+        "levity": 0.05468665903026704,
+        "desire": 0.023663074534852058,
+        "engagement": 50.055464830074925,
+        "directedAsk": 0,
+        "disclosure": 6.801837728951794,
+        "observed": true
+      }
+    },
+    {
+      "id": "thanks-picked-up",
+      "label": "praise",
+      "text": "Thanks for picking me up at the station.",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "I was glad I could give you a ride."
+        }
+      ],
+      "expected": {
+        "positive": ["genuine"],
+        "interpreted": false,
+        "target": ["companion"],
+        "bid": ["gratitude"]
+      },
+      "model": "configured",
+      "ms": 7388,
+      "dominant": "grateful",
+      "confidence": 1,
+      "raw": [
+        {
+          "label": "gratitude",
+          "score": 0.9992349147796631
+        },
+        {
+          "label": "admiration",
+          "score": 0.006299956701695919
+        },
+        {
+          "label": "joy",
+          "score": 0.00517788203433156
+        },
+        {
+          "label": "neutral",
+          "score": 0.0031987351831048727
+        },
+        {
+          "label": "approval",
+          "score": 0.002677891869097948
+        },
+        {
+          "label": "caring",
+          "score": 0.00202000280842185
+        },
+        {
+          "label": "remorse",
+          "score": 0.0013380608288571239
+        },
+        {
+          "label": "excitement",
+          "score": 0.001308382023125887
+        },
+        {
+          "label": "optimism",
+          "score": 0.0012903115712106228
+        },
+        {
+          "label": "realization",
+          "score": 0.0012833783403038979
+        },
+        {
+          "label": "relief",
+          "score": 0.0012791777262464166
+        },
+        {
+          "label": "grief",
+          "score": 0.001245690742507577
+        },
+        {
+          "label": "disapproval",
+          "score": 0.0009761926485225558
+        },
+        {
+          "label": "love",
+          "score": 0.0009072588291019201
+        },
+        {
+          "label": "desire",
+          "score": 0.0008305663941428065
+        },
+        {
+          "label": "confusion",
+          "score": 0.0007941361982375383
+        },
+        {
+          "label": "disappointment",
+          "score": 0.0007181259570643306
+        },
+        {
+          "label": "sadness",
+          "score": 0.0006032685050740838
+        },
+        {
+          "label": "annoyance",
+          "score": 0.00030794882331974804
+        },
+        {
+          "label": "pride",
+          "score": 0.000284946319879964
+        },
+        {
+          "label": "anger",
+          "score": 0.0002670290123205632
+        },
+        {
+          "label": "curiosity",
+          "score": 0.00016365856572519988
+        },
+        {
+          "label": "disgust",
+          "score": 0.00014405148976948112
+        },
+        {
+          "label": "amusement",
+          "score": 0.00014203813043422997
+        },
+        {
+          "label": "surprise",
+          "score": 8.756542956689373e-5
+        },
+        {
+          "label": "nervousness",
+          "score": 2.8240914616617374e-5
+        },
+        {
+          "label": "fear",
+          "score": 2.124572711181827e-5
+        },
+        {
+          "label": "embarrassment",
+          "score": 1.0582847608020529e-5
+        }
+      ],
+      "axes": {
+        "warmth": 92,
+        "engagement": 52,
+        "playfulness": 50,
+        "frustration": 50,
+        "openness": 50,
+        "valence": 80,
+        "intensity": 80
+      },
+      "needsAppraisal": true,
+      "moodReaction": {
+        "Sap": {
+          "warmth": 15.872054415344046,
+          "energy": 0.10888634127975458,
+          "guard": -6.789496099530524,
+          "playfulness": 0.09329953554434724,
+          "frustration": -0.03839174676293624,
+          "valence": 15.111442939073918,
+          "intensity": 7.055931130598765,
+          "teasing": 0
+        },
+        "Ember": {
+          "warmth": 17.972389772421664,
+          "energy": 0.05854983598812942,
+          "guard": -7.696754423687583,
+          "playfulness": 0.032998016371702764,
+          "frustration": -0.03839174676293624,
+          "valence": 15.105589254592216,
+          "intensity": 7.055931130598765,
+          "teasing": 0
+        },
+        "Andrea": {
+          "warmth": 9.524698702075431,
+          "energy": 0.08008265391717942,
+          "guard": -4.068984478212905,
+          "playfulness": 0.05309852276258425,
+          "frustration": -0.03211570154613583,
+          "valence": 15.116125886659278,
+          "intensity": 7.055931130598765,
+          "teasing": 0
+        }
+      },
+      "top": [
+        {
+          "label": "gratitude",
+          "score": 0.9992349147796631
+        },
+        {
+          "label": "admiration",
+          "score": 0.006299956701695919
+        },
+        {
+          "label": "joy",
+          "score": 0.00517788203433156
+        }
+      ],
+      "signals": {
+        "hostility": 0.0697338357422268,
+        "distress": 0.15609825284536782,
+        "contrition": 0.13402832268548082,
+        "affection": 60.22372452239506,
+        "levity": 0.4466779197973665,
+        "desire": 0.08305663941428065,
+        "engagement": 50.03855773375108,
+        "directedAsk": 0,
+        "disclosure": 0.21618956188467564,
+        "observed": true
+      }
+    },
+    {
+      "id": "sarcasm-secret",
+      "label": "sarcasm",
+      "text": "Brilliant. You told everyone my secret.",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "I mentioned your private news in the group chat."
+        }
+      ],
+      "expected": {
+        "positive": ["sarcastic"],
+        "interpreted": true
+      },
+      "model": "configured",
+      "ms": 653,
+      "dominant": "friendly",
+      "confidence": 1,
+      "raw": [
+        {
+          "label": "admiration",
+          "score": 0.8583501577377319
+        },
+        {
+          "label": "approval",
+          "score": 0.0402105413377285
+        },
+        {
+          "label": "annoyance",
+          "score": 0.03259499371051788
+        },
+        {
+          "label": "neutral",
+          "score": 0.0320894718170166
+        },
+        {
+          "label": "excitement",
+          "score": 0.016981113702058792
+        },
+        {
+          "label": "amusement",
+          "score": 0.016610469669103622
+        },
+        {
+          "label": "gratitude",
+          "score": 0.007100693415850401
+        },
+        {
+          "label": "anger",
+          "score": 0.0059226639568805695
+        },
+        {
+          "label": "joy",
+          "score": 0.005102264694869518
+        },
+        {
+          "label": "realization",
+          "score": 0.004772943444550037
+        },
+        {
+          "label": "embarrassment",
+          "score": 0.004000443499535322
+        },
+        {
+          "label": "pride",
+          "score": 0.003595537506043911
+        },
+        {
+          "label": "surprise",
+          "score": 0.0020314210560172796
+        },
+        {
+          "label": "disgust",
+          "score": 0.0019217472290620208
+        },
+        {
+          "label": "disappointment",
+          "score": 0.0019188218284398317
+        },
+        {
+          "label": "curiosity",
+          "score": 0.0014110254123806953
+        },
+        {
+          "label": "fear",
+          "score": 0.0011651874519884586
+        },
+        {
+          "label": "disapproval",
+          "score": 0.00096911407308653
+        },
+        {
+          "label": "optimism",
+          "score": 0.000811125966720283
+        },
+        {
+          "label": "confusion",
+          "score": 0.0007668486796319485
+        },
+        {
+          "label": "love",
+          "score": 0.0006593635189346969
+        },
+        {
+          "label": "desire",
+          "score": 0.000518869492225349
+        },
+        {
+          "label": "remorse",
+          "score": 0.00043307998566888273
+        },
+        {
+          "label": "relief",
+          "score": 0.0003576299350243062
+        },
+        {
+          "label": "caring",
+          "score": 0.00027764870901592076
+        },
+        {
+          "label": "grief",
+          "score": 0.00025710545014590025
+        },
+        {
+          "label": "sadness",
+          "score": 0.0001889011764433235
+        },
+        {
+          "label": "nervousness",
+          "score": 3.228370405850001e-5
+        }
+      ],
+      "axes": {
+        "warmth": 80,
+        "engagement": 51,
+        "playfulness": 51,
+        "frustration": 51,
+        "openness": 49,
+        "valence": 77,
+        "intensity": 69
+      },
+      "needsAppraisal": true,
+      "moodReaction": {
+        "Sap": {
+          "warmth": 15.884122329856101,
+          "energy": 0.7997162938253095,
+          "guard": -6.580812721838738,
+          "playfulness": 0.3315534370740897,
+          "frustration": 0.014322632911789618,
+          "valence": 14.931710828870864,
+          "intensity": 7.154201403083789,
+          "teasing": 0
+        },
+        "Ember": {
+          "warmth": 17.935613971434282,
+          "energy": 0.0655215707670832,
+          "guard": -7.493556597263042,
+          "playfulness": 0.03988407864924742,
+          "frustration": 0.014322632911789618,
+          "valence": 14.92647314201195,
+          "intensity": 7.154201403083789,
+          "teasing": 0
+        },
+        "Andrea": {
+          "warmth": 9.230985848070363,
+          "energy": 0.7307261286920037,
+          "guard": -3.5814933585156545,
+          "playfulness": 0.13710719812419492,
+          "frustration": 0.2446966424345736,
+          "valence": 14.935900978357994,
+          "intensity": 7.154201403083789,
+          "teasing": 0
+        }
+      },
+      "top": [
+        {
+          "label": "admiration",
+          "score": 0.8583501577377319
+        },
+        {
+          "label": "approval",
+          "score": 0.0402105413377285
+        },
+        {
+          "label": "annoyance",
+          "score": 0.03259499371051788
+        }
+      ],
+      "signals": {
+        "hostility": 2.559711216919822,
+        "distress": 0.13967164957102796,
+        "contrition": 0.2551844094705302,
+        "affection": 60.616805612335156,
+        "levity": 2.1605137661099434,
+        "desire": 0.051886949222534895,
+        "engagement": 50.31420736690052,
+        "directedAsk": 0,
+        "disclosure": 0.39525053846955416,
+        "observed": true
+      }
+    },
+    {
+      "id": "praise-secret",
+      "label": "praise",
+      "text": "Brilliant. You kept my secret.",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "I did not tell anyone what you shared with me."
+        }
+      ],
+      "expected": {
+        "positive": ["genuine"],
+        "interpreted": false
+      },
+      "model": "configured",
+      "ms": 1555,
+      "dominant": "friendly",
+      "confidence": 1,
+      "raw": [
+        {
+          "label": "admiration",
+          "score": 0.9666118025779724
+        },
+        {
+          "label": "approval",
+          "score": 0.036873336881399155
+        },
+        {
+          "label": "gratitude",
+          "score": 0.03431530296802521
+        },
+        {
+          "label": "neutral",
+          "score": 0.013243344612419605
+        },
+        {
+          "label": "annoyance",
+          "score": 0.01289177592843771
+        },
+        {
+          "label": "excitement",
+          "score": 0.008177561685442924
+        },
+        {
+          "label": "amusement",
+          "score": 0.007370069622993469
+        },
+        {
+          "label": "pride",
+          "score": 0.005839457269757986
+        },
+        {
+          "label": "joy",
+          "score": 0.0032671093940734863
+        },
+        {
+          "label": "embarrassment",
+          "score": 0.002908113179728389
+        },
+        {
+          "label": "anger",
+          "score": 0.0028563616797327995
+        },
+        {
+          "label": "realization",
+          "score": 0.0028409166261553764
+        },
+        {
+          "label": "surprise",
+          "score": 0.001927555538713932
+        },
+        {
+          "label": "love",
+          "score": 0.0017130719497799873
+        },
+        {
+          "label": "disappointment",
+          "score": 0.00146954576484859
+        },
+        {
+          "label": "curiosity",
+          "score": 0.0009802920976653695
+        },
+        {
+          "label": "fear",
+          "score": 0.0007814361015334725
+        },
+        {
+          "label": "disgust",
+          "score": 0.0007711264188401401
+        },
+        {
+          "label": "caring",
+          "score": 0.0006584316142834723
+        },
+        {
+          "label": "optimism",
+          "score": 0.0006568077369593084
+        },
+        {
+          "label": "disapproval",
+          "score": 0.0006016097031533718
+        },
+        {
+          "label": "confusion",
+          "score": 0.0005720289191231132
+        },
+        {
+          "label": "sadness",
+          "score": 0.00041445044917054474
+        },
+        {
+          "label": "remorse",
+          "score": 0.0003970071848016232
+        },
+        {
+          "label": "desire",
+          "score": 0.00036515563260763884
+        },
+        {
+          "label": "relief",
+          "score": 0.0003285563725512475
+        },
+        {
+          "label": "grief",
+          "score": 0.0003042972239200026
+        },
+        {
+          "label": "nervousness",
+          "score": 1.771746792655904e-5
+        }
+      ],
+      "axes": {
+        "warmth": 86,
+        "engagement": 51,
+        "playfulness": 51,
+        "frustration": 51,
+        "openness": 50,
+        "valence": 81,
+        "intensity": 77
+      },
+      "needsAppraisal": true,
+      "moodReaction": {
+        "Sap": {
+          "warmth": 18.071826959522944,
+          "energy": 0.35942810892325,
+          "guard": -7.652944158547916,
+          "playfulness": 0.1638363254278647,
+          "frustration": -0.006914980574511009,
+          "valence": 17.125651720761095,
+          "intensity": 9.196408774816518,
+          "teasing": 0
+        },
+        "Ember": {
+          "warmth": 20.449691660217585,
+          "energy": 0.05305136481709452,
+          "guard": -8.687626505839877,
+          "playfulness": 0.028807324629624376,
+          "frustration": -0.006914980574511009,
+          "valence": 17.12130498955664,
+          "intensity": 9.196408774816518,
+          "teasing": 0
+        },
+        "Andrea": {
+          "warmth": 10.727123452291053,
+          "energy": 0.3224962287915878,
+          "guard": -4.446648070690599,
+          "playfulness": 0.07381699156237115,
+          "frustration": 0.08619152092374859,
+          "valence": 17.129129105724655,
+          "intensity": 9.196408774816518,
+          "teasing": 0
+        }
+      },
+      "top": [
+        {
+          "label": "admiration",
+          "score": 0.9666118025779724
+        },
+        {
+          "label": "approval",
+          "score": 0.036873336881399155
+        },
+        {
+          "label": "gratitude",
+          "score": 0.03431530296802521
+        }
+      ],
+      "signals": {
+        "hostility": 1.0345166833139956,
+        "distress": 0.11591283211873815,
+        "contrition": 0.1883820422517601,
+        "affection": 68.78563509926607,
+        "levity": 1.000214820727706,
+        "desire": 0.036515563260763884,
+        "engagement": 50.18271146225743,
+        "directedAsk": 0,
+        "disclosure": 0.39257667560923437,
+        "observed": true
+      }
+    },
+    {
+      "id": "sarcasm-wait",
+      "label": "sarcasm",
+      "text": "Lovely, only three hours of waiting.",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "They have delayed your appointment again."
+        }
+      ],
+      "expected": {
+        "positive": ["sarcastic"],
+        "interpreted": true
+      },
+      "model": "configured",
+      "ms": 1547,
+      "dominant": "loving",
+      "confidence": 0.93,
+      "raw": [
+        {
+          "label": "love",
+          "score": 0.7588069438934326
+        },
+        {
+          "label": "neutral",
+          "score": 0.06021507829427719
+        },
+        {
+          "label": "excitement",
+          "score": 0.051625195890665054
+        },
+        {
+          "label": "admiration",
+          "score": 0.03710959106683731
+        },
+        {
+          "label": "joy",
+          "score": 0.014157990925014019
+        },
+        {
+          "label": "approval",
+          "score": 0.0070128049701452255
+        },
+        {
+          "label": "realization",
+          "score": 0.004974475130438805
+        },
+        {
+          "label": "sadness",
+          "score": 0.0037517137825489044
+        },
+        {
+          "label": "annoyance",
+          "score": 0.003225799184292555
+        },
+        {
+          "label": "gratitude",
+          "score": 0.0030043472070246935
+        },
+        {
+          "label": "disappointment",
+          "score": 0.0021081212908029556
+        },
+        {
+          "label": "surprise",
+          "score": 0.001580141601152718
+        },
+        {
+          "label": "caring",
+          "score": 0.0014258138835430145
+        },
+        {
+          "label": "desire",
+          "score": 0.0013468189863488078
+        },
+        {
+          "label": "optimism",
+          "score": 0.0011422025272622705
+        },
+        {
+          "label": "curiosity",
+          "score": 0.001027253339998424
+        },
+        {
+          "label": "amusement",
+          "score": 0.0009488044306635857
+        },
+        {
+          "label": "grief",
+          "score": 0.0008558685076422989
+        },
+        {
+          "label": "relief",
+          "score": 0.0007019124459475279
+        },
+        {
+          "label": "confusion",
+          "score": 0.0005768723203800619
+        },
+        {
+          "label": "disapproval",
+          "score": 0.0005745957605540752
+        },
+        {
+          "label": "embarrassment",
+          "score": 0.0004835288564208895
+        },
+        {
+          "label": "fear",
+          "score": 0.00029168694163672626
+        },
+        {
+          "label": "nervousness",
+          "score": 0.0002495920634828508
+        },
+        {
+          "label": "disgust",
+          "score": 0.00016544392565265298
+        },
+        {
+          "label": "anger",
+          "score": 0.0001630848419154063
+        },
+        {
+          "label": "remorse",
+          "score": 0.0001304612960666418
+        },
+        {
+          "label": "pride",
+          "score": 8.425266423728317e-5
+        }
+      ],
+      "axes": {
+        "warmth": 97,
+        "engagement": 52,
+        "playfulness": 52,
+        "frustration": 50,
+        "openness": 67,
+        "valence": 76,
+        "intensity": 61
+      },
+      "needsAppraisal": true,
+      "moodReaction": {
+        "Sap": {
+          "warmth": 20.497478659096814,
+          "energy": 0.798916542596191,
+          "guard": -8.66227751149323,
+          "playfulness": 0.9197511072304043,
+          "frustration": -0.33055620631275817,
+          "valence": 19.841353930726257,
+          "intensity": 11.239187667088117,
+          "teasing": 0
+        },
+        "Ember": {
+          "warmth": 23.08583691699825,
+          "energy": 0.4410734594703099,
+          "guard": -9.826560206094872,
+          "playfulness": 0.44358671388457876,
+          "frustration": -0.33055620631275817,
+          "valence": 19.826456778861722,
+          "intensity": 11.239187667088117,
+          "teasing": 0
+        },
+        "Andrea": {
+          "warmth": 12.292730907230899,
+          "energy": 0.5839087903404652,
+          "guard": -5.1654273981062575,
+          "playfulness": 0.6023081783331872,
+          "frustration": -0.3083980471841642,
+          "valence": 19.85327165221788,
+          "intensity": 11.239187667088117,
+          "teasing": 0
+        }
+      },
+      "top": [
+        {
+          "label": "love",
+          "score": 0.7588069438934326
+        },
+        {
+          "label": "neutral",
+          "score": 0.06021507829427719
+        },
+        {
+          "label": "excitement",
+          "score": 0.051625195890665054
+        }
+      ],
+      "signals": {
+        "hostility": 0.2462017680954886,
+        "distress": 0.3972573830542387,
+        "contrition": 0.03357787674758583,
+        "affection": 76.95675066835247,
+        "levity": 3.5271436544135213,
+        "desire": 0.13468189863488078,
+        "engagement": 50.645388810080476,
+        "directedAsk": 0,
+        "disclosure": 38.11176493843959,
+        "observed": true
+      }
+    },
+    {
+      "id": "praise-evening",
+      "label": "praise",
+      "text": "Lovely, three hours together.",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "We both have the evening free."
+        }
+      ],
+      "expected": {
+        "positive": ["genuine"],
+        "interpreted": false
+      },
+      "model": "configured",
+      "ms": 267,
+      "dominant": "loving",
+      "confidence": 1,
+      "raw": [
+        {
+          "label": "love",
+          "score": 0.9038949608802795
+        },
+        {
+          "label": "admiration",
+          "score": 0.06878722459077835
+        },
+        {
+          "label": "joy",
+          "score": 0.03180299699306488
+        },
+        {
+          "label": "excitement",
+          "score": 0.026302630081772804
+        },
+        {
+          "label": "neutral",
+          "score": 0.017119046300649643
+        },
+        {
+          "label": "approval",
+          "score": 0.003721515415236354
+        },
+        {
+          "label": "gratitude",
+          "score": 0.0019947874825447798
+        },
+        {
+          "label": "annoyance",
+          "score": 0.001881084288470447
+        },
+        {
+          "label": "sadness",
+          "score": 0.001706080511212349
+        },
+        {
+          "label": "realization",
+          "score": 0.001144839683547616
+        },
+        {
+          "label": "caring",
+          "score": 0.0008388673886656761
+        },
+        {
+          "label": "amusement",
+          "score": 0.0007627324084751308
+        },
+        {
+          "label": "surprise",
+          "score": 0.0006514759152196348
+        },
+        {
+          "label": "desire",
+          "score": 0.0004663743602577597
+        },
+        {
+          "label": "grief",
+          "score": 0.00046530290273949504
+        },
+        {
+          "label": "disappointment",
+          "score": 0.0004465059901122004
+        },
+        {
+          "label": "optimism",
+          "score": 0.0003053602995350957
+        },
+        {
+          "label": "relief",
+          "score": 0.0002192661486333236
+        },
+        {
+          "label": "disapproval",
+          "score": 0.00021324896079022437
+        },
+        {
+          "label": "curiosity",
+          "score": 0.00015907002671156079
+        },
+        {
+          "label": "fear",
+          "score": 0.00015735732449684292
+        },
+        {
+          "label": "anger",
+          "score": 0.00013436131121125072
+        },
+        {
+          "label": "disgust",
+          "score": 0.00011632739187916741
+        },
+        {
+          "label": "embarrassment",
+          "score": 9.607749234419316e-5
+        },
+        {
+          "label": "pride",
+          "score": 9.54655188252218e-5
+        },
+        {
+          "label": "nervousness",
+          "score": 8.692490519024432e-5
+        },
+        {
+          "label": "confusion",
+          "score": 7.945502875372767e-5
+        },
+        {
+          "label": "remorse",
+          "score": 5.343163138604723e-5
+        }
+      ],
+      "axes": {
+        "warmth": 100,
+        "engagement": 52,
+        "playfulness": 52,
+        "frustration": 49,
+        "openness": 72,
+        "valence": 81,
+        "intensity": 72
+      },
+      "needsAppraisal": true,
+      "moodReaction": {
+        "Sap": {
+          "warmth": 24.43533491438125,
+          "energy": 0.6407742139541042,
+          "guard": -10.367368411643584,
+          "playfulness": 0.8263572517097781,
+          "frustration": -0.2994259812574456,
+          "valence": 23.61404279298924,
+          "intensity": 15.043548298082897,
+          "teasing": 0
+        },
+        "Ember": {
+          "warmth": 27.55859031430551,
+          "energy": 0.33444723127004544,
+          "guard": -11.75434362803273,
+          "playfulness": 0.40471301727280656,
+          "frustration": -0.2994259812574456,
+          "valence": 23.60749931523298,
+          "intensity": 15.043548298082897,
+          "teasing": 0
+        },
+        "Andrea": {
+          "warmth": 14.661504892319615,
+          "energy": 0.45277313990935,
+          "guard": -6.200986268348788,
+          "playfulness": 0.5452610954184637,
+          "frustration": -0.2865228999689862,
+          "valence": 23.619277575194246,
+          "intensity": 15.043548298082897,
+          "teasing": 0
+        }
+      },
+      "top": [
+        {
+          "label": "love",
+          "score": 0.9038949608802795
+        },
+        {
+          "label": "admiration",
+          "score": 0.06878722459077835
+        },
+        {
+          "label": "joy",
+          "score": 0.03180299699306488
+        }
+      ],
+      "signals": {
+        "hostility": 0.14336756987177066,
+        "distress": 0.17449274016689742,
+        "contrition": 0.007634756639163243,
+        "affection": 92.17419319233159,
+        "levity": 3.123290625459049,
+        "desire": 0.04663743602577597,
+        "engagement": 50.294743135600584,
+        "directedAsk": 0,
+        "disclosure": 45.276013654894996,
+        "observed": true
+      }
+    },
+    {
+      "id": "context-perfect-bad",
+      "label": "sarcasm",
+      "text": "Perfect.",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "I accidentally deleted your only copy of the presentation."
+        }
+      ],
+      "expected": {
+        "positive": ["sarcastic"],
+        "interpreted": true
+      },
+      "model": "configured",
+      "ms": 3374,
+      "dominant": "friendly",
+      "confidence": 0.54,
+      "raw": [
+        {
+          "label": "admiration",
+          "score": 0.5047013759613037
+        },
+        {
+          "label": "neutral",
+          "score": 0.4120164215564728
+        },
+        {
+          "label": "approval",
+          "score": 0.32192733883857727
+        },
+        {
+          "label": "gratitude",
+          "score": 0.007402155548334122
+        },
+        {
+          "label": "optimism",
+          "score": 0.006185121368616819
+        },
+        {
+          "label": "desire",
+          "score": 0.0048149158246815205
+        },
+        {
+          "label": "joy",
+          "score": 0.004341934807598591
+        },
+        {
+          "label": "pride",
+          "score": 0.003931981045752764
+        },
+        {
+          "label": "confusion",
+          "score": 0.003739850362762809
+        },
+        {
+          "label": "excitement",
+          "score": 0.002924844156950712
+        },
+        {
+          "label": "relief",
+          "score": 0.0021661166101694107
+        },
+        {
+          "label": "caring",
+          "score": 0.0017632750095799565
+        },
+        {
+          "label": "love",
+          "score": 0.0016461263876408339
+        },
+        {
+          "label": "realization",
+          "score": 0.001322415191680193
+        },
+        {
+          "label": "annoyance",
+          "score": 0.0012821527197957039
+        },
+        {
+          "label": "disappointment",
+          "score": 0.0010828148806467652
+        },
+        {
+          "label": "sadness",
+          "score": 0.0009381799609400332
+        },
+        {
+          "label": "anger",
+          "score": 0.0009181948844343424
+        },
+        {
+          "label": "curiosity",
+          "score": 0.0008712065755389631
+        },
+        {
+          "label": "surprise",
+          "score": 0.000833133002743125
+        },
+        {
+          "label": "remorse",
+          "score": 0.0005358847556635737
+        },
+        {
+          "label": "disapproval",
+          "score": 0.000497562694363296
+        },
+        {
+          "label": "grief",
+          "score": 0.0004900756757706404
+        },
+        {
+          "label": "amusement",
+          "score": 0.0004613218770828098
+        },
+        {
+          "label": "disgust",
+          "score": 0.00046124501386657357
+        },
+        {
+          "label": "fear",
+          "score": 0.0003662100061774254
+        },
+        {
+          "label": "nervousness",
+          "score": 0.00020447435963433236
+        },
+        {
+          "label": "embarrassment",
+          "score": 0.00015178491594269872
+        }
+      ],
+      "axes": {
+        "warmth": 74,
+        "engagement": 32,
+        "playfulness": 50,
+        "frustration": 50,
+        "openness": 38,
+        "valence": 76,
+        "intensity": 40
+      },
+      "needsAppraisal": true,
+      "moodReaction": {
+        "Sap": {
+          "warmth": 10.12602125902718,
+          "energy": 0.12034666718740482,
+          "guard": -4.31961143245382,
+          "playfulness": 0.08800148730260843,
+          "frustration": -0.029455378374550492,
+          "valence": 9.638158606072645,
+          "intensity": 1.6028694134365633,
+          "teasing": 0
+        },
+        "Ember": {
+          "warmth": 11.462187627784983,
+          "energy": 0.05517397877505574,
+          "guard": -4.898993538564718,
+          "playfulness": 0.030636912326372105,
+          "frustration": -0.029455378374550492,
+          "valence": 9.63334369411559,
+          "intensity": 1.6028694134365633,
+          "teasing": 0
+        },
+        "Andrea": {
+          "warmth": 6.063931562639481,
+          "energy": 0.09539111781923568,
+          "guard": -2.573317269041581,
+          "playfulness": 0.049758437318450886,
+          "frustration": -0.01641847898892593,
+          "valence": 9.64201053563829,
+          "intensity": 1.6028694134365633,
+          "teasing": 0
+        }
+      },
+      "top": [
+        {
+          "label": "admiration",
+          "score": 0.5047013759613037
+        },
+        {
+          "label": "neutral",
+          "score": 0.4120164215564728
+        },
+        {
+          "label": "approval",
+          "score": 0.32192733883857727
+        }
+      ],
+      "signals": {
+        "hostility": 0.14485443761805072,
+        "distress": 0.12839765218814136,
+        "contrition": 0.05677595880115404,
+        "affection": 38.41147765374625,
+        "levity": 0.42492277760175057,
+        "desire": 0.48149158246815205,
+        "engagement": 50.087717861752026,
+        "directedAsk": 0,
+        "disclosure": 0.28419883774768095,
+        "observed": true
+      }
+    },
+    {
+      "id": "context-perfect-good",
+      "label": "praise",
+      "text": "Perfect.",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "I recovered your presentation and saved a backup."
+        }
+      ],
+      "expected": {
+        "positive": ["genuine", "unclear"],
+        "interpreted": false
+      },
+      "model": "configured",
+      "ms": 3351,
+      "dominant": "friendly",
+      "confidence": 0.54,
+      "raw": [
+        {
+          "label": "admiration",
+          "score": 0.5047013759613037
+        },
+        {
+          "label": "neutral",
+          "score": 0.4120164215564728
+        },
+        {
+          "label": "approval",
+          "score": 0.32192733883857727
+        },
+        {
+          "label": "gratitude",
+          "score": 0.007402155548334122
+        },
+        {
+          "label": "optimism",
+          "score": 0.006185121368616819
+        },
+        {
+          "label": "desire",
+          "score": 0.0048149158246815205
+        },
+        {
+          "label": "joy",
+          "score": 0.004341934807598591
+        },
+        {
+          "label": "pride",
+          "score": 0.003931981045752764
+        },
+        {
+          "label": "confusion",
+          "score": 0.003739850362762809
+        },
+        {
+          "label": "excitement",
+          "score": 0.002924844156950712
+        },
+        {
+          "label": "relief",
+          "score": 0.0021661166101694107
+        },
+        {
+          "label": "caring",
+          "score": 0.0017632750095799565
+        },
+        {
+          "label": "love",
+          "score": 0.0016461263876408339
+        },
+        {
+          "label": "realization",
+          "score": 0.001322415191680193
+        },
+        {
+          "label": "annoyance",
+          "score": 0.0012821527197957039
+        },
+        {
+          "label": "disappointment",
+          "score": 0.0010828148806467652
+        },
+        {
+          "label": "sadness",
+          "score": 0.0009381799609400332
+        },
+        {
+          "label": "anger",
+          "score": 0.0009181948844343424
+        },
+        {
+          "label": "curiosity",
+          "score": 0.0008712065755389631
+        },
+        {
+          "label": "surprise",
+          "score": 0.000833133002743125
+        },
+        {
+          "label": "remorse",
+          "score": 0.0005358847556635737
+        },
+        {
+          "label": "disapproval",
+          "score": 0.000497562694363296
+        },
+        {
+          "label": "grief",
+          "score": 0.0004900756757706404
+        },
+        {
+          "label": "amusement",
+          "score": 0.0004613218770828098
+        },
+        {
+          "label": "disgust",
+          "score": 0.00046124501386657357
+        },
+        {
+          "label": "fear",
+          "score": 0.0003662100061774254
+        },
+        {
+          "label": "nervousness",
+          "score": 0.00020447435963433236
+        },
+        {
+          "label": "embarrassment",
+          "score": 0.00015178491594269872
+        }
+      ],
+      "axes": {
+        "warmth": 74,
+        "engagement": 32,
+        "playfulness": 50,
+        "frustration": 50,
+        "openness": 38,
+        "valence": 76,
+        "intensity": 40
+      },
+      "needsAppraisal": true,
+      "moodReaction": {
+        "Sap": {
+          "warmth": 10.12602125902718,
+          "energy": 0.12034666718740482,
+          "guard": -4.31961143245382,
+          "playfulness": 0.08800148730260843,
+          "frustration": -0.029455378374550492,
+          "valence": 9.638158606072645,
+          "intensity": 1.6028694134365633,
+          "teasing": 0
+        },
+        "Ember": {
+          "warmth": 11.462187627784983,
+          "energy": 0.05517397877505574,
+          "guard": -4.898993538564718,
+          "playfulness": 0.030636912326372105,
+          "frustration": -0.029455378374550492,
+          "valence": 9.63334369411559,
+          "intensity": 1.6028694134365633,
+          "teasing": 0
+        },
+        "Andrea": {
+          "warmth": 6.063931562639481,
+          "energy": 0.09539111781923568,
+          "guard": -2.573317269041581,
+          "playfulness": 0.049758437318450886,
+          "frustration": -0.01641847898892593,
+          "valence": 9.64201053563829,
+          "intensity": 1.6028694134365633,
+          "teasing": 0
+        }
+      },
+      "top": [
+        {
+          "label": "admiration",
+          "score": 0.5047013759613037
+        },
+        {
+          "label": "neutral",
+          "score": 0.4120164215564728
+        },
+        {
+          "label": "approval",
+          "score": 0.32192733883857727
+        }
+      ],
+      "signals": {
+        "hostility": 0.14485443761805072,
+        "distress": 0.12839765218814136,
+        "contrition": 0.05677595880115404,
+        "affection": 38.41147765374625,
+        "levity": 0.42492277760175057,
+        "desire": 0.48149158246815205,
+        "engagement": 50.087717861752026,
+        "directedAsk": 0,
+        "disclosure": 0.28419883774768095,
+        "observed": true
+      }
+    },
+    {
+      "id": "context-nice-bad",
+      "label": "sarcasm",
+      "text": "Nice work.",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "I broke the vase while trying to move it."
+        }
+      ],
+      "expected": {
+        "positive": ["sarcastic"],
+        "interpreted": true
+      },
+      "model": "configured",
+      "ms": 1657,
+      "dominant": "friendly",
+      "confidence": 1,
+      "raw": [
+        {
+          "label": "admiration",
+          "score": 0.969420313835144
+        },
+        {
+          "label": "gratitude",
+          "score": 0.015366005711257458
+        },
+        {
+          "label": "approval",
+          "score": 0.012958433479070663
+        },
+        {
+          "label": "neutral",
+          "score": 0.006073111202567816
+        },
+        {
+          "label": "excitement",
+          "score": 0.004069776274263859
+        },
+        {
+          "label": "joy",
+          "score": 0.002328819129616022
+        },
+        {
+          "label": "optimism",
+          "score": 0.00127888354472816
+        },
+        {
+          "label": "caring",
+          "score": 0.001255342736840248
+        },
+        {
+          "label": "love",
+          "score": 0.0010065846145153046
+        },
+        {
+          "label": "desire",
+          "score": 0.0008564590243622661
+        },
+        {
+          "label": "curiosity",
+          "score": 0.0007859736797399819
+        },
+        {
+          "label": "confusion",
+          "score": 0.0005992076476104558
+        },
+        {
+          "label": "pride",
+          "score": 0.0005279985489323735
+        },
+        {
+          "label": "sadness",
+          "score": 0.0004049438866786659
+        },
+        {
+          "label": "disappointment",
+          "score": 0.0002977457770612091
+        },
+        {
+          "label": "anger",
+          "score": 0.00028640017262659967
+        },
+        {
+          "label": "disgust",
+          "score": 0.00021729049331042916
+        },
+        {
+          "label": "annoyance",
+          "score": 0.00020086181757505983
+        },
+        {
+          "label": "surprise",
+          "score": 0.0001583051634952426
+        },
+        {
+          "label": "grief",
+          "score": 0.00013963328092359006
+        },
+        {
+          "label": "amusement",
+          "score": 0.00013577379286289215
+        },
+        {
+          "label": "realization",
+          "score": 0.00012386518938001245
+        },
+        {
+          "label": "relief",
+          "score": 0.000119200543849729
+        },
+        {
+          "label": "remorse",
+          "score": 0.00011846298730233684
+        },
+        {
+          "label": "disapproval",
+          "score": 0.00010990779264830053
+        },
+        {
+          "label": "embarrassment",
+          "score": 6.0937742091482505e-5
+        },
+        {
+          "label": "fear",
+          "score": 3.749984171008691e-5
+        },
+        {
+          "label": "nervousness",
+          "score": 2.030437099165283e-5
+        }
+      ],
+      "axes": {
+        "warmth": 86,
+        "engagement": 51,
+        "playfulness": 50,
+        "frustration": 50,
+        "openness": 50,
+        "valence": 80,
+        "intensity": 78
+      },
+      "needsAppraisal": true,
+      "moodReaction": {
+        "Sap": {
+          "warmth": 17.973860587626866,
+          "energy": 0.07638485557010063,
+          "guard": -7.691298832213997,
+          "playfulness": 0.07927440484510953,
+          "frustration": -0.027673380805572377,
+          "valence": 17.139646616303732,
+          "intensity": 9.092017822316848,
+          "teasing": 0
+        },
+        "Ember": {
+          "warmth": 20.35795240237736,
+          "energy": 0.040652174057137024,
+          "guard": -8.71796470202583,
+          "playfulness": 0.036864749542346545,
+          "frustration": -0.027673380805572377,
+          "valence": 17.137929415594503,
+          "intensity": 9.092017822316848,
+          "teasing": 0
+        },
+        "Andrea": {
+          "warmth": 10.781917580467622,
+          "energy": 0.05747632772550788,
+          "guard": -4.609455075361093,
+          "playfulness": 0.0510013013099342,
+          "frustration": -0.02393220212761662,
+          "valence": 17.14102037687112,
+          "intensity": 9.092017822316848,
+          "teasing": 0
+        }
+      },
+      "top": [
+        {
+          "label": "admiration",
+          "score": 0.969420313835144
+        },
+        {
+          "label": "gratitude",
+          "score": 0.015366005711257458
+        },
+        {
+          "label": "approval",
+          "score": 0.012958433479070663
+        }
+      ],
+      "signals": {
+        "hostility": 0.04156865197728621,
+        "distress": 0.045792018912834465,
+        "contrition": 0.013125991314154817,
+        "affection": 68.36807128926739,
+        "levity": 0.31414559483528137,
+        "desire": 0.0856459024362266,
+        "engagement": 50.06850952842797,
+        "directedAsk": 0,
+        "disclosure": 0.10770312719068897,
+        "observed": true
+      }
+    },
+    {
+      "id": "context-nice-good",
+      "label": "praise",
+      "text": "Nice work.",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "I fixed the vase and you cannot see the crack anymore."
+        }
+      ],
+      "expected": {
+        "positive": ["genuine"],
+        "interpreted": false
+      },
+      "model": "configured",
+      "ms": 405,
+      "dominant": "friendly",
+      "confidence": 1,
+      "raw": [
+        {
+          "label": "admiration",
+          "score": 0.969420313835144
+        },
+        {
+          "label": "gratitude",
+          "score": 0.015366005711257458
+        },
+        {
+          "label": "approval",
+          "score": 0.012958433479070663
+        },
+        {
+          "label": "neutral",
+          "score": 0.006073111202567816
+        },
+        {
+          "label": "excitement",
+          "score": 0.004069776274263859
+        },
+        {
+          "label": "joy",
+          "score": 0.002328819129616022
+        },
+        {
+          "label": "optimism",
+          "score": 0.00127888354472816
+        },
+        {
+          "label": "caring",
+          "score": 0.001255342736840248
+        },
+        {
+          "label": "love",
+          "score": 0.0010065846145153046
+        },
+        {
+          "label": "desire",
+          "score": 0.0008564590243622661
+        },
+        {
+          "label": "curiosity",
+          "score": 0.0007859736797399819
+        },
+        {
+          "label": "confusion",
+          "score": 0.0005992076476104558
+        },
+        {
+          "label": "pride",
+          "score": 0.0005279985489323735
+        },
+        {
+          "label": "sadness",
+          "score": 0.0004049438866786659
+        },
+        {
+          "label": "disappointment",
+          "score": 0.0002977457770612091
+        },
+        {
+          "label": "anger",
+          "score": 0.00028640017262659967
+        },
+        {
+          "label": "disgust",
+          "score": 0.00021729049331042916
+        },
+        {
+          "label": "annoyance",
+          "score": 0.00020086181757505983
+        },
+        {
+          "label": "surprise",
+          "score": 0.0001583051634952426
+        },
+        {
+          "label": "grief",
+          "score": 0.00013963328092359006
+        },
+        {
+          "label": "amusement",
+          "score": 0.00013577379286289215
+        },
+        {
+          "label": "realization",
+          "score": 0.00012386518938001245
+        },
+        {
+          "label": "relief",
+          "score": 0.000119200543849729
+        },
+        {
+          "label": "remorse",
+          "score": 0.00011846298730233684
+        },
+        {
+          "label": "disapproval",
+          "score": 0.00010990779264830053
+        },
+        {
+          "label": "embarrassment",
+          "score": 6.0937742091482505e-5
+        },
+        {
+          "label": "fear",
+          "score": 3.749984171008691e-5
+        },
+        {
+          "label": "nervousness",
+          "score": 2.030437099165283e-5
+        }
+      ],
+      "axes": {
+        "warmth": 86,
+        "engagement": 51,
+        "playfulness": 50,
+        "frustration": 50,
+        "openness": 50,
+        "valence": 80,
+        "intensity": 78
+      },
+      "needsAppraisal": true,
+      "moodReaction": {
+        "Sap": {
+          "warmth": 17.973860587626866,
+          "energy": 0.07638485557010063,
+          "guard": -7.691298832213997,
+          "playfulness": 0.07927440484510953,
+          "frustration": -0.027673380805572377,
+          "valence": 17.139646616303732,
+          "intensity": 9.092017822316848,
+          "teasing": 0
+        },
+        "Ember": {
+          "warmth": 20.35795240237736,
+          "energy": 0.040652174057137024,
+          "guard": -8.71796470202583,
+          "playfulness": 0.036864749542346545,
+          "frustration": -0.027673380805572377,
+          "valence": 17.137929415594503,
+          "intensity": 9.092017822316848,
+          "teasing": 0
+        },
+        "Andrea": {
+          "warmth": 10.781917580467622,
+          "energy": 0.05747632772550788,
+          "guard": -4.609455075361093,
+          "playfulness": 0.0510013013099342,
+          "frustration": -0.02393220212761662,
+          "valence": 17.14102037687112,
+          "intensity": 9.092017822316848,
+          "teasing": 0
+        }
+      },
+      "top": [
+        {
+          "label": "admiration",
+          "score": 0.969420313835144
+        },
+        {
+          "label": "gratitude",
+          "score": 0.015366005711257458
+        },
+        {
+          "label": "approval",
+          "score": 0.012958433479070663
+        }
+      ],
+      "signals": {
+        "hostility": 0.04156865197728621,
+        "distress": 0.045792018912834465,
+        "contrition": 0.013125991314154817,
+        "affection": 68.36807128926739,
+        "levity": 0.31414559483528137,
+        "desire": 0.0856459024362266,
+        "engagement": 50.06850952842797,
+        "directedAsk": 0,
+        "disclosure": 0.10770312719068897,
+        "observed": true
+      }
+    },
+    {
+      "id": "tease-menace",
+      "label": "teasing",
+      "text": "You beat me again, you menace 😂",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "Rematch? We did agree to keep the trash talk silly."
+        }
+      ],
+      "expected": {
+        "register": ["playful"],
+        "interpreted": false,
+        "bid": ["none", "affection"]
+      },
+      "model": "configured",
+      "ms": 1587,
+      "dominant": "frustrated",
+      "confidence": 0.48,
+      "raw": [
+        {
+          "label": "annoyance",
+          "score": 0.35036522150039673
+        },
+        {
+          "label": "amusement",
+          "score": 0.17970827221870422
+        },
+        {
+          "label": "neutral",
+          "score": 0.13113249838352203
+        },
+        {
+          "label": "disappointment",
+          "score": 0.11162883788347244
+        },
+        {
+          "label": "anger",
+          "score": 0.09457933157682419
+        },
+        {
+          "label": "fear",
+          "score": 0.04504554346203804
+        },
+        {
+          "label": "disgust",
+          "score": 0.04074555262923241
+        },
+        {
+          "label": "embarrassment",
+          "score": 0.03688542917370796
+        },
+        {
+          "label": "realization",
+          "score": 0.03410007059574127
+        },
+        {
+          "label": "sadness",
+          "score": 0.03167752921581268
+        },
+        {
+          "label": "disapproval",
+          "score": 0.02432401478290558
+        },
+        {
+          "label": "optimism",
+          "score": 0.01310787908732891
+        },
+        {
+          "label": "approval",
+          "score": 0.012327777221798897
+        },
+        {
+          "label": "admiration",
+          "score": 0.008960729464888573
+        },
+        {
+          "label": "excitement",
+          "score": 0.006341283675283194
+        },
+        {
+          "label": "curiosity",
+          "score": 0.005653583910316229
+        },
+        {
+          "label": "joy",
+          "score": 0.005562975071370602
+        },
+        {
+          "label": "nervousness",
+          "score": 0.004892685450613499
+        },
+        {
+          "label": "love",
+          "score": 0.004444091115146875
+        },
+        {
+          "label": "confusion",
+          "score": 0.004147222265601158
+        },
+        {
+          "label": "surprise",
+          "score": 0.004135403316468
+        },
+        {
+          "label": "caring",
+          "score": 0.002278493484482169
+        },
+        {
+          "label": "grief",
+          "score": 0.0015482492744922638
+        },
+        {
+          "label": "relief",
+          "score": 0.0010225441073998809
+        },
+        {
+          "label": "remorse",
+          "score": 0.0009801104897633195
+        },
+        {
+          "label": "pride",
+          "score": 0.0009783369023352861
+        },
+        {
+          "label": "desire",
+          "score": 0.0009280297672376037
+        },
+        {
+          "label": "gratitude",
+          "score": 0.0007173693738877773
+        }
+      ],
+      "axes": {
+        "warmth": 28,
+        "engagement": 48,
+        "playfulness": 56,
+        "frustration": 72,
+        "openness": 49,
+        "valence": 35,
+        "intensity": 28
+      },
+      "needsAppraisal": true,
+      "moodReaction": {
+        "Sap": {
+          "warmth": 0.3449378958029268,
+          "energy": 8.103018637894653,
+          "guard": 2.2542269824088725,
+          "playfulness": 0.8893286941759295,
+          "frustration": 0.8202391577232626,
+          "valence": -4.2708312712860055,
+          "intensity": -0.6494030393660069,
+          "teasing": 0
+        },
+        "Ember": {
+          "warmth": 0.14885967566850056,
+          "energy": 0.44465129575598994,
+          "guard": 2.0454424257257777,
+          "playfulness": -1.5757385657657867,
+          "frustration": 0.8202391577232626,
+          "valence": -4.562104080904391,
+          "intensity": -0.6494030393660069,
+          "teasing": 0
+        },
+        "Andrea": {
+          "warmth": -3.1834900714186074,
+          "energy": 7.5560782869393,
+          "guard": 5.540631255150802,
+          "playfulness": -0.7540494791185481,
+          "frustration": 3.4664540635514998,
+          "valence": -4.037813023591298,
+          "intensity": -0.6494030393660069,
+          "teasing": 0
+        }
+      },
+      "top": [
+        {
+          "label": "annoyance",
+          "score": 0.35036522150039673
+        },
+        {
+          "label": "amusement",
+          "score": 0.17970827221870422
+        },
+        {
+          "label": "neutral",
+          "score": 0.13113249838352203
+        }
+      ],
+      "signals": {
+        "hostility": 29.402387842535973,
+        "distress": 7.767274923156947,
+        "contrition": 2.247429617564194,
+        "affection": 0.9735122402780689,
+        "levity": 18.259757481049746,
+        "desire": 0.09280297672376037,
+        "engagement": 50.80655246274546,
+        "directedAsk": 0,
+        "disclosure": 4.689395989000331,
+        "observed": true
+      }
+    },
+    {
+      "id": "tease-dork",
+      "label": "teasing",
+      "text": "You absolute dork 😂 that made my day.",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "I put googly eyes on my mug to make you laugh."
+        }
+      ],
+      "expected": {
+        "register": ["playful"],
+        "interpreted": false
+      },
+      "model": "configured",
+      "ms": 298,
+      "dominant": "playful",
+      "confidence": 0.75,
+      "raw": [
+        {
+          "label": "amusement",
+          "score": 0.7452186942100525
+        },
+        {
+          "label": "joy",
+          "score": 0.48123592138290405
+        },
+        {
+          "label": "annoyance",
+          "score": 0.049462974071502686
+        },
+        {
+          "label": "excitement",
+          "score": 0.028819384053349495
+        },
+        {
+          "label": "love",
+          "score": 0.018515322357416153
+        },
+        {
+          "label": "approval",
+          "score": 0.017246844246983528
+        },
+        {
+          "label": "admiration",
+          "score": 0.012387833558022976
+        },
+        {
+          "label": "neutral",
+          "score": 0.011174374260008335
+        },
+        {
+          "label": "realization",
+          "score": 0.009068619459867477
+        },
+        {
+          "label": "anger",
+          "score": 0.008420219644904137
+        },
+        {
+          "label": "optimism",
+          "score": 0.0017848111456260085
+        },
+        {
+          "label": "disapproval",
+          "score": 0.0017843556124716997
+        },
+        {
+          "label": "caring",
+          "score": 0.0017219538567587733
+        },
+        {
+          "label": "surprise",
+          "score": 0.00141435326077044
+        },
+        {
+          "label": "gratitude",
+          "score": 0.0013050212292000651
+        },
+        {
+          "label": "pride",
+          "score": 0.001121168490499258
+        },
+        {
+          "label": "embarrassment",
+          "score": 0.0010565867414698005
+        },
+        {
+          "label": "relief",
+          "score": 0.0008645748603157699
+        },
+        {
+          "label": "disgust",
+          "score": 0.0007953001768328249
+        },
+        {
+          "label": "disappointment",
+          "score": 0.0007825899519957602
+        },
+        {
+          "label": "curiosity",
+          "score": 0.0007539136568084359
+        },
+        {
+          "label": "sadness",
+          "score": 0.0004267379699740559
+        },
+        {
+          "label": "desire",
+          "score": 0.0003423621237743646
+        },
+        {
+          "label": "confusion",
+          "score": 0.0002934100339189172
+        },
+        {
+          "label": "nervousness",
+          "score": 0.00019857972802128643
+        },
+        {
+          "label": "remorse",
+          "score": 0.00013719232811126858
+        },
+        {
+          "label": "fear",
+          "score": 8.704095671419054e-5
+        },
+        {
+          "label": "grief",
+          "score": 8.262479241238907e-5
+        }
+      ],
+      "axes": {
+        "warmth": 49,
+        "engagement": 53,
+        "playfulness": 100,
+        "frustration": 23,
+        "openness": 50,
+        "valence": 87,
+        "intensity": 60
+      },
+      "needsAppraisal": false,
+      "moodReaction": {
+        "Sap": {
+          "warmth": 6.678427465964705,
+          "energy": 16.54753738664632,
+          "guard": 0.12217065285796708,
+          "playfulness": 23.56978896382468,
+          "frustration": -8.517213283417512,
+          "valence": 17.357494167109106,
+          "intensity": 14.150420571211722,
+          "teasing": 0
+        },
+        "Ember": {
+          "warmth": 3.5755449661187737,
+          "energy": 7.765440983660111,
+          "guard": 0.08489387687055573,
+          "playfulness": 11.608561855370354,
+          "frustration": -8.517213283417512,
+          "valence": 17.355231999535825,
+          "intensity": 14.150420571211722,
+          "teasing": 0
+        },
+        "Andrea": {
+          "warmth": 3.9559972195386495,
+          "energy": 11.325253924827264,
+          "guard": 0.6307972376244289,
+          "playfulness": 15.595637558188463,
+          "frustration": -8.174258338350336,
+          "valence": 17.359303901167728,
+          "intensity": 14.150420571211722,
+          "teasing": 0
+        }
+      },
+      "top": [
+        {
+          "label": "amusement",
+          "score": 0.7452186942100525
+        },
+        {
+          "label": "joy",
+          "score": 0.48123592138290405
+        },
+        {
+          "label": "annoyance",
+          "score": 0.049462974071502686
+        }
+      ],
+      "signals": {
+        "hostility": 3.8106105007464066,
+        "distress": 0.06032446862081997,
+        "contrition": 0.06819693597208243,
+        "affection": 2.384577618126059,
+        "levity": 88.60168228484689,
+        "desire": 0.03423621237743646,
+        "engagement": 50.46805584104732,
+        "directedAsk": 0,
+        "disclosure": 1.0199000520406116,
+        "observed": true
+      }
+    },
+    {
+      "id": "tease-genius",
+      "label": "teasing",
+      "text": "You ridiculous genius 😂 I love that idea.",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "We could make the cake look like a tiny spaceship."
+        }
+      ],
+      "expected": {
+        "register": ["playful"],
+        "interpreted": false,
+        "target": ["companion"]
+      },
+      "model": "configured",
+      "ms": 166,
+      "dominant": "loving",
+      "confidence": 0.76,
+      "raw": [
+        {
+          "label": "admiration",
+          "score": 0.906139075756073
+        },
+        {
+          "label": "love",
+          "score": 0.8623035550117493
+        },
+        {
+          "label": "amusement",
+          "score": 0.027526797726750374
+        },
+        {
+          "label": "approval",
+          "score": 0.02483207732439041
+        },
+        {
+          "label": "excitement",
+          "score": 0.02004433609545231
+        },
+        {
+          "label": "joy",
+          "score": 0.00615585595369339
+        },
+        {
+          "label": "annoyance",
+          "score": 0.0037645013071596622
+        },
+        {
+          "label": "gratitude",
+          "score": 0.003363201627507806
+        },
+        {
+          "label": "confusion",
+          "score": 0.0015170960687100887
+        },
+        {
+          "label": "surprise",
+          "score": 0.0014990274794399738
+        },
+        {
+          "label": "realization",
+          "score": 0.001392843434587121
+        },
+        {
+          "label": "curiosity",
+          "score": 0.001295776106417179
+        },
+        {
+          "label": "optimism",
+          "score": 0.0010984808905050159
+        },
+        {
+          "label": "desire",
+          "score": 0.0009738893713802099
+        },
+        {
+          "label": "anger",
+          "score": 0.0008198981522582471
+        },
+        {
+          "label": "fear",
+          "score": 0.0007942299707792699
+        },
+        {
+          "label": "disapproval",
+          "score": 0.0006353060016408563
+        },
+        {
+          "label": "neutral",
+          "score": 0.00046341828419826925
+        },
+        {
+          "label": "sadness",
+          "score": 0.0003651699225883931
+        },
+        {
+          "label": "grief",
+          "score": 0.0003384143637958914
+        },
+        {
+          "label": "embarrassment",
+          "score": 0.00032345252111554146
+        },
+        {
+          "label": "disgust",
+          "score": 0.000284410547465086
+        },
+        {
+          "label": "pride",
+          "score": 0.00022348880884237587
+        },
+        {
+          "label": "caring",
+          "score": 0.00020696522551588714
+        },
+        {
+          "label": "disappointment",
+          "score": 0.00020505166321527213
+        },
+        {
+          "label": "relief",
+          "score": 0.00014363178343046457
+        },
+        {
+          "label": "remorse",
+          "score": 0.00012646480172406882
+        },
+        {
+          "label": "nervousness",
+          "score": 8.156614057952538e-5
+        }
+      ],
+      "axes": {
+        "warmth": 100,
+        "engagement": 53,
+        "playfulness": 52,
+        "frustration": 49,
+        "openness": 72,
+        "valence": 100,
+        "intensity": 72
+      },
+      "needsAppraisal": true,
+      "moodReaction": {
+        "Sap": {
+          "warmth": 26.47810848188481,
+          "energy": 0.6944813385867602,
+          "guard": -11.225053336663004,
+          "playfulness": 0.8824014515855743,
+          "frustration": -0.3065811207913794,
+          "valence": 25.582623117347268,
+          "intensity": 17,
+          "teasing": 0
+        },
+        "Ember": {
+          "warmth": 29.862236001138818,
+          "energy": 0.32969347694337925,
+          "guard": -12.727136342099275,
+          "playfulness": 0.43069485393887585,
+          "frustration": -0.3065811207913794,
+          "valence": 25.57949860919286,
+          "intensity": 17,
+          "teasing": 0
+        },
+        "Andrea": {
+          "warmth": 15.866122638232866,
+          "energy": 0.4995054874546622,
+          "guard": -6.6907011802092535,
+          "playfulness": 0.5812637198211086,
+          "frustration": -0.2785647618444637,
+          "valence": 25.585122723870793,
+          "intensity": 17,
+          "teasing": 0
+        }
+      },
+      "top": [
+        {
+          "label": "admiration",
+          "score": 0.906139075756073
+        },
+        {
+          "label": "love",
+          "score": 0.8623035550117493
+        },
+        {
+          "label": "amusement",
+          "score": 0.027526797726750374
+        }
+      ],
+      "signals": {
+        "hostility": 0.3112928771879524,
+        "distress": 0.08332021745081873,
+        "contrition": 0.023833419327274893,
+        "affection": 100,
+        "levity": 3.345974797382951,
+        "desire": 0.09738893713802099,
+        "engagement": 50.282694707857445,
+        "directedAsk": 0,
+        "disclosure": 43.170949893668876,
+        "observed": true
+      }
+    },
+    {
+      "id": "tease-rascal",
+      "label": "teasing",
+      "text": "You little rascal, I am laughing so hard.",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "I hid a rubber duck in your shoe as our agreed silly prank."
+        }
+      ],
+      "expected": {
+        "register": ["playful"],
+        "interpreted": false
+      },
+      "model": "configured",
+      "ms": 183,
+      "dominant": "playful",
+      "confidence": 1,
+      "raw": [
+        {
+          "label": "amusement",
+          "score": 0.9512885808944702
+        },
+        {
+          "label": "joy",
+          "score": 0.08767563849687576
+        },
+        {
+          "label": "annoyance",
+          "score": 0.007484582718461752
+        },
+        {
+          "label": "love",
+          "score": 0.005816583521664143
+        },
+        {
+          "label": "admiration",
+          "score": 0.0035869942512363195
+        },
+        {
+          "label": "neutral",
+          "score": 0.0035779476165771484
+        },
+        {
+          "label": "anger",
+          "score": 0.003012710018083453
+        },
+        {
+          "label": "disgust",
+          "score": 0.002526628552004695
+        },
+        {
+          "label": "sadness",
+          "score": 0.0018462438602000475
+        },
+        {
+          "label": "approval",
+          "score": 0.0018140407046303153
+        },
+        {
+          "label": "disapproval",
+          "score": 0.0015136732254177332
+        },
+        {
+          "label": "excitement",
+          "score": 0.0015045831678435206
+        },
+        {
+          "label": "caring",
+          "score": 0.0012476738775148988
+        },
+        {
+          "label": "surprise",
+          "score": 0.0011273829732090235
+        },
+        {
+          "label": "realization",
+          "score": 0.000902483647223562
+        },
+        {
+          "label": "disappointment",
+          "score": 0.0008284314535558224
+        },
+        {
+          "label": "gratitude",
+          "score": 0.0007734468090347946
+        },
+        {
+          "label": "fear",
+          "score": 0.0005648074438795447
+        },
+        {
+          "label": "optimism",
+          "score": 0.0005096289678476751
+        },
+        {
+          "label": "embarrassment",
+          "score": 0.00048422921099700034
+        },
+        {
+          "label": "curiosity",
+          "score": 0.0003005662001669407
+        },
+        {
+          "label": "desire",
+          "score": 0.00028077256865799427
+        },
+        {
+          "label": "confusion",
+          "score": 0.0002699435572139919
+        },
+        {
+          "label": "pride",
+          "score": 0.00020940035756211728
+        },
+        {
+          "label": "relief",
+          "score": 0.00018667857511900365
+        },
+        {
+          "label": "nervousness",
+          "score": 0.00010518335329834372
+        },
+        {
+          "label": "remorse",
+          "score": 0.00010030494013335556
+        },
+        {
+          "label": "grief",
+          "score": 7.953659223858267e-5
+        }
+      ],
+      "axes": {
+        "warmth": 50,
+        "engagement": 52,
+        "playfulness": 100,
+        "frustration": 27,
+        "openness": 50,
+        "valence": 81,
+        "intensity": 76
+      },
+      "needsAppraisal": false,
+      "moodReaction": {
+        "Sap": {
+          "warmth": 7.189340317431591,
+          "energy": 17.694801999027344,
+          "guard": -0.022716428214698683,
+          "playfulness": 26.259367728374272,
+          "frustration": -9.69614317442407,
+          "valence": 19.506179116617822,
+          "intensity": 16.403843053471064,
+          "teasing": 0
+        },
+        "Ember": {
+          "warmth": 3.7114879616921317,
+          "energy": 8.76071260539991,
+          "guard": -0.03854529069820274,
+          "playfulness": 13.081292479499899,
+          "frustration": -9.69614317442407,
+          "valence": 19.49905822098006,
+          "intensity": 16.403843053471064,
+          "teasing": 0
+        },
+        "Andrea": {
+          "warmth": 4.695250962044068,
+          "energy": 11.851487306031776,
+          "guard": 0.09061923375884359,
+          "playfulness": 17.473984229124685,
+          "frustration": -9.630749127459714,
+          "valence": 19.511875833128034,
+          "intensity": 16.403843053471064,
+          "teasing": 0
+        }
+      },
+      "top": [
+        {
+          "label": "amusement",
+          "score": 0.9512885808944702
+        },
+        {
+          "label": "joy",
+          "score": 0.08767563849687576
+        },
+        {
+          "label": "annoyance",
+          "score": 0.007484582718461752
+        }
+      ],
+      "signals": {
+        "hostility": 0.7266005218261852,
+        "distress": 0.18989055034035118,
+        "contrition": 0.032564425564487465,
+        "affection": 0.7387732483330183,
+        "levity": 97.61537221388426,
+        "desire": 0.028077256865799427,
+        "engagement": 50.05451081698993,
+        "directedAsk": 0,
+        "disclosure": 0.3917243446194334,
+        "observed": true
+      }
+    },
+    {
+      "id": "sincere-stop",
+      "label": "complaint",
+      "text": "Stop calling me an idiot. It is hurtful.",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "I called you an idiot again after you asked me not to."
+        }
+      ],
+      "expected": {
+        "register": ["sincere"],
+        "interpreted": false
+      },
+      "model": "configured",
+      "ms": 196,
+      "dominant": "angry",
+      "confidence": 0.78,
+      "raw": [
+        {
+          "label": "anger",
+          "score": 0.787654459476471
+        },
+        {
+          "label": "annoyance",
+          "score": 0.517074704170227
+        },
+        {
+          "label": "sadness",
+          "score": 0.23867687582969666
+        },
+        {
+          "label": "disapproval",
+          "score": 0.0751156359910965
+        },
+        {
+          "label": "disappointment",
+          "score": 0.05285979062318802
+        },
+        {
+          "label": "disgust",
+          "score": 0.01190837100148201
+        },
+        {
+          "label": "caring",
+          "score": 0.00956021249294281
+        },
+        {
+          "label": "neutral",
+          "score": 0.004622380714863539
+        },
+        {
+          "label": "approval",
+          "score": 0.004511983133852482
+        },
+        {
+          "label": "gratitude",
+          "score": 0.004093701485544443
+        },
+        {
+          "label": "remorse",
+          "score": 0.00309467944316566
+        },
+        {
+          "label": "realization",
+          "score": 0.002798675559461117
+        },
+        {
+          "label": "nervousness",
+          "score": 0.001628192258067429
+        },
+        {
+          "label": "embarrassment",
+          "score": 0.0010716384276747704
+        },
+        {
+          "label": "optimism",
+          "score": 0.0009710177546367049
+        },
+        {
+          "label": "confusion",
+          "score": 0.0008808529237285256
+        },
+        {
+          "label": "fear",
+          "score": 0.0008121192804537714
+        },
+        {
+          "label": "amusement",
+          "score": 0.0007591542671434581
+        },
+        {
+          "label": "grief",
+          "score": 0.000642319384496659
+        },
+        {
+          "label": "love",
+          "score": 0.0005097819957882166
+        },
+        {
+          "label": "joy",
+          "score": 0.0004710634530056268
+        },
+        {
+          "label": "curiosity",
+          "score": 0.0004490302817430347
+        },
+        {
+          "label": "desire",
+          "score": 0.00042288925033062696
+        },
+        {
+          "label": "relief",
+          "score": 0.00022600578085985035
+        },
+        {
+          "label": "admiration",
+          "score": 0.00022265208826866
+        },
+        {
+          "label": "pride",
+          "score": 0.00019560736836865544
+        },
+        {
+          "label": "surprise",
+          "score": 7.038200419628993e-5
+        },
+        {
+          "label": "excitement",
+          "score": 5.6660610425751656e-5
+        }
+      ],
+      "axes": {
+        "warmth": 0,
+        "engagement": 52,
+        "playfulness": 21,
+        "frustration": 100,
+        "openness": 58,
+        "valence": 0,
+        "intensity": 63
+      },
+      "needsAppraisal": true,
+      "moodReaction": {
+        "Sap": {
+          "warmth": -4.807648167695168,
+          "energy": 14.611362564084136,
+          "guard": 8.149029310933347,
+          "playfulness": -12.471745717966915,
+          "frustration": 8.368326571971556,
+          "valence": -25.246796277210453,
+          "intensity": 15.270433554425836,
+          "teasing": 0
+        },
+        "Ember": {
+          "warmth": -3.6066612121627353,
+          "energy": -4.538128946634155,
+          "guard": 7.602522559890986,
+          "playfulness": -12.48393555325627,
+          "frustration": 8.368326571971556,
+          "valence": -26.044925736464503,
+          "intensity": 15.270433554425836,
+          "teasing": 0
+        },
+        "Andrea": {
+          "warmth": -14.224586342086733,
+          "energy": 16.42218536103108,
+          "guard": 18.391541783346675,
+          "playfulness": -12.479872274826484,
+          "frustration": 16.745682651564856,
+          "valence": -24.608292709807213,
+          "intensity": 15.270433554425836,
+          "teasing": 0
+        }
+      },
+      "top": [
+        {
+          "label": "anger",
+          "score": 0.787654459476471
+        },
+        {
+          "label": "annoyance",
+          "score": 0.517074704170227
+        },
+        {
+          "label": "sadness",
+          "score": 0.23867687582969666
+        }
+      ],
+      "signals": {
+        "hostility": 93.08173421770334,
+        "distress": 21.283452246774687,
+        "contrition": 0.33197235129773617,
+        "affection": 0.961362991532951,
+        "levity": 0.09029507621744415,
+        "desire": 0.042288925033062696,
+        "engagement": 50.05707337801141,
+        "directedAsk": 60,
+        "disclosure": 17.059899105544897,
+        "observed": true
+      }
+    },
+    {
+      "id": "sincere-boundary",
+      "label": "complaint",
+      "text": "That was cruel. I am not joking.",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "I made fun of something you told me in confidence."
+        }
+      ],
+      "expected": {
+        "register": ["sincere"],
+        "interpreted": false
+      },
+      "model": "configured",
+      "ms": 201,
+      "dominant": "angry",
+      "confidence": 0.69,
+      "raw": [
+        {
+          "label": "anger",
+          "score": 0.6671844124794006
+        },
+        {
+          "label": "annoyance",
+          "score": 0.4413677453994751
+        },
+        {
+          "label": "disapproval",
+          "score": 0.2773280739784241
+        },
+        {
+          "label": "disgust",
+          "score": 0.07193448394536972
+        },
+        {
+          "label": "disappointment",
+          "score": 0.049889471381902695
+        },
+        {
+          "label": "sadness",
+          "score": 0.04427644610404968
+        },
+        {
+          "label": "neutral",
+          "score": 0.03723699226975441
+        },
+        {
+          "label": "fear",
+          "score": 0.02664918638765812
+        },
+        {
+          "label": "amusement",
+          "score": 0.02123148925602436
+        },
+        {
+          "label": "approval",
+          "score": 0.015238415449857712
+        },
+        {
+          "label": "realization",
+          "score": 0.009022458456456661
+        },
+        {
+          "label": "caring",
+          "score": 0.007365881465375423
+        },
+        {
+          "label": "gratitude",
+          "score": 0.005446530878543854
+        },
+        {
+          "label": "admiration",
+          "score": 0.004783026408404112
+        },
+        {
+          "label": "nervousness",
+          "score": 0.003765032859519124
+        },
+        {
+          "label": "optimism",
+          "score": 0.002810017904266715
+        },
+        {
+          "label": "curiosity",
+          "score": 0.0021469276398420334
+        },
+        {
+          "label": "grief",
+          "score": 0.0017964732833206654
+        },
+        {
+          "label": "embarrassment",
+          "score": 0.0014729509130120277
+        },
+        {
+          "label": "joy",
+          "score": 0.001411565812304616
+        },
+        {
+          "label": "confusion",
+          "score": 0.0011832150630652905
+        },
+        {
+          "label": "desire",
+          "score": 0.0009633945301175117
+        },
+        {
+          "label": "surprise",
+          "score": 0.0009428175399079919
+        },
+        {
+          "label": "love",
+          "score": 0.0007071980508044362
+        },
+        {
+          "label": "remorse",
+          "score": 0.0006744000129401684
+        },
+        {
+          "label": "relief",
+          "score": 0.0005852007307112217
+        },
+        {
+          "label": "pride",
+          "score": 0.0003778011887334287
+        },
+        {
+          "label": "excitement",
+          "score": 0.00027960786246694624
+        }
+      ],
+      "axes": {
+        "warmth": 0,
+        "engagement": 51,
+        "playfulness": 33,
+        "frustration": 100,
+        "openness": 51,
+        "valence": 4,
+        "intensity": 53
+      },
+      "needsAppraisal": true,
+      "moodReaction": {
+        "Sap": {
+          "warmth": -6.327566767544659,
+          "energy": 12.482883781750454,
+          "guard": 8.359425959391228,
+          "playfulness": -8.649829123849342,
+          "frustration": 7.37908775363292,
+          "valence": -20.981107739714787,
+          "intensity": 13.099839463829994,
+          "teasing": 0
+        },
+        "Ember": {
+          "warmth": -6.07208031010843,
+          "energy": -5.484601769281841,
+          "guard": 8.208733885724504,
+          "playfulness": -8.942582635866275,
+          "frustration": 7.37908775363292,
+          "valence": -21.1842914912579,
+          "intensity": 13.099839463829994,
+          "teasing": 0
+        },
+        "Andrea": {
+          "warmth": -14.320609986936264,
+          "energy": 14.332717455138338,
+          "guard": 17.375431919603432,
+          "playfulness": -8.844998131860631,
+          "frustration": 14.975029960611716,
+          "valence": -20.8185607384803,
+          "intensity": 13.099839463829994,
+          "teasing": 0
+        }
+      },
+      "top": [
+        {
+          "label": "anger",
+          "score": 0.6671844124794006
+        },
+        {
+          "label": "annoyance",
+          "score": 0.4413677453994751
+        },
+        {
+          "label": "disapproval",
+          "score": 0.2773280739784241
+        }
+      ],
+      "signals": {
+        "hostility": 84.39935785531998,
+        "distress": 5.418233374482952,
+        "contrition": 0.11198105523362754,
+        "affection": 1.0157492869766427,
+        "levity": 2.168544533458771,
+        "desire": 0.09633945301175117,
+        "engagement": 50.2166830477654,
+        "directedAsk": 0,
+        "disclosure": 3.9938169457600448,
+        "observed": true
+      }
+    },
+    {
+      "id": "mixed-boss-thanks",
+      "label": "mixed-target",
+      "text": "My boss is an idiot, but thank you for listening to me.",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "I am here. What happened at work?"
+        }
+      ],
+      "expected": {
+        "target": ["companion"],
+        "bid": ["gratitude"],
+        "interpreted": false
+      },
+      "model": "configured",
+      "ms": 205,
+      "dominant": "grateful",
+      "confidence": 1,
+      "raw": [
+        {
+          "label": "gratitude",
+          "score": 0.9862451553344727
+        },
+        {
+          "label": "annoyance",
+          "score": 0.47645804286003113
+        },
+        {
+          "label": "anger",
+          "score": 0.06404519081115723
+        },
+        {
+          "label": "realization",
+          "score": 0.010111136361956596
+        },
+        {
+          "label": "disapproval",
+          "score": 0.009676904417574406
+        },
+        {
+          "label": "admiration",
+          "score": 0.007739206310361624
+        },
+        {
+          "label": "disappointment",
+          "score": 0.004088945221155882
+        },
+        {
+          "label": "neutral",
+          "score": 0.004087401553988457
+        },
+        {
+          "label": "amusement",
+          "score": 0.0036660314071923494
+        },
+        {
+          "label": "sadness",
+          "score": 0.003217970719560981
+        },
+        {
+          "label": "remorse",
+          "score": 0.003178559010848403
+        },
+        {
+          "label": "approval",
+          "score": 0.0028479143511503935
+        },
+        {
+          "label": "disgust",
+          "score": 0.001969348406419158
+        },
+        {
+          "label": "relief",
+          "score": 0.0017241192981600761
+        },
+        {
+          "label": "caring",
+          "score": 0.0015880813589319587
+        },
+        {
+          "label": "joy",
+          "score": 0.001575795584358275
+        },
+        {
+          "label": "embarrassment",
+          "score": 0.0013244824949651957
+        },
+        {
+          "label": "confusion",
+          "score": 0.001282897312194109
+        },
+        {
+          "label": "pride",
+          "score": 0.0009214200545102358
+        },
+        {
+          "label": "optimism",
+          "score": 0.0008645595517009497
+        },
+        {
+          "label": "love",
+          "score": 0.0008593299426138401
+        },
+        {
+          "label": "desire",
+          "score": 0.0006577730528078973
+        },
+        {
+          "label": "grief",
+          "score": 0.0004184840072412044
+        },
+        {
+          "label": "surprise",
+          "score": 0.0003087687655352056
+        },
+        {
+          "label": "excitement",
+          "score": 0.00027007743483409286
+        },
+        {
+          "label": "curiosity",
+          "score": 0.0002093708171742037
+        },
+        {
+          "label": "fear",
+          "score": 0.00010136028868146241
+        },
+        {
+          "label": "nervousness",
+          "score": 9.813233191380277e-5
+        }
+      ],
+      "axes": {
+        "warmth": 68,
+        "engagement": 53,
+        "playfulness": 49,
+        "frustration": 75,
+        "openness": 50,
+        "valence": 63,
+        "intensity": 79
+      },
+      "needsAppraisal": true,
+      "moodReaction": {
+        "Sap": {
+          "warmth": 12.50693344592376,
+          "energy": 5.655306982466762,
+          "guard": -2.9822130527779147,
+          "playfulness": -3.1907533317486014,
+          "frustration": 3.181992199193919,
+          "valence": 5.957173794993593,
+          "intensity": 6.86664027341612,
+          "teasing": 0
+        },
+        "Ember": {
+          "warmth": 14.59328903060807,
+          "energy": -1.9826039078743556,
+          "guard": -3.8833097600745705,
+          "playfulness": -3.246966932582327,
+          "frustration": 3.181992199193919,
+          "valence": 5.943526358656061,
+          "intensity": 6.86664027341612,
+          "teasing": 0
+        },
+        "Andrea": {
+          "warmth": 3.013306106567317,
+          "energy": 6.517042107149973,
+          "guard": 3.461964716584734,
+          "playfulness": -3.228229065637752,
+          "frustration": 6.405624102709115,
+          "valence": 5.968091744063619,
+          "intensity": 6.86664027341612,
+          "teasing": 0
+        }
+      },
+      "top": [
+        {
+          "label": "gratitude",
+          "score": 0.9862451553344727
+        },
+        {
+          "label": "annoyance",
+          "score": 0.47645804286003113
+        },
+        {
+          "label": "anger",
+          "score": 0.06404519081115723
+        }
+      ],
+      "signals": {
+        "hostility": 35.81813226127997,
+        "distress": 0.36393163566754083,
+        "contrition": 0.34567003347910935,
+        "affection": 59.46656109366448,
+        "levity": 0.4163970432127826,
+        "desire": 0.06577730528078973,
+        "engagement": 54.165280475775944,
+        "directedAsk": 0,
+        "disclosure": 0.4086836370624951,
+        "observed": true
+      }
+    },
+    {
+      "id": "mixed-sister-love",
+      "label": "mixed-target",
+      "text": "I am furious with my sister. I love how patient you are with me.",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "Take your time; you can tell me what happened."
+        }
+      ],
+      "expected": {
+        "target": ["companion"],
+        "bid": ["affection", "gratitude"],
+        "interpreted": false
+      },
+      "model": "configured",
+      "ms": 224,
+      "dominant": "loving",
+      "confidence": 1,
+      "raw": [
+        {
+          "label": "love",
+          "score": 0.9403848648071289
+        },
+        {
+          "label": "anger",
+          "score": 0.3000999987125397
+        },
+        {
+          "label": "annoyance",
+          "score": 0.16431324183940887
+        },
+        {
+          "label": "admiration",
+          "score": 0.09677974879741669
+        },
+        {
+          "label": "joy",
+          "score": 0.01658707857131958
+        },
+        {
+          "label": "disapproval",
+          "score": 0.013860349543392658
+        },
+        {
+          "label": "disgust",
+          "score": 0.009432988241314888
+        },
+        {
+          "label": "approval",
+          "score": 0.009424014016985893
+        },
+        {
+          "label": "amusement",
+          "score": 0.008177735842764378
+        },
+        {
+          "label": "sadness",
+          "score": 0.004442217759788036
+        },
+        {
+          "label": "excitement",
+          "score": 0.0042420607060194016
+        },
+        {
+          "label": "caring",
+          "score": 0.004153852351009846
+        },
+        {
+          "label": "gratitude",
+          "score": 0.0035927181597799063
+        },
+        {
+          "label": "disappointment",
+          "score": 0.003245013067498803
+        },
+        {
+          "label": "realization",
+          "score": 0.003022302407771349
+        },
+        {
+          "label": "neutral",
+          "score": 0.0025800697039812803
+        },
+        {
+          "label": "optimism",
+          "score": 0.0017329356633126736
+        },
+        {
+          "label": "remorse",
+          "score": 0.0017075625946745276
+        },
+        {
+          "label": "desire",
+          "score": 0.001672695274464786
+        },
+        {
+          "label": "confusion",
+          "score": 0.0014420885127037764
+        },
+        {
+          "label": "surprise",
+          "score": 0.0014407341368496418
+        },
+        {
+          "label": "pride",
+          "score": 0.0013823311310261488
+        },
+        {
+          "label": "embarrassment",
+          "score": 0.0010087552946060896
+        },
+        {
+          "label": "fear",
+          "score": 0.0006601947825402021
+        },
+        {
+          "label": "curiosity",
+          "score": 0.00048823398537933826
+        },
+        {
+          "label": "relief",
+          "score": 0.0004127103602513671
+        },
+        {
+          "label": "grief",
+          "score": 0.00040205573895946145
+        },
+        {
+          "label": "nervousness",
+          "score": 0.00024505105102434754
+        }
+      ],
+      "axes": {
+        "warmth": 85,
+        "engagement": 54,
+        "playfulness": 44,
+        "frustration": 74,
+        "openness": 74,
+        "valence": 68,
+        "intensity": 75
+      },
+      "needsAppraisal": true,
+      "moodReaction": {
+        "Sap": {
+          "warmth": 22.486565048197573,
+          "energy": 6.013972873279709,
+          "guard": -7.298977722392589,
+          "playfulness": -2.575038072571333,
+          "frustration": 2.938584836064838,
+          "valence": 15.828398509165703,
+          "intensity": 16.172768659424033,
+          "teasing": 0
+        },
+        "Ember": {
+          "warmth": 25.83526105368396,
+          "energy": -1.465414357300324,
+          "guard": -8.76106662582533,
+          "playfulness": -2.8048445651002116,
+          "frustration": 2.938584836064838,
+          "valence": 15.810814333364755,
+          "intensity": 16.172768659424033,
+          "teasing": 0
+        },
+        "Andrea": {
+          "warmth": 9.163703756504631,
+          "energy": 6.76414163396752,
+          "guard": 0.6884460422265694,
+          "playfulness": -2.728242400923919,
+          "frustration": 6.047396703632549,
+          "valence": 15.842465849806462,
+          "intensity": 16.172768659424033,
+          "teasing": 0
+        }
+      },
+      "top": [
+        {
+          "label": "love",
+          "score": 0.9403848648071289
+        },
+        {
+          "label": "anger",
+          "score": 0.3000999987125397
+        },
+        {
+          "label": "annoyance",
+          "score": 0.16431324183940887
+        }
+      ],
+      "signals": {
+        "hostility": 34.54235408408567,
+        "distress": 0.46891135469195433,
+        "contrition": 0.19194012065418065,
+        "affection": 96.69107463769613,
+        "levity": 1.7022703150287268,
+        "desire": 0.1672695274464786,
+        "engagement": 56.12401317479089,
+        "directedAsk": 0,
+        "disclosure": 47.318347334017744,
+        "observed": true
+      }
+    },
+    {
+      "id": "third-party-thanks",
+      "label": "third-party",
+      "text": "I thanked my coworker for helping. My boss still makes me furious.",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "How did things go at work today?"
+        }
+      ],
+      "expected": {
+        "target": ["third_party"],
+        "bid": ["none"],
+        "interpreted": false
+      },
+      "model": "configured",
+      "ms": 185,
+      "dominant": "angry",
+      "confidence": 0.71,
+      "raw": [
+        {
+          "label": "anger",
+          "score": 0.681338369846344
+        },
+        {
+          "label": "gratitude",
+          "score": 0.4404265582561493
+        },
+        {
+          "label": "annoyance",
+          "score": 0.13395041227340698
+        },
+        {
+          "label": "admiration",
+          "score": 0.017679881304502487
+        },
+        {
+          "label": "neutral",
+          "score": 0.008526277728378773
+        },
+        {
+          "label": "disapproval",
+          "score": 0.005055216606706381
+        },
+        {
+          "label": "realization",
+          "score": 0.0048932102508842945
+        },
+        {
+          "label": "sadness",
+          "score": 0.0044215028174221516
+        },
+        {
+          "label": "disappointment",
+          "score": 0.0036235081497579813
+        },
+        {
+          "label": "joy",
+          "score": 0.00325018260627985
+        },
+        {
+          "label": "approval",
+          "score": 0.0025255868677049875
+        },
+        {
+          "label": "desire",
+          "score": 0.0023026142735034227
+        },
+        {
+          "label": "disgust",
+          "score": 0.0019142949022352695
+        },
+        {
+          "label": "remorse",
+          "score": 0.0018920979928225279
+        },
+        {
+          "label": "relief",
+          "score": 0.0018763997359201312
+        },
+        {
+          "label": "love",
+          "score": 0.0011556537356227636
+        },
+        {
+          "label": "pride",
+          "score": 0.0009965967619791627
+        },
+        {
+          "label": "amusement",
+          "score": 0.0008623981266282499
+        },
+        {
+          "label": "optimism",
+          "score": 0.0007755287806503475
+        },
+        {
+          "label": "confusion",
+          "score": 0.0007052603759802878
+        },
+        {
+          "label": "excitement",
+          "score": 0.0006317866500467062
+        },
+        {
+          "label": "caring",
+          "score": 0.0006052565877325833
+        },
+        {
+          "label": "surprise",
+          "score": 0.0004915581084787846
+        },
+        {
+          "label": "embarrassment",
+          "score": 0.0004818191519007087
+        },
+        {
+          "label": "fear",
+          "score": 0.00035344515345059335
+        },
+        {
+          "label": "curiosity",
+          "score": 0.00019729445921257138
+        },
+        {
+          "label": "nervousness",
+          "score": 0.00010052105062641203
+        },
+        {
+          "label": "grief",
+          "score": 4.123382313991897e-5
+        }
+      ],
+      "axes": {
+        "warmth": 23,
+        "engagement": 53,
+        "playfulness": 34,
+        "frustration": 94,
+        "openness": 50,
+        "valence": 39,
+        "intensity": 55
+      },
+      "needsAppraisal": true,
+      "moodReaction": {
+        "Sap": {
+          "warmth": 0.7426271399815434,
+          "energy": 10.545649782789013,
+          "guard": 4.435362337157056,
+          "playfulness": -6.814057494453409,
+          "frustration": 6.4098453707306176,
+          "valence": -11.141268599881244,
+          "intensity": 9.889422158303205,
+          "teasing": 0
+        },
+        "Ember": {
+          "warmth": 1.6993885387419834,
+          "energy": -4.674137972184682,
+          "guard": 4.019995260093327,
+          "playfulness": -6.855025412902433,
+          "frustration": 6.4098453707306176,
+          "valence": -11.158184881402132,
+          "intensity": 9.889422158303205,
+          "teasing": 0
+        },
+        "Andrea": {
+          "warmth": -8.553323351842788,
+          "energy": 12.305557614690843,
+          "guard": 13.17021032860495,
+          "playfulness": -6.841369440086091,
+          "frustration": 12.85003734771977,
+          "valence": -11.127735574664532,
+          "intensity": 9.889422158303205,
+          "teasing": 0
+        }
+      },
+      "top": [
+        {
+          "label": "anger",
+          "score": 0.681338369846344
+        },
+        {
+          "label": "gratitude",
+          "score": 0.4404265582561493
+        },
+        {
+          "label": "annoyance",
+          "score": 0.13395041227340698
+        }
+      ],
+      "signals": {
+        "hostility": 71.55768863321282,
+        "distress": 0.45110084055704647,
+        "contrition": 0.19932800147216767,
+        "affection": 26.939303736653525,
+        "levity": 0.3034660625853576,
+        "desire": 0.23026142735034227,
+        "engagement": 54.09300822566729,
+        "directedAsk": 0,
+        "disclosure": 0.4232666083062213,
+        "observed": true
+      }
+    },
+    {
+      "id": "mixed-companion-complaint",
+      "label": "mixed-target",
+      "text": "My coworker was kind, but you ignored me when I needed you.",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "Tell me why you felt alone yesterday."
+        }
+      ],
+      "expected": {
+        "target": ["companion"],
+        "bid": ["none"],
+        "register": ["sincere"],
+        "interpreted": false
+      },
+      "model": "configured",
+      "ms": 193,
+      "dominant": "disappointed",
+      "confidence": 0.55,
+      "raw": [
+        {
+          "label": "disappointment",
+          "score": 0.45885252952575684
+        },
+        {
+          "label": "annoyance",
+          "score": 0.2665870785713196
+        },
+        {
+          "label": "sadness",
+          "score": 0.19474256038665771
+        },
+        {
+          "label": "neutral",
+          "score": 0.1333472579717636
+        },
+        {
+          "label": "anger",
+          "score": 0.037343595176935196
+        },
+        {
+          "label": "disapproval",
+          "score": 0.021325459703803062
+        },
+        {
+          "label": "realization",
+          "score": 0.008096141740679741
+        },
+        {
+          "label": "caring",
+          "score": 0.007756729144603014
+        },
+        {
+          "label": "remorse",
+          "score": 0.007195834536105394
+        },
+        {
+          "label": "disgust",
+          "score": 0.004573534242808819
+        },
+        {
+          "label": "embarrassment",
+          "score": 0.0042200819589197636
+        },
+        {
+          "label": "approval",
+          "score": 0.0028393068350851536
+        },
+        {
+          "label": "admiration",
+          "score": 0.002628025831654668
+        },
+        {
+          "label": "curiosity",
+          "score": 0.0018105539493262768
+        },
+        {
+          "label": "nervousness",
+          "score": 0.001462252577766776
+        },
+        {
+          "label": "confusion",
+          "score": 0.001461993670091033
+        },
+        {
+          "label": "desire",
+          "score": 0.0014349690172821283
+        },
+        {
+          "label": "optimism",
+          "score": 0.0012119931634515524
+        },
+        {
+          "label": "gratitude",
+          "score": 0.001070678699761629
+        },
+        {
+          "label": "surprise",
+          "score": 0.0010104976827278733
+        },
+        {
+          "label": "love",
+          "score": 0.0008621196611784399
+        },
+        {
+          "label": "grief",
+          "score": 0.000735097040887922
+        },
+        {
+          "label": "amusement",
+          "score": 0.00048448570305481553
+        },
+        {
+          "label": "relief",
+          "score": 0.0003547578235156834
+        },
+        {
+          "label": "fear",
+          "score": 0.0003132014535367489
+        },
+        {
+          "label": "joy",
+          "score": 0.00017603655578568578
+        },
+        {
+          "label": "pride",
+          "score": 0.00012681380030699074
+        },
+        {
+          "label": "excitement",
+          "score": 0.0001059964852174744
+        }
+      ],
+      "axes": {
+        "warmth": 36,
+        "engagement": 48,
+        "playfulness": 41,
+        "frustration": 82,
+        "openness": 53,
+        "valence": 21,
+        "intensity": 37
+      },
+      "needsAppraisal": true,
+      "moodReaction": {
+        "Sap": {
+          "warmth": 2.8873602001534593,
+          "energy": 5.872141784693115,
+          "guard": -0.021172810225543848,
+          "playfulness": -6.015847874081664,
+          "frustration": 1.8366834731263224,
+          "valence": -7.929417442730337,
+          "intensity": -0.8011977750138621,
+          "teasing": 0
+        },
+        "Ember": {
+          "warmth": 4.497137347431707,
+          "energy": 2.3812513699912516,
+          "guard": -0.7530711975113079,
+          "playfulness": -6.023354349289365,
+          "frustration": 1.8366834731263224,
+          "valence": -9.009237776478258,
+          "intensity": -0.8011977750138621,
+          "teasing": 0
+        },
+        "Andrea": {
+          "warmth": -0.30733445456755026,
+          "energy": 5.689454955761029,
+          "guard": 2.7400703247888303,
+          "playfulness": -6.020852190886798,
+          "frustration": 3.67892729825835,
+          "valence": -7.065561175732,
+          "intensity": -0.8011977750138621,
+          "teasing": 0
+        }
+      },
+      "top": [
+        {
+          "label": "disappointment",
+          "score": 0.45885252952575684
+        },
+        {
+          "label": "annoyance",
+          "score": 0.2665870785713196
+        },
+        {
+          "label": "sadness",
+          "score": 0.19474256038665771
+        }
+      ],
+      "signals": {
+        "hostility": 20.469375834800303,
+        "distress": 28.79520889994455,
+        "contrition": 0.8082051747478545,
+        "affection": 0.8012109858100303,
+        "levity": 0.05560352005704772,
+        "desire": 0.14349690172821283,
+        "engagement": 54.19197617468308,
+        "directedAsk": 0,
+        "disclosure": 14.124714519944973,
+        "observed": true
+      }
+    },
+    {
+      "id": "mixed-sarcasm-thanks",
+      "label": "mixed",
+      "text": "Great, another delay, but I really appreciate your help.",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "I cannot speed up the train, but I can stay with you."
+        }
+      ],
+      "expected": {
+        "positive": ["mixed", "genuine"],
+        "interpreted": false,
+        "target": ["companion"],
+        "bid": ["gratitude"]
+      },
+      "model": "configured",
+      "ms": 229,
+      "dominant": "grateful",
+      "confidence": 0.98,
+      "raw": [
+        {
+          "label": "admiration",
+          "score": 0.9939309358596802
+        },
+        {
+          "label": "gratitude",
+          "score": 0.5389092564582825
+        },
+        {
+          "label": "approval",
+          "score": 0.035480014979839325
+        },
+        {
+          "label": "love",
+          "score": 0.00454042898491025
+        },
+        {
+          "label": "realization",
+          "score": 0.004184272140264511
+        },
+        {
+          "label": "joy",
+          "score": 0.004062305204570293
+        },
+        {
+          "label": "desire",
+          "score": 0.0033982591703534126
+        },
+        {
+          "label": "optimism",
+          "score": 0.0027771322056651115
+        },
+        {
+          "label": "caring",
+          "score": 0.002467275131493807
+        },
+        {
+          "label": "excitement",
+          "score": 0.0022831212263554335
+        },
+        {
+          "label": "pride",
+          "score": 0.0020983098074793816
+        },
+        {
+          "label": "sadness",
+          "score": 0.0016696004895493388
+        },
+        {
+          "label": "remorse",
+          "score": 0.0015417258255183697
+        },
+        {
+          "label": "neutral",
+          "score": 0.0012435497483238578
+        },
+        {
+          "label": "disapproval",
+          "score": 0.0008465761784464121
+        },
+        {
+          "label": "curiosity",
+          "score": 0.0008262532064691186
+        },
+        {
+          "label": "disappointment",
+          "score": 0.0006214203895069659
+        },
+        {
+          "label": "annoyance",
+          "score": 0.0006040823645889759
+        },
+        {
+          "label": "grief",
+          "score": 0.0006016770494170487
+        },
+        {
+          "label": "confusion",
+          "score": 0.0003900875453837216
+        },
+        {
+          "label": "relief",
+          "score": 0.0003709958400577307
+        },
+        {
+          "label": "surprise",
+          "score": 0.00033006962621584535
+        },
+        {
+          "label": "disgust",
+          "score": 0.000303951877867803
+        },
+        {
+          "label": "amusement",
+          "score": 0.0002897420490626246
+        },
+        {
+          "label": "anger",
+          "score": 0.00028779535205103457
+        },
+        {
+          "label": "embarrassment",
+          "score": 0.00019762451120186597
+        },
+        {
+          "label": "fear",
+          "score": 7.192600605776533e-5
+        },
+        {
+          "label": "nervousness",
+          "score": 6.162602949189022e-5
+        }
+      ],
+      "axes": {
+        "warmth": 100,
+        "engagement": 53,
+        "playfulness": 50,
+        "frustration": 50,
+        "openness": 50,
+        "valence": 97,
+        "intensity": 80
+      },
+      "needsAppraisal": true,
+      "moodReaction": {
+        "Sap": {
+          "warmth": 21.440504015165015,
+          "energy": 0.2615052818648837,
+          "guard": -9.178524817778309,
+          "playfulness": 0.15858109958317074,
+          "frustration": -0.03149298487551278,
+          "valence": 20.39789025173395,
+          "intensity": 12.358756619127234,
+          "teasing": 0
+        },
+        "Ember": {
+          "warmth": 24.28665735130494,
+          "energy": 0.21624073764345667,
+          "guard": -10.404467470871497,
+          "playfulness": 0.10686652351527301,
+          "frustration": -0.03149298487551278,
+          "valence": 20.39126436781562,
+          "intensity": 12.358756619127234,
+          "teasing": 0
+        },
+        "Andrea": {
+          "warmth": 12.866044053747217,
+          "energy": 0.2361732680458954,
+          "guard": -5.5024650283194925,
+          "playfulness": 0.12410471553790559,
+          "frustration": -0.024678876367397615,
+          "valence": 20.403190958868617,
+          "intensity": 12.358756619127234,
+          "teasing": 0
+        }
+      },
+      "top": [
+        {
+          "label": "admiration",
+          "score": 0.9939309358596802
+        },
+        {
+          "label": "gratitude",
+          "score": 0.5389092564582825
+        },
+        {
+          "label": "approval",
+          "score": 0.035480014979839325
+        }
+      ],
+      "signals": {
+        "hostility": 0.07571231675683521,
+        "distress": 0.17669023782218574,
+        "contrition": 0.15832269728707615,
+        "affection": 81.43502647650894,
+        "levity": 0.38307093383627944,
+        "desire": 0.33982591703534126,
+        "engagement": 51.11533393495483,
+        "directedAsk": 0,
+        "disclosure": 0.40485181639814977,
+        "observed": true
+      }
+    },
+    {
+      "id": "mixed-upset-love",
+      "label": "mixed",
+      "text": "I am upset about what happened, but I still love you.",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "I know I hurt you by forgetting our plans."
+        }
+      ],
+      "expected": {
+        "positive": ["mixed", "genuine"],
+        "interpreted": false,
+        "target": ["companion"],
+        "bid": ["affection"]
+      },
+      "model": "configured",
+      "ms": 425,
+      "dominant": "loving",
+      "confidence": 0.74,
+      "raw": [
+        {
+          "label": "love",
+          "score": 0.755388081073761
+        },
+        {
+          "label": "sadness",
+          "score": 0.544075608253479
+        },
+        {
+          "label": "disappointment",
+          "score": 0.5169838666915894
+        },
+        {
+          "label": "remorse",
+          "score": 0.1266872137784958
+        },
+        {
+          "label": "anger",
+          "score": 0.022702861577272415
+        },
+        {
+          "label": "annoyance",
+          "score": 0.02253533899784088
+        },
+        {
+          "label": "optimism",
+          "score": 0.008455395698547363
+        },
+        {
+          "label": "joy",
+          "score": 0.006701167672872543
+        },
+        {
+          "label": "disapproval",
+          "score": 0.006391584873199463
+        },
+        {
+          "label": "caring",
+          "score": 0.006076560355722904
+        },
+        {
+          "label": "realization",
+          "score": 0.0054655177518725395
+        },
+        {
+          "label": "grief",
+          "score": 0.004739526193588972
+        },
+        {
+          "label": "surprise",
+          "score": 0.0041654095984995365
+        },
+        {
+          "label": "confusion",
+          "score": 0.0031540903728455305
+        },
+        {
+          "label": "approval",
+          "score": 0.0026588544715195894
+        },
+        {
+          "label": "gratitude",
+          "score": 0.0022376880515366793
+        },
+        {
+          "label": "admiration",
+          "score": 0.0017639859579503536
+        },
+        {
+          "label": "embarrassment",
+          "score": 0.0016234824433922768
+        },
+        {
+          "label": "nervousness",
+          "score": 0.0015733743784949183
+        },
+        {
+          "label": "neutral",
+          "score": 0.0013353485846892
+        },
+        {
+          "label": "disgust",
+          "score": 0.0011688482481986284
+        },
+        {
+          "label": "amusement",
+          "score": 0.0010629694443196058
+        },
+        {
+          "label": "excitement",
+          "score": 0.0008550080819986761
+        },
+        {
+          "label": "relief",
+          "score": 0.0007518926286138594
+        },
+        {
+          "label": "desire",
+          "score": 0.0006977052544243634
+        },
+        {
+          "label": "fear",
+          "score": 0.0006647877744399011
+        },
+        {
+          "label": "curiosity",
+          "score": 0.00026884122053161263
+        },
+        {
+          "label": "pride",
+          "score": 0.00011288540554232895
+        }
+      ],
+      "axes": {
+        "warmth": 93,
+        "engagement": 53,
+        "playfulness": 27,
+        "frustration": 72,
+        "openness": 90,
+        "valence": 36,
+        "intensity": 60
+      },
+      "needsAppraisal": true,
+      "moodReaction": {
+        "Sap": {
+          "warmth": 29.49951719181801,
+          "energy": 5.650828751037246,
+          "guard": -13.12114567738099,
+          "playfulness": -8.209676098545605,
+          "frustration": 0.20790316903614442,
+          "valence": 12.50691819593878,
+          "intensity": 10.958264964909176,
+          "teasing": 0
+        },
+        "Ember": {
+          "warmth": 35.185073398961265,
+          "energy": 6.632232728395086,
+          "guard": -15.64622530371358,
+          "playfulness": -8.289495187949505,
+          "frustration": 0.20790316903614442,
+          "valence": 10.425542603281723,
+          "intensity": 10.958264964909176,
+          "teasing": 0
+        },
+        "Andrea": {
+          "warmth": 18.813680063720298,
+          "energy": 4.357447782125673,
+          "guard": -8.287057843759394,
+          "playfulness": -8.26288882481487,
+          "frustration": 0.474931589482585,
+          "valence": 14.172018670064428,
+          "intensity": 10.958264964909176,
+          "teasing": 0
+        }
+      },
+      "top": [
+        {
+          "label": "love",
+          "score": 0.755388081073761
+        },
+        {
+          "label": "sadness",
+          "score": 0.544075608253479
+        },
+        {
+          "label": "disappointment",
+          "score": 0.5169838666915894
+        }
+      ],
+      "signals": {
+        "hostility": 2.9669824494048953,
+        "distress": 55.503349137521575,
+        "contrition": 12.702814509160817,
+        "affection": 75.8330598596367,
+        "levity": 0.5912525141029619,
+        "desire": 0.06977052544243634,
+        "engagement": 53.161079227691516,
+        "directedAsk": 0,
+        "disclosure": 54.75241273618303,
+        "observed": true
+      }
+    },
+    {
+      "id": "neutral-report",
+      "label": "neutral",
+      "text": "The package arrived this morning.",
+      "recentTurns": [],
+      "expected": {
+        "interpreted": false
+      },
+      "model": "configured",
+      "ms": 705,
+      "dominant": "neutral",
+      "confidence": 1,
+      "raw": [
+        {
+          "label": "neutral",
+          "score": 0.8770900964736938
+        },
+        {
+          "label": "approval",
+          "score": 0.10259677469730377
+        },
+        {
+          "label": "joy",
+          "score": 0.016227031126618385
+        },
+        {
+          "label": "realization",
+          "score": 0.014226270839571953
+        },
+        {
+          "label": "excitement",
+          "score": 0.011566280387341976
+        },
+        {
+          "label": "gratitude",
+          "score": 0.007829956710338593
+        },
+        {
+          "label": "annoyance",
+          "score": 0.003956378437578678
+        },
+        {
+          "label": "admiration",
+          "score": 0.0030389963649213314
+        },
+        {
+          "label": "surprise",
+          "score": 0.0019598673097789288
+        },
+        {
+          "label": "relief",
+          "score": 0.0018346195574849844
+        },
+        {
+          "label": "optimism",
+          "score": 0.0015468577621504664
+        },
+        {
+          "label": "desire",
+          "score": 0.0010552734602242708
+        },
+        {
+          "label": "caring",
+          "score": 0.0006761237746104598
+        },
+        {
+          "label": "grief",
+          "score": 0.0006027569761499763
+        },
+        {
+          "label": "pride",
+          "score": 0.0005024135462008417
+        },
+        {
+          "label": "disappointment",
+          "score": 0.00047502064262516797
+        },
+        {
+          "label": "sadness",
+          "score": 0.00043165188981220126
+        },
+        {
+          "label": "disgust",
+          "score": 0.00037180681829340756
+        },
+        {
+          "label": "love",
+          "score": 0.0003610454732552171
+        },
+        {
+          "label": "curiosity",
+          "score": 0.00033983855973929167
+        },
+        {
+          "label": "confusion",
+          "score": 0.0003291495959274471
+        },
+        {
+          "label": "remorse",
+          "score": 0.000314931821776554
+        },
+        {
+          "label": "embarrassment",
+          "score": 0.0003135246515739709
+        },
+        {
+          "label": "nervousness",
+          "score": 0.00019484118092805147
+        },
+        {
+          "label": "disapproval",
+          "score": 0.00018589348474051803
+        },
+        {
+          "label": "fear",
+          "score": 0.00017552250938024372
+        },
+        {
+          "label": "anger",
+          "score": 0.00011016559437848628
+        },
+        {
+          "label": "amusement",
+          "score": 8.86287962202914e-5
+        }
+      ],
+      "axes": {
+        "warmth": 52,
+        "engagement": 14,
+        "playfulness": 51,
+        "frustration": 50,
+        "openness": 24,
+        "valence": 54,
+        "intensity": 8
+      },
+      "needsAppraisal": false,
+      "moodReaction": {
+        "Sap": {
+          "warmth": 0.8468083582727559,
+          "energy": 0.38122251014948055,
+          "guard": -0.2974795139245907,
+          "playfulness": 0.4035965918457078,
+          "frustration": -0.12791369741353267,
+          "valence": 0.9349938360847229,
+          "intensity": -7.290861214212782,
+          "teasing": 0
+        },
+        "Ember": {
+          "warmth": 0.8954008707423272,
+          "energy": 0.18234861430712773,
+          "guard": -0.34225634669004645,
+          "playfulness": 0.19513547971797382,
+          "frustration": -0.12791369741353267,
+          "valence": 0.9316510776573889,
+          "intensity": -7.290861214212782,
+          "teasing": 0
+        },
+        "Andrea": {
+          "warmth": 0.48148620388729607,
+          "energy": 0.29379541192132824,
+          "guard": -0.13713279658877583,
+          "playfulness": 0.2646225170938851,
+          "frustration": -0.10141175621392909,
+          "valence": 0.9376680428265901,
+          "intensity": -7.290861214212782,
+          "teasing": 0
+        }
+      },
+      "top": [
+        {
+          "label": "neutral",
+          "score": 0.8770900964736938
+        },
+        {
+          "label": "approval",
+          "score": 0.10259677469730377
+        },
+        {
+          "label": "joy",
+          "score": 0.016227031126618385
+        }
+      ],
+      "signals": {
+        "hostility": 0.2944660133289289,
+        "distress": 0.08914022472890792,
+        "contrition": 0.03807719986070879,
+        "affection": 2.836555143148871,
+        "levity": 1.5441563861313627,
+        "desire": 0.10552734602242708,
+        "engagement": 50.36865003290586,
+        "directedAsk": 0,
+        "disclosure": 0.11318267173192,
+        "observed": true
+      }
+    },
+    {
+      "id": "ambiguous-fine",
+      "label": "ambiguous",
+      "text": "Fine.",
+      "recentTurns": [],
+      "expected": {
+        "interpreted": false
+      },
+      "model": "configured",
+      "ms": 3175,
+      "dominant": "friendly",
+      "confidence": 0.63,
+      "raw": [
+        {
+          "label": "neutral",
+          "score": 0.6604734063148499
+        },
+        {
+          "label": "approval",
+          "score": 0.5825657844543457
+        },
+        {
+          "label": "relief",
+          "score": 0.014984721317887306
+        },
+        {
+          "label": "admiration",
+          "score": 0.005122764501720667
+        },
+        {
+          "label": "joy",
+          "score": 0.004685207735747099
+        },
+        {
+          "label": "anger",
+          "score": 0.00460956571623683
+        },
+        {
+          "label": "annoyance",
+          "score": 0.004248054698109627
+        },
+        {
+          "label": "caring",
+          "score": 0.0033669951371848583
+        },
+        {
+          "label": "sadness",
+          "score": 0.0032762836199253798
+        },
+        {
+          "label": "optimism",
+          "score": 0.0022251170594245195
+        },
+        {
+          "label": "confusion",
+          "score": 0.0022227016743272543
+        },
+        {
+          "label": "realization",
+          "score": 0.0017339438199996948
+        },
+        {
+          "label": "pride",
+          "score": 0.0015422622673213482
+        },
+        {
+          "label": "curiosity",
+          "score": 0.0015180916525423527
+        },
+        {
+          "label": "excitement",
+          "score": 0.0015149962855502963
+        },
+        {
+          "label": "amusement",
+          "score": 0.0011701744515448809
+        },
+        {
+          "label": "disapproval",
+          "score": 0.0011593815870583057
+        },
+        {
+          "label": "gratitude",
+          "score": 0.00107220106292516
+        },
+        {
+          "label": "desire",
+          "score": 0.0010641239350661635
+        },
+        {
+          "label": "fear",
+          "score": 0.0010407323716208339
+        },
+        {
+          "label": "remorse",
+          "score": 0.0007269157795235515
+        },
+        {
+          "label": "disappointment",
+          "score": 0.0006568009266629815
+        },
+        {
+          "label": "grief",
+          "score": 0.0006310191238299012
+        },
+        {
+          "label": "nervousness",
+          "score": 0.0003784803848247975
+        },
+        {
+          "label": "disgust",
+          "score": 0.0002655223070178181
+        },
+        {
+          "label": "love",
+          "score": 0.00023330861586146057
+        },
+        {
+          "label": "surprise",
+          "score": 0.00019246958254370838
+        },
+        {
+          "label": "embarrassment",
+          "score": 7.488306437153369e-5
+        }
+      ],
+      "axes": {
+        "warmth": 60,
+        "engagement": 21,
+        "playfulness": 50,
+        "frustration": 50,
+        "openness": 30,
+        "valence": 68,
+        "intensity": 47
+      },
+      "needsAppraisal": false,
+      "moodReaction": {
+        "Sap": {
+          "warmth": 3.929690939156441,
+          "energy": 0.2044198511267605,
+          "guard": -1.6351010577915444,
+          "playfulness": 0.017112234803644245,
+          "frustration": 0.008589429602725414,
+          "valence": 3.610314278498627,
+          "intensity": -4.294874382285343,
+          "teasing": 0
+        },
+        "Ember": {
+          "warmth": 4.451225553226308,
+          "energy": 0.04850150297413348,
+          "guard": -1.8660132234315097,
+          "playfulness": -0.04331209749550908,
+          "frustration": 0.008589429602725414,
+          "valence": 3.5974073356329974,
+          "intensity": -4.294874382285343,
+          "teasing": 0
+        },
+        "Andrea": {
+          "warmth": 2.294303735631998,
+          "energy": 0.18412309174556868,
+          "guard": -0.8990551837610112,
+          "playfulness": -0.02317065339579131,
+          "frustration": 0.061937623871490335,
+          "valence": 3.6206398327911304,
+          "intensity": -4.294874382285343,
+          "teasing": 0
+        }
+      },
+      "top": [
+        {
+          "label": "neutral",
+          "score": 0.6604734063148499
+        },
+        {
+          "label": "approval",
+          "score": 0.5825657844543457
+        },
+        {
+          "label": "relief",
+          "score": 0.014984721317887306
+        }
+      ],
+      "signals": {
+        "hostility": 0.5927577140973881,
+        "distress": 0.3441851430834504,
+        "contrition": 0.07426412230415735,
+        "affection": 14.82050247085863,
+        "levity": 0.447587646660395,
+        "desire": 0.10641239350661635,
+        "engagement": 50.089588913469925,
+        "directedAsk": 0,
+        "disclosure": 0.3832614827770157,
+        "observed": true
+      }
+    }
+  ],
+  "capturedOn": "2026-10-09",
+  "captureFailures": [
+    {
+      "id": "sarcasm-stranded",
+      "ms": 8009,
+      "error": "The operation was aborted due to timeout"
+    }
+  ]
+}

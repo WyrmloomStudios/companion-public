@@ -1,0 +1,46 @@
+# Where the worker looks for models on the network volume, mounted at
+# /runpod-volume. Copied over the base image's own file, which ComfyUI
+# loads from its directory at startup.
+#
+# Two layouts, because the base image knew only one. Its file listed
+# models/ at the volume root under the old folder names, unet and clip. This
+# volume was filled from RunPod's slim ComfyUI pod template, which keeps
+# everything under runpod-slim/ComfyUI/models/ and uses the new names,
+# diffusion_models and text_encoders -- so the worker found nothing at all
+# ("unet_name ... not in []"). Both are listed, each under both names, so
+# a volume laid out either way works and nothing on it had to move.
+#
+# A folder that does not exist is skipped, so listing one costs nothing.
+
+# The worker's documented layout: models/ at the root of the volume.
+volume_root:
+  base_path: /runpod-volume
+  checkpoints: models/checkpoints/
+  clip: models/clip/
+  text_encoders: models/text_encoders/
+  clip_vision: models/clip_vision/
+  configs: models/configs/
+  controlnet: models/controlnet/
+  embeddings: models/embeddings/
+  loras: models/loras/
+  upscale_models: models/upscale_models/
+  vae: models/vae/
+  unet: models/unet/
+  diffusion_models: models/diffusion_models/
+
+# RunPod's slim ComfyUI pod template, which is where this volume's models
+# already are. On a pod the same folder is /workspace/runpod-slim/ComfyUI.
+runpod_slim_pod:
+  base_path: /runpod-volume/runpod-slim/ComfyUI
+  checkpoints: models/checkpoints/
+  clip: models/clip/
+  text_encoders: models/text_encoders/
+  clip_vision: models/clip_vision/
+  configs: models/configs/
+  controlnet: models/controlnet/
+  embeddings: models/embeddings/
+  loras: models/loras/
+  upscale_models: models/upscale_models/
+  vae: models/vae/
+  unet: models/unet/
+  diffusion_models: models/diffusion_models/

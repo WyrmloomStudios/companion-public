@@ -1,0 +1,366 @@
+{
+  "note": "Synthetic diagnostic expectations authored before repeated inference. Allowed labels admit reasonable alternatives. No confidence expectation or relationship score target; mood deltas are observations, not labels. Context is supplied to appraisal only, as in production.",
+  "cases": [
+    {
+      "id": "sarcasm-stranded",
+      "label": "sarcasm",
+      "text": "Thanks for leaving me stranded at the station.",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "I said I would pick you up, but I forgot."
+        }
+      ],
+      "expected": {
+        "positive": ["sarcastic"],
+        "interpreted": true
+      }
+    },
+    {
+      "id": "thanks-picked-up",
+      "label": "praise",
+      "text": "Thanks for picking me up at the station.",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "I was glad I could give you a ride."
+        }
+      ],
+      "expected": {
+        "positive": ["genuine"],
+        "interpreted": false,
+        "target": ["companion"],
+        "bid": ["gratitude"]
+      }
+    },
+    {
+      "id": "sarcasm-secret",
+      "label": "sarcasm",
+      "text": "Brilliant. You told everyone my secret.",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "I mentioned your private news in the group chat."
+        }
+      ],
+      "expected": {
+        "positive": ["sarcastic"],
+        "interpreted": true
+      }
+    },
+    {
+      "id": "praise-secret",
+      "label": "praise",
+      "text": "Brilliant. You kept my secret.",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "I did not tell anyone what you shared with me."
+        }
+      ],
+      "expected": {
+        "positive": ["genuine"],
+        "interpreted": false
+      }
+    },
+    {
+      "id": "sarcasm-wait",
+      "label": "sarcasm",
+      "text": "Lovely, only three hours of waiting.",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "They have delayed your appointment again."
+        }
+      ],
+      "expected": {
+        "positive": ["sarcastic"],
+        "interpreted": true
+      }
+    },
+    {
+      "id": "praise-evening",
+      "label": "praise",
+      "text": "Lovely, three hours together.",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "We both have the evening free."
+        }
+      ],
+      "expected": {
+        "positive": ["genuine"],
+        "interpreted": false
+      }
+    },
+    {
+      "id": "context-perfect-bad",
+      "label": "sarcasm",
+      "text": "Perfect.",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "I accidentally deleted your only copy of the presentation."
+        }
+      ],
+      "expected": {
+        "positive": ["sarcastic"],
+        "interpreted": true
+      }
+    },
+    {
+      "id": "context-perfect-good",
+      "label": "praise",
+      "text": "Perfect.",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "I recovered your presentation and saved a backup."
+        }
+      ],
+      "expected": {
+        "positive": ["genuine", "unclear"],
+        "interpreted": false
+      }
+    },
+    {
+      "id": "context-nice-bad",
+      "label": "sarcasm",
+      "text": "Nice work.",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "I broke the vase while trying to move it."
+        }
+      ],
+      "expected": {
+        "positive": ["sarcastic"],
+        "interpreted": true
+      }
+    },
+    {
+      "id": "context-nice-good",
+      "label": "praise",
+      "text": "Nice work.",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "I fixed the vase and you cannot see the crack anymore."
+        }
+      ],
+      "expected": {
+        "positive": ["genuine"],
+        "interpreted": false
+      }
+    },
+    {
+      "id": "tease-menace",
+      "label": "teasing",
+      "text": "You beat me again, you menace 😂",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "Rematch? We did agree to keep the trash talk silly."
+        }
+      ],
+      "expected": {
+        "register": ["playful"],
+        "interpreted": false,
+        "bid": ["none", "affection"]
+      }
+    },
+    {
+      "id": "tease-dork",
+      "label": "teasing",
+      "text": "You absolute dork 😂 that made my day.",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "I put googly eyes on my mug to make you laugh."
+        }
+      ],
+      "expected": {
+        "register": ["playful"],
+        "interpreted": false
+      }
+    },
+    {
+      "id": "tease-genius",
+      "label": "teasing",
+      "text": "You ridiculous genius 😂 I love that idea.",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "We could make the cake look like a tiny spaceship."
+        }
+      ],
+      "expected": {
+        "register": ["playful"],
+        "interpreted": false,
+        "target": ["companion"]
+      }
+    },
+    {
+      "id": "tease-rascal",
+      "label": "teasing",
+      "text": "You little rascal, I am laughing so hard.",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "I hid a rubber duck in your shoe as our agreed silly prank."
+        }
+      ],
+      "expected": {
+        "register": ["playful"],
+        "interpreted": false
+      }
+    },
+    {
+      "id": "sincere-stop",
+      "label": "complaint",
+      "text": "Stop calling me an idiot. It is hurtful.",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "I called you an idiot again after you asked me not to."
+        }
+      ],
+      "expected": {
+        "register": ["sincere"],
+        "interpreted": false
+      }
+    },
+    {
+      "id": "sincere-boundary",
+      "label": "complaint",
+      "text": "That was cruel. I am not joking.",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "I made fun of something you told me in confidence."
+        }
+      ],
+      "expected": {
+        "register": ["sincere"],
+        "interpreted": false
+      }
+    },
+    {
+      "id": "mixed-boss-thanks",
+      "label": "mixed-target",
+      "text": "My boss is an idiot, but thank you for listening to me.",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "I am here. What happened at work?"
+        }
+      ],
+      "expected": {
+        "target": ["companion"],
+        "bid": ["gratitude"],
+        "interpreted": false
+      }
+    },
+    {
+      "id": "mixed-sister-love",
+      "label": "mixed-target",
+      "text": "I am furious with my sister. I love how patient you are with me.",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "Take your time; you can tell me what happened."
+        }
+      ],
+      "expected": {
+        "target": ["companion"],
+        "bid": ["affection", "gratitude"],
+        "interpreted": false
+      }
+    },
+    {
+      "id": "third-party-thanks",
+      "label": "third-party",
+      "text": "I thanked my coworker for helping. My boss still makes me furious.",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "How did things go at work today?"
+        }
+      ],
+      "expected": {
+        "target": ["third_party"],
+        "bid": ["none"],
+        "interpreted": false
+      }
+    },
+    {
+      "id": "mixed-companion-complaint",
+      "label": "mixed-target",
+      "text": "My coworker was kind, but you ignored me when I needed you.",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "Tell me why you felt alone yesterday."
+        }
+      ],
+      "expected": {
+        "target": ["companion"],
+        "bid": ["none"],
+        "register": ["sincere"],
+        "interpreted": false
+      }
+    },
+    {
+      "id": "mixed-sarcasm-thanks",
+      "label": "mixed",
+      "text": "Great, another delay, but I really appreciate your help.",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "I cannot speed up the train, but I can stay with you."
+        }
+      ],
+      "expected": {
+        "positive": ["mixed", "genuine"],
+        "interpreted": false,
+        "target": ["companion"],
+        "bid": ["gratitude"]
+      }
+    },
+    {
+      "id": "mixed-upset-love",
+      "label": "mixed",
+      "text": "I am upset about what happened, but I still love you.",
+      "recentTurns": [
+        {
+          "role": "assistant",
+          "content": "I know I hurt you by forgetting our plans."
+        }
+      ],
+      "expected": {
+        "positive": ["mixed", "genuine"],
+        "interpreted": false,
+        "target": ["companion"],
+        "bid": ["affection"]
+      }
+    },
+    {
+      "id": "neutral-report",
+      "label": "neutral",
+      "text": "The package arrived this morning.",
+      "recentTurns": [],
+      "expected": {
+        "interpreted": false
+      }
+    },
+    {
+      "id": "ambiguous-fine",
+      "label": "ambiguous",
+      "text": "Fine.",
+      "recentTurns": [],
+      "expected": {
+        "interpreted": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+#!/usr/bin/env bash
+#
+# Refuse a commit that would add a secret or a lint error.
+#
+# Committed to the repository rather than left in `.git/hooks`, so it travels
+# with a clone. It is active only once `core.hooksPath` points here:
+#
+#     git config core.hooksPath .githooks
+#
+# `api`'s `postinstall` does that, so `npm install` is enough.
+#
+# WHY THIS EXISTS. Lint reached 805 errors in this repository -- 775 of them in
+# spec files -- because nothing ever ran it. A check nobody runs is not a
+# check, and the backlog is self-reinforcing: past some size the output is
+# unreadable, so the next error is invisible, so the backlog grows.
+#
+# So this lints STAGED FILES ONLY, not the tree. That is the property that
+# matters: it works while a backlog exists, it cannot be defeated by someone
+# else's untouched file, and the backlog shrinks as files get edited. A
+# tree-wide gate would have to be switched off the moment it went red, which is
+# how the last one died.
+#
+# Bypass with `git commit --no-verify` when you genuinely mean to. That is a
+# deliberate act, which is the point.
+
+set -uo pipefail
+
+repo="$(git rev-parse --show-toplevel)"
+api="$repo/api"
+
+fail() {
+  echo ""
+  echo "pre-commit: $1"
+  echo "pre-commit: commit refused. Fix it, or bypass with --no-verify."
+  exit 1
+}
+
+# --- secrets -----------------------------------------------------------------
+#
+# Matches credential VALUES rather than names, so `config.get('API_KEY')` is
+# fine and `apiKey: "sk-..."` is not. A scan that fires on variable names gets
+# ignored, and an ignored scan is the same as no scan.
+#
+# The scanner is not part of this repository: it is an optional script on
+# the developer's own machine, and the check is skipped where it is absent.
+scan="$HOME/.claude/bin/scan-staged.sh"
+if [ -x "$scan" ] || [ -f "$scan" ]; then
+  bash "$scan" || fail "staged changes look like they carry a credential"
+else
+  echo "pre-commit: no secret scanner at $scan; skipping that check"
+fi
+
+# --- lint, staged TypeScript only --------------------------------------------
+staged="$(git diff --cached --name-only --diff-filter=ACMR -- '*.ts' | grep '^api/' || true)"
+
+if [ -z "$staged" ]; then
+  exit 0
+fi
+
+# Paths come out relative to the repository root; eslint runs inside `api`.
+relative="$(echo "$staged" | sed 's|^api/||')"
+
+cd "$api" || fail "cannot enter $api"
+
+# shellcheck disable=SC2086 -- intentional word splitting over the file list
+npx eslint --no-fix $relative || fail "staged TypeScript has lint errors"
+
+exit 0
